@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Prueba Gratuita · Sabores de Venezuela</title>
+  <meta name="theme-color" content="#9e2a2b" />
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --primary: #9e2a2b;
+      --primary-dark: #7d1d1e;
+      --secondary: #d9822b;
+      --text: #3d2314;
+      --text-muted: #6e5241;
+      --card: #ffffff;
+      --border: #ede2d4;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    html, body {
+      background-color: var(--bg);
+      color: var(--text);
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      padding: 20px 14px 36px;
+      background: linear-gradient(180deg, #9e2a2b 0%, #7d1d1e 210px, #faf7f2 210px, #faf7f2 100%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 24px 20px;
+      box-shadow: 0 12px 32px rgba(61, 35, 20, 0.14);
+      border: 1px solid var(--border);
+    }
+
+    .logo {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      object-fit: cover;
+      border: 3px solid #fdf3e7;
+      margin: 0 auto 12px;
+      display: block;
+      background: linear-gradient(135deg, #9e2a2b, #d9822b);
+    }
+
+    .logo-fallback {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      margin: 0 auto 12px;
+      background: linear-gradient(135deg, #9e2a2b, #d9822b);
+      color: #ffffff;
+      font-size: 2.2rem;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .lead {
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+
+    .perks {
+      background: #fdf6ec;
+      border: 1px solid #eed5b5;
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .perks div {
+      margin-bottom: 4px;
+    }
+
+    .perks div:last-child {
+      margin-bottom: 0;
+    }
+
+    .field {
+      margin-bottom: 13px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 5px;
+    }
+
+    .field input {
+      width: 100%;
+      padding: 12px 13px;
+      border: 1.5px solid #dfd0bf;
+      border-radius: 11px;
+      font-size: 0.95rem;
+      color: var(--text);
+      background: #fffdf9;
+      outline: none;
+    }
+
+    .field input:focus {
+      border-color: var(--primary);
+      background: #ffffff;
+    }
+
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 12px;
+      padding: 13px 16px;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: transform 0.1s, opacity 0.15s;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(158, 42, 43, 0.24);
+    }
+
+    .btn-secondary {
+      background: #fdf3e7;
+      color: var(--primary-dark);
+      border: 1.5px solid #e9c79c;
+      margin-top: 9px;
+    }
+
+    .error-box {
+      display: none;
+      background: #ffebee;
+      color: #b71c1c;
+      border: 1px solid #ffcdd2;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.84rem;
+      margin-bottom: 13px;
+      line-height: 1.4;
+    }
+
+    .error-box.visible {
+      display: block;
+    }
+
+    .code-box {
+      background: #fdf4e8;
+      border: 2px dashed var(--secondary);
+      border-radius: 15px;
+      padding: 15px;
+      text-align: center;
+      margin: 14px 0;
+    }
+
+    .code-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .code-value {
+      font-size: 1.55rem;
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: var(--primary);
+    }
+
+    .steps-box {
+      background: #faf6f0;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-top: 16px;
+      font-size: 0.82rem;
+      line-height: 1.48;
+      color: var(--text);
+    }
+
+    .steps-box h3 {
+      font-size: 0.86rem;
+      color: var(--primary);
+      margin-bottom: 6px;
+      margin-top: 10px;
+    }
+
+    .steps-box h3:first-child {
+      margin-top: 0;
+    }
+
+    .steps-box ol {
+      padding-left: 18px;
+    }
+
+    .steps-box li {
+      margin-bottom: 4px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #3d2314;
+      color: #ffffff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      display: none;
+      z-index: 300;
+    }
+
+    .toast.visible {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <main class="card">
+      <img
+        src="logo.jpg"
+        alt="Sabores de Venezuela"
+        class="logo"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+      />
+      <div class="logo-fallback" aria-hidden="true">🇻🇪</div>
+
+      <h1>Sabores de Venezuela</h1>
+      <p class="lead">Solicita tu código gratuito de prueba y descubre 75 recetas venezolanas con buscador inteligente por voz y audios paso a paso.</p>
+
+      <!-- Vista Formulario -->
+      <section id="vista-form">
+        <div class="perks">
+          <div>🫓 <b>75 recetas auténticas</b> organizadas en 12 categorías regionales.</div>
+          <div>🎤 <b>Buscador por texto y voz</b> con sinónimos venezolanos.</div>
+          <div>🔊 <b>Audios guiados</b> de ingredientes y preparación en cada plato.</div>
+          <div>⏳ <b>El tiempo de prueba empieza recién cuando activas tu código</b> en la app.</div>
+        </div>
+
+        <div id="error-box" class="error-box"></div>
+
+        <form id="form-prueba">
+          <div class="field">
+            <label for="nombre">Tu nombre</label>
+            <input id="nombre" type="text" required minlength="2" maxlength="80" placeholder="Ej: María Pérez" />
+          </div>
+          <div class="field">
+            <label for="whatsapp">Tu número de WhatsApp</label>
+            <input id="whatsapp" type="tel" required minlength="6" maxlength="30" placeholder="Ej: +54 9 11 2345-6789" />
+          </div>
+          <button id="btn-solicitar" type="submit" class="btn btn-primary">Obtener mi código de prueba</button>
+        </form>
+      </section>
+
+      <!-- Vista Código Entregado -->
+      <section id="vista-codigo" class="hidden">
+        <p style="text-align:center; font-size:0.9rem; color:#1b5e20; font-weight:700;">
+          ✅ ¡Tu código de prueba ya está listo!
+        </p>
+
+        <div class="code-box">
+          <div id="code-label" class="code-label">Código provisional de prueba:</div>
+          <div id="code-value" class="code-value"></div>
+        </div>
+
+        <a id="btn-ir-app" href="index.html" class="btn btn-primary">Abrir e instalar Sabores de Venezuela</a>
+        <button id="btn-copiar-codigo" type="button" class="btn btn-secondary">Copiar solo el código</button>
+
+        <div class="steps-box">
+          <h3>📱 Si usas Android (Google Chrome):</h3>
+          <ol>
+            <li>Toca el botón rojo <b>Abrir e instalar Sabores de Venezuela</b> (si estás dentro de WhatsApp, abre el enlace en Chrome).</li>
+            <li>Tu código ya aparecerá cargado: pulsa <b>Activar Acceso</b>.</li>
+            <li>Toca el botón <b>Instalar</b> en el menú principal para agregar el ícono.</li>
+          </ol>
+
+          <h3>🍎 Si usas iPhone (Safari):</h3>
+          <ol>
+            <li>Toca <b>Copiar solo el código</b> y abre la app en <b>Safari</b>.</li>
+            <li><b>Antes de ingresar tu código</b>, toca <b>Compartir</b> → <b>Agregar a inicio</b> (con <b>Abrir como app web</b> activado) → <b>Agregar</b>.</li>
+            <li>Abre el ícono nuevo de <b>Sabores VZLA</b> desde tu pantalla de inicio, pega tu código y pulsa <b>Activar Acceso</b>.</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="seguridad.js"></script>
+
+  <script>
+    (function () {
+      const COLECCION = "codigos_acceso_venezuela";
+      const CLAVE_PRUEBA_LOCAL = "recetario_venezuela_prueba_retirada_v1";
+
+      const db = firebase.firestore();
+      const vistaForm = document.getElementById("vista-form");
+      const vistaCodigo = document.getElementById("vista-codigo");
+      const errorBox = document.getElementById("error-box");
+      const formPrueba = document.getElementById("form-prueba");
+      const inputNombre = document.getElementById("nombre");
+      const inputWhatsapp = document.getElementById("whatsapp");
+      const btnSolicitar = document.getElementById("btn-solicitar");
+      const codeLabel = document.getElementById("code-label");
+      const codeValue = document.getElementById("code-value");
+      const btnIrApp = document.getElementById("btn-ir-app");
+      const btnCopiarCodigo = document.getElementById("btn-copiar-codigo");
+      const toastEl = document.getElementById("toast");
+
+      let codigoEntregado = "";
+
+      function mostrarToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("visible");
+        setTimeout(() => toastEl.classList.remove("visible"), 2400);
+      }
+
+      function mostrarError(msg) {
+        if (!msg) {
+          errorBox.textContent = "";
+          errorBox.classList.remove("visible");
+          return;
+        }
+        errorBox.textContent = msg;
+        errorBox.classList.add("visible");
+      }
+
+      function mostrarResultado(codigo, duracionHoras) {
+        codigoEntregado = codigo;
+        codeLabel.textContent = duracionHoras
+          ? "Tu código provisional de prueba (" + duracionHoras + " horas):"
+          : "Tu código provisional de prueba:";
+        codeValue.textContent = codigo;
+        btnIrApp.href = "index.html?codigo=" + encodeURIComponent(codigo);
+        vistaForm.classList.add("hidden");
+        vistaCodigo.classList.remove("hidden");
+      }
+
+      // Si este dispositivo ya retiró un código de prueba, muestra el mismo sin consumir otro
+      try {
+        const previo = JSON.parse(localStorage.getItem(CLAVE_PRUEBA_LOCAL) || "null");
+        if (previo && previo.codigo) {
+          mostrarResultado(previo.codigo, previo.duracionHoras || 48);
+        }
+      } catch (e) {}
+
+      btnCopiarCodigo.addEventListener("click", async () => {
+        if (!codigoEntregado) return;
+        try {
+          await navigator.clipboard.writeText(codigoEntregado);
+          mostrarToast("Código copiado: " + codigoEntregado);
+        } catch (e) {
+          prompt("Copia tu código:", codigoEntregado);
+        }
+      });
+
+      formPrueba.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        mostrarError("");
+
+        const nombre = inputNombre.value.trim().slice(0, 80);
+        const whatsapp = inputWhatsapp.value.trim().slice(0, 30);
+
+        if (nombre.length < 2) {
+          mostrarError("Ingresa tu nombre (al menos 2 letras).");
+          return;
+        }
+        if (whatsapp.replace(/\D/g, "").length < 6) {
+          mostrarError("Ingresa un número de WhatsApp válido.");
+          return;
+        }
+
+        btnSolicitar.disabled = true;
+        btnSolicitar.textContent = "Asignando tu código...";
+
+        try {
+          // Consulta compatible con la regla de seguridad: limit <= 3 y estadoLote == 'DISPONIBLE'
+          const snap = await db
+            .collection(COLECCION)
+            .where("estadoLote", "==", "DISPONIBLE")
+            .limit(3)
+            .get();
+
+          if (snap.empty) {
+            throw new Error("En este momento no hay códigos automáticos disponibles. Escríbenos por WhatsApp y te enviamos uno enseguida.");
+          }
+
+          let asignado = null;
+          let duracionAsignada = 48;
+
+          for (const docSnap of snap.docs) {
+            const ref = docSnap.ref;
+            try {
+              const resultadoTx = await db.runTransaction(async (tx) => {
+                const actual = await tx.get(ref);
+                if (!actual.exists) return null;
+                const data = actual.data();
+                if (data.activo !== true || data.usado === true || data.estadoLote !== "DISPONIBLE") {
+                  return null;
+                }
+                const notaFinal = ("Auto: " + nombre + " (" + whatsapp + ")").slice(0, 140);
+                tx.update(ref, {
+                  estadoLote: "ENTREGADO",
+                  entregadoA: nombre,
+                  entregadoWhatsapp: whatsapp,
+                  entregadoEn: firebase.firestore.FieldValue.serverTimestamp(),
+                  nota: notaFinal
+                });
+                return {
+                  codigo: actual.id,
+                  duracionHoras: typeof data.duracionHoras === "number" ? data.duracionHoras : 48
+                };
+              });
+
+              if (resultadoTx) {
+                asignado = resultadoTx.codigo;
+                duracionAsignada = resultadoTx.duracionHoras;
+                break;
+              }
+            } catch (txErr) {
+              // Si otro usuario tomó justo ese documento, intenta con el siguiente de los 3
+            }
+          }
+
+          if (!asignado) {
+            throw new Error("No se pudo reservar un código en este instante. Intenta nuevamente o escríbenos por WhatsApp.");
+          }
+
+          try {
+            localStorage.setItem(
+              CLAVE_PRUEBA_LOCAL,
+              JSON.stringify({ codigo: asignado, duracionHoras: duracionAsignada, fecha: new Date().toISOString() })
+            );
+          } catch (e) {}
+
+          mostrarResultado(asignado, duracionAsignada);
+        } catch (err) {
+          mostrarError(err && err.message ? err.message : "Ocurrió un error al solicitar tu código.");
+        } finally {
+          btnSolicitar.disabled = false;
+          btnSolicitar.textContent = "Obtener mi código de prueba";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
