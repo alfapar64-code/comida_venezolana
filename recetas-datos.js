@@ -1,24 +1,6 @@
-/* Sabores de Venezuela (Recetario Interactivo) - Catálogo oficial de 12 categorías y 75 recetas */
+/* Sabores de Venezuela (Recetario Interactivo) - Catálogo oficial de 12 categorías y 93 recetas */
 (function () {
   const CATEGORIAS = [
-  {
-    "slug": "emblematicos",
-    "carpeta": "grupo_emblematicos",
-    "titulo": "Platos Nacionales Emblemáticos",
-    "subtitulo": "Símbolos culinarios de toda Venezuela",
-    "emoji": "🇻🇪",
-    "descripcion": "Preparaciones representativas de toda Venezuela que trascienden las fronteras regionales y forman parte esencial de la identidad culinaria y festiva del país.",
-    "audioIntro": "grupo_emblematicos/audio/emblematicos_introduccion.mp3"
-  },
-  {
-    "slug": "arepas",
-    "carpeta": "grupo_arepas",
-    "titulo": "Arepas Venezolanas",
-    "subtitulo": "Masa base y 10 rellenos clásicos",
-    "emoji": "🫓",
-    "descripcion": "Alimento diario por excelencia en todo el territorio nacional. La preparación de la masa base es la misma en todas las regiones; su enorme variedad nace de los rellenos tradicionales.",
-    "audioIntro": "grupo_arepas/audio/arepas_introduccion.mp3"
-  },
   {
     "slug": "capital",
     "carpeta": "grupo_capital",
@@ -108,524 +90,28 @@
     "emoji": "🌶️",
     "descripcion": "Preparaciones base, salsas tradicionales, consomés reconfortantes, bebidas populares y acompañantes de uso general en toda Venezuela.",
     "audioIntro": "grupo_complementarias/audio/complementarias_introduccion.mp3"
+  },
+  {
+    "slug": "arepas",
+    "carpeta": "grupo_arepas",
+    "titulo": "Arepas Venezolanas",
+    "subtitulo": "Masa base y 10 rellenos clásicos",
+    "emoji": "🫓",
+    "descripcion": "Alimento diario por excelencia en todo el territorio nacional. La preparación de la masa base es la misma en todas las regiones; su enorme variedad nace de los rellenos tradicionales.",
+    "audioIntro": "grupo_arepas/audio/arepas_introduccion.mp3"
+  },
+  {
+    "slug": "emblematicos",
+    "carpeta": "grupo_emblematicos",
+    "titulo": "Platos Nacionales Emblemáticos",
+    "subtitulo": "Grandes clásicos culinarios de toda Venezuela",
+    "emoji": "🇻🇪",
+    "descripcion": "Las 20 preparaciones más representativas de toda Venezuela: platos criollos, andinos, llaneros, costeros y festivos que forman parte esencial de nuestra identidad gastronómica.",
+    "audioIntro": "grupo_emblematicos/audio/emblematicos_introduccion.mp3"
   }
 ];
 
   const RECETAS = [
-  {
-    "id": "pabellon_criollo",
-    "categoriaSlug": "emblematicos",
-    "categoriaNombre": "Platos Nacionales Emblemáticos",
-    "titulo": "Pabellón criollo",
-    "descripcion": "El plato nacional por excelencia de Venezuela: carne mechada jugosa, caraotas negras aromáticas, arroz blanco suelto y tajadas dulces de plátano maduro.",
-    "imagen": "grupo_emblematicos/img/pabellon_criollo.webp",
-    "audios": {
-      "introduccion": "grupo_emblematicos/audio/pabellon_criollo_introduccion.mp3",
-      "ingredientes": "grupo_emblematicos/audio/pabellon_criollo_ingredientes.mp3",
-      "preparacion": "grupo_emblematicos/audio/pabellon_criollo_instrucciones.mp3"
-    },
-    "ingredientes": [
-      {
-        "subtitulo": "Carne mechada",
-        "items": [
-          "1 kg de falda de res",
-          "1 cebolla grande picada",
-          "1 pimentón rojo picado",
-          "4 ajíes dulces picados",
-          "4 dientes de ajo machacados",
-          "2 tomates maduros rallados",
-          "1 rama de cebollín picada",
-          "3 cdas. de aceite onotado",
-          "1 cdta. de comino",
-          "1 cda. de salsa inglesa",
-          "Sal y pimienta al gusto"
-        ]
-      },
-      {
-        "subtitulo": "Caraotas negras",
-        "items": [
-          "500 g de caraotas negras remojadas desde la noche anterior",
-          "1 cebolla mediana picada",
-          "4 ajíes dulces picados",
-          "3 dientes de ajo machacados",
-          "½ pimentón picado",
-          "1 cdta. de comino",
-          "2 cdas. de aceite",
-          "1 cda. de papelón rallado o azúcar (opcional)",
-          "Cilantro fresco y sal al gusto"
-        ]
-      },
-      {
-        "subtitulo": "Arroz blanco y tajadas",
-        "items": [
-          "2 tazas de arroz blanco y 4 tazas de agua",
-          "2 cdas. de aceite, 1 diente de ajo machacado y sal al gusto",
-          "2 plátanos maduros pelados y cortados en lonjas diagonales",
-          "Aceite vegetal para freír"
-        ]
-      }
-    ],
-    "preparacion": [
-      "Carne mechada: Cocine la falda en abundante agua con sal hasta que esté muy blanda (1 hora en olla de presión o 2 horas en olla tradicional). Deje enfriar y desmeche en hebras finas. En un caldero con aceite onotado sofría cebolla, cebollín, ajo, pimentón y ajíes; agregue el tomate, comino, salsa inglesa, sal, pimienta y la carne desmechada junto con ½ taza del caldo de cocción. Cocine a fuego bajo 15 minutos hasta que quede jugosa.",
-      "Caraotas negras: Escurra las caraotas remojadas y cocínelas en agua fresca abundante hasta ablandar. Aparte, sofría en aceite la cebolla, ajo, pimentón y ajíes con comino; incorpore el sofrito a las caraotas, añada sal, papelón (si desea) y cilantro, y cocine a fuego bajo hasta que el caldo espese ligeramente.",
-      "Arroz y tajadas: Sofría el ajo en aceite, agregue el arroz y el agua con sal; tape al secar y cocine a fuego mínimo 15 minutos. Fría las lonjas de plátano en aceite caliente hasta dorar por ambos lados y escurra. Sirva los cuatro componentes juntos en el plato."
-    ],
-    "etiquetas": [
-      "carne",
-      "res",
-      "caraotas",
-      "arroz",
-      "platano",
-      "tajadas",
-      "onoto",
-      "almuerzo",
-      "tradicional",
-      "emblematico"
-    ],
-    "nota": "Puede coronarse con un huevo frito encima para servir el clásico «pabellón a caballo»."
-  },
-  {
-    "id": "hallacas_navidenas",
-    "categoriaSlug": "emblematicos",
-    "categoriaNombre": "Platos Nacionales Emblemáticos",
-    "titulo": "Hallacas navideñas",
-    "descripcion": "El alma de la Navidad venezolana: masa suave de maíz teñida con onoto, rellena de un guiso festivo de tres carnes y adornos, envuelta en hojas de plátano.",
-    "imagen": "grupo_emblematicos/img/hallacas_navidenas.webp",
-    "audios": {
-      "introduccion": "grupo_emblematicos/audio/hallacas_navidenas_introduccion.mp3",
-      "ingredientes": "grupo_emblematicos/audio/hallacas_navidenas_ingredientes.mp3",
-      "preparacion": "grupo_emblematicos/audio/hallacas_navidenas_instrucciones.mp3"
-    },
-    "ingredientes": [
-      {
-        "subtitulo": "Guiso",
-        "items": [
-          "1 kg de carne de res, 1 kg de pulpa de cerdo y 1 kg de pechuga de gallina o pollo (en cubos pequeños)",
-          "2 cebollas grandes picadas y 1 cabeza de ajo machacada",
-          "2 ramas de ajoporro picadas y 1 manojo de cebollín picado",
-          "2 pimentones rojos picados y 10 ajíes dulces picados",
-          "4 tomates maduros rallados",
-          "½ taza de alcaparras y ½ taza de encurtidos en vinagre picados",
-          "1 taza de vino dulce de cocina y 100 g de papelón rallado",
-          "½ taza de aceite onotado",
-          "2 cdas. de salsa inglesa y 1 cda. de comino",
-          "3 cdas. de harina de maíz (para espesar)",
-          "Sal y pimienta al gusto"
-        ]
-      },
-      {
-        "subtitulo": "Masa",
-        "items": [
-          "1 kg de harina de maíz precocida",
-          "5 tazas de caldo de gallina tibio",
-          "½ taza de aceite onotado",
-          "Sal al gusto"
-        ]
-      },
-      {
-        "subtitulo": "Adornos y armado",
-        "items": [
-          "2 cebollas en aros y 2 pimentones rojos en tiras",
-          "Aceitunas rellenas, pasas, tocino cocido en tiras y almendras (opcional)",
-          "50 hojas de plátano limpias y cortadas",
-          "Aceite onotado para engrasar las hojas y rollo de hilo pabilo"
-        ]
-      }
-    ],
-    "preparacion": [
-      "Guiso: En un caldero grande con aceite onotado sofría la cebolla, ajoporro, cebollín, ajo, pimentón y ajíes. Agregue los tomates, las carnes, el vino, salsa inglesa, papelón, comino, alcaparras, encurtidos, sal y pimienta. Cocine a fuego medio-bajo por 1 hora y 30 minutos hasta ablandar las carnes. Disuelva las 3 cdas. de harina de maíz en ½ taza de caldo y agréguela para espesar. Deje enfriar por completo (idealmente de un día para otro).",
-      "Masa y armado: Amase la harina de maíz con el caldo tibio, la sal y el aceite onotado hasta obtener una masa suave y uniforme. Unte el centro de una hoja de plátano con aceite onotado, extienda una bola de masa en un círculo delgado, coloque 2 a 3 cucharadas de guiso en el centro y distribuya encima los adornos (aros de cebolla, tiras de pimentón, aceitunas, pasas y tocino). Doble la hoja formando un paquete rectangular, envuelva con una hoja faja y amarre firmemente con pabilo.",
-      "Cocción: Introduzca las hallacas en una olla grande con abundante agua hirviendo y sal, y cocine por 1 hora. Retire, escurra en posición vertical y deje reposar antes de servir."
-    ],
-    "etiquetas": [
-      "carne",
-      "res",
-      "cerdo",
-      "cochino",
-      "pollo",
-      "gallina",
-      "maiz",
-      "guiso",
-      "navidad",
-      "onoto",
-      "hoja de platano",
-      "emblematico"
-    ]
-  },
-  {
-    "id": "masa_base_arepa",
-    "categoriaSlug": "arepas",
-    "categoriaNombre": "Arepas Venezolanas",
-    "titulo": "Masa base de arepa",
-    "descripcion": "La receta esencial de toda cocina venezolana: arepas doradas por fuera, suaves por dentro y listas para cualquier relleno tradicional.",
-    "imagen": "grupo_arepas/img/masa_base_arepa.webp",
-    "audios": {
-      "introduccion": "grupo_arepas/audio/masa_base_arepa_introduccion.mp3",
-      "ingredientes": "grupo_arepas/audio/masa_base_arepa_ingredientes.mp3",
-      "preparacion": "grupo_arepas/audio/masa_base_arepa_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "2 tazas de harina de maíz precocida (blanca o amarilla)",
-      "2 ½ tazas de agua tibia",
-      "1 cdta. de sal"
-    ],
-    "preparacion": [
-      "Coloque el agua tibia y la sal en un bol; agregue la harina poco a poco en forma de lluvia mientras mezcla con los dedos para evitar grumos. Deje reposar 3 minutos y amase suavemente hasta obtener una masa lisa, húmeda y manejable que no se agriete en los bordes.",
-      "Divida en 6 a 8 porciones, forme bolas y aplánelas con las palmas dando forma redonda de unos 1,5 cm de grosor. Cocine en un budare o plancha caliente ligeramente engrasada durante 5 minutos por cada lado hasta formar costra.",
-      "Puede terminarlas al horno a 180 °C por 10 a 15 minutos hasta que suenen huecas al golpearlas, o freírlas en aceite caliente si desea arepas fritas. Ábralas por un borde aún calientes, retire un poco de masa interna si prefiere, unte mantequilla y rellene."
-    ],
-    "etiquetas": [
-      "arepa",
-      "maiz",
-      "harina de maiz",
-      "desayuno",
-      "cena",
-      "vegetariana",
-      "sin gluten",
-      "base"
-    ]
-  },
-  {
-    "id": "arepa_reina_pepiada",
-    "categoriaSlug": "arepas",
-    "categoriaNombre": "Arepas Venezolanas",
-    "titulo": "Arepa Reina Pepiada",
-    "descripcion": "Una de las arepas más célebres de Venezuela: relleno cremoso de pechuga de pollo desmechada con aguacate maduro, mayonesa, cilantro y un toque de limón.",
-    "imagen": "grupo_arepas/img/arepa_reina_pepiada.webp",
-    "audios": {
-      "introduccion": "grupo_arepas/audio/arepa_reina_pepiada_introduccion.mp3",
-      "ingredientes": "grupo_arepas/audio/arepa_reina_pepiada_ingredientes.mp3",
-      "preparacion": "grupo_arepas/audio/arepa_reina_pepiada_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "Arepas recién hechas y calientes (ver Masa base de arepa)",
-      "2 tazas de pechuga de pollo sancochada y desmechada",
-      "1 aguacate maduro triturado",
-      "3 cdas. de mayonesa",
-      "¼ taza de cebolla finamente picada",
-      "Cilantro fresco picado",
-      "Jugo de ½ limón",
-      "Sal y pimienta al gusto"
-    ],
-    "preparacion": [
-      "En un bol mezcle el pollo sancochado y desmechado con el aguacate maduro triturado, la mayonesa, la cebolla finamente picada, el cilantro fresco y el jugo de ½ limón.",
-      "Sazone con sal y pimienta al gusto e integre todo suavemente hasta formar una ensalada cremosa y uniforme.",
-      "Abra las arepas calientes, unte un toque de mantequilla si desea y rellene generosamente con la mezcla de Reina Pepiada."
-    ],
-    "etiquetas": [
-      "arepa",
-      "pollo",
-      "aguacate",
-      "mayonesa",
-      "cilantro",
-      "desayuno",
-      "cena"
-    ]
-  },
-  {
-    "id": "arepa_pelua",
-    "categoriaSlug": "arepas",
-    "categoriaNombre": "Arepas Venezolanas",
-    "titulo": "Arepa Pelúa",
-    "descripcion": "Combinación irresistible de abundante carne mechada guisada bien caliente coronada con queso amarillo rallado fino.",
-    "imagen": "grupo_arepas/img/arepa_pelua.webp",
-    "audios": {
-      "introduccion": "grupo_arepas/audio/arepa_pelua_introduccion.mp3",
-      "ingredientes": "grupo_arepas/audio/arepa_pelua_ingredientes.mp3",
-      "preparacion": "grupo_arepas/audio/arepa_pelua_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "Arepas recién hechas y calientes",
-      "Abundante carne mechada guisada (como la del pabellón criollo)",
-      "Queso amarillo rallado fino al gusto"
-    ],
-    "preparacion": [
-      "Caliente muy bien la carne mechada guisada para que esté jugosa y humeante.",
-      "Abra la arepa caliente, rellénela con abundante carne mechada y corone de inmediato con queso amarillo rallado fino para que se funda con el calor."
-    ],
-    "etiquetas": [
-      "arepa",
-      "carne",
-      "res",
-      "carne mechada",
-      "queso",
-      "queso amarillo",
-      "desayuno",
-      "cena"
-    ]
-  },
-  {
-    "id": "arepa_catira",
-    "categoriaSlug": "arepas",
-    "categoriaNombre": "Arepas Venezolanas",
-    "titulo": "Arepa Catira",
-    "descripcion": "Clásico relleno criollo de pollo desmechado guisado con sofrito venezolano y una generosa porción de queso amarillo rallado.",
-    "imagen": "grupo_arepas/img/arepa_catira.webp",
-    "audios": {
-      "introduccion": "grupo_arepas/audio/arepa_catira_introduccion.mp3",
-      "ingredientes": "grupo_arepas/audio/arepa_catira_ingredientes.mp3",
-      "preparacion": "grupo_arepas/audio/arepa_catira_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "Arepas recién hechas y calientes",
-      "Pollo sancochado y desmechado",
-      "Cebolla, ajo, ají dulce, pimentón y tomate para el sofrito",
-      "Aceite, sal y pimienta al gusto",
-      "Abundante queso amarillo rallado"
-    ],
-    "preparacion": [
-      "Prepare un sofrito en aceite con cebolla, ajo, ají dulce, pimentón y tomate picados hasta ablandar y perfumar.",
-      "Incorpore el pollo desmechado, sazone con sal y pimienta y guise unos minutos hasta que quede jugoso.",
-      "Rellene las arepas calientes con el pollo guisado y corone con abundante queso amarillo rallado."
-    ],
-    "etiquetas": [
-      "arepa",
-      "pollo",
-      "queso",
-      "queso amarillo",
-      "guiso",
-      "desayuno",
-      "cena"
-    ]
-  },
-  {
-    "id": "arepa_domino",
-    "categoriaSlug": "arepas",
-    "categoriaNombre": "Arepas Venezolanas",
-    "titulo": "Arepa Dominó",
-    "descripcion": "El clásico contraste blanco y negro de la mesa venezolana: caraotas negras espesas y queso blanco duro rallado en partes iguales.",
-    "imagen": "grupo_arepas/img/arepa_domino.webp",
-    "audios": {
-      "introduccion": "grupo_arepas/audio/arepa_domino_introduccion.mp3",
-      "ingredientes": "grupo_arepas/audio/arepa_domino_ingredientes.mp3",
-      "preparacion": "grupo_arepas/audio/arepa_domino_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "Arepas recién hechas y calientes",
-      "Caraotas negras guisadas y espesas",
-      "Queso blanco duro rallado en partes iguales"
-    ],
-    "preparacion": [
-      "Caliente las caraotas negras asegurándose de que estén bien espesas para que mantengan firme la arepa.",
-      "Abra las arepas calientes y rellénelas con caraotas negras y queso blanco duro rallado en partes iguales. Sirva de inmediato."
-    ],
-    "etiquetas": [
-      "arepa",
-      "caraotas",
-      "queso",
-      "queso blanco",
-      "vegetariana",
-      "desayuno",
-      "cena"
-    ]
-  },
-  {
-    "id": "arepa_pabellon",
-    "categoriaSlug": "arepas",
-    "categoriaNombre": "Arepas Venezolanas",
-    "titulo": "Arepa Pabellón",
-    "descripcion": "Todo el sabor del plato nacional dentro de una arepa: carne mechada, caraotas negras, tajadas de plátano maduro frito y queso blanco duro rallado.",
-    "imagen": "grupo_arepas/img/arepa_pabellon.webp",
-    "audios": {
-      "introduccion": "grupo_arepas/audio/arepa_pabellon_introduccion.mp3",
-      "ingredientes": "grupo_arepas/audio/arepa_pabellon_ingredientes.mp3",
-      "preparacion": "grupo_arepas/audio/arepa_pabellon_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "Arepas recién hechas y calientes",
-      "Carne mechada guisada",
-      "Caraotas negras espesas",
-      "Tajadas de plátano maduro frito",
-      "Queso blanco duro rallado"
-    ],
-    "preparacion": [
-      "Caliente la carne mechada, las caraotas negras espesas y tenga recién fritas las tajadas de plátano maduro.",
-      "Abra la arepa caliente y combine en su interior la carne mechada, las caraotas negras, las tajadas de plátano y una buena porción de queso blanco duro rallado."
-    ],
-    "etiquetas": [
-      "arepa",
-      "carne",
-      "res",
-      "caraotas",
-      "platano",
-      "tajadas",
-      "queso",
-      "queso blanco",
-      "desayuno",
-      "cena"
-    ]
-  },
-  {
-    "id": "arepa_perico",
-    "categoriaSlug": "arepas",
-    "categoriaNombre": "Arepas Venezolanas",
-    "titulo": "Arepa de Perico",
-    "descripcion": "El desayuno más hogareño de Venezuela: huevos revueltos suaves y jugosos con sofrito de cebolla, tomate y ají dulce.",
-    "imagen": "grupo_arepas/img/arepa_perico.webp",
-    "audios": {
-      "introduccion": "grupo_arepas/audio/arepa_perico_introduccion.mp3",
-      "ingredientes": "grupo_arepas/audio/arepa_perico_ingredientes.mp3",
-      "preparacion": "grupo_arepas/audio/arepa_perico_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "Arepas recién hechas y calientes",
-      "½ cebolla picada en cuadritos",
-      "2 ajíes dulces picados en cuadritos",
-      "2 tomates maduros picados en cuadritos",
-      "4 huevos ligeramente batidos",
-      "Aceite o mantequilla, sal y pimienta al gusto"
-    ],
-    "preparacion": [
-      "Sofría en aceite o mantequilla la cebolla, los ajíes dulces y los tomates picados en cuadritos hasta que ablanden.",
-      "Agregue los 4 huevos ligeramente batidos con sal y pimienta, y revuelva a fuego medio hasta que cuajen suaves y jugosos.",
-      "Rellene las arepas calientes de inmediato y sirva."
-    ],
-    "etiquetas": [
-      "arepa",
-      "huevo",
-      "huevos",
-      "tomate",
-      "vegetariana",
-      "desayuno",
-      "cena",
-      "rapida"
-    ]
-  },
-  {
-    "id": "arepa_sifrina",
-    "categoriaSlug": "arepas",
-    "categoriaNombre": "Arepas Venezolanas",
-    "titulo": "Arepa Sifrina",
-    "descripcion": "La famosa mezcla cremosa de Reina Pepiada coronada con una capa generosa de queso amarillo rallado.",
-    "imagen": "grupo_arepas/img/arepa_sifrina.webp",
-    "audios": {
-      "introduccion": "grupo_arepas/audio/arepa_sifrina_introduccion.mp3",
-      "ingredientes": "grupo_arepas/audio/arepa_sifrina_ingredientes.mp3",
-      "preparacion": "grupo_arepas/audio/arepa_sifrina_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "Arepas recién hechas y calientes",
-      "Mezcla de Reina Pepiada (pollo desmechado, aguacate, mayonesa, cebolla, cilantro y limón)",
-      "Abundante queso amarillo rallado"
-    ],
-    "preparacion": [
-      "Abra las arepas calientes y rellénelas generosamente con la mezcla cremosa de Reina Pepiada.",
-      "Agregue una capa abundante de queso amarillo rallado por encima y sirva de inmediato."
-    ],
-    "etiquetas": [
-      "arepa",
-      "pollo",
-      "aguacate",
-      "queso",
-      "queso amarillo",
-      "desayuno",
-      "cena"
-    ]
-  },
-  {
-    "id": "arepa_llanera",
-    "categoriaSlug": "arepas",
-    "categoriaNombre": "Arepas Venezolanas",
-    "titulo": "Arepa Llanera",
-    "descripcion": "Sabores del llano en cada bocado: tiras de carne de res asada a la plancha, tomate fresco, aguacate y suave queso guayanés.",
-    "imagen": "grupo_arepas/img/arepa_llanera.webp",
-    "audios": {
-      "introduccion": "grupo_arepas/audio/arepa_llanera_introduccion.mp3",
-      "ingredientes": "grupo_arepas/audio/arepa_llanera_ingredientes.mp3",
-      "preparacion": "grupo_arepas/audio/arepa_llanera_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "Arepas recién hechas y calientes",
-      "Tiras finas de carne de res",
-      "Sal y pimienta al gusto",
-      "Rodajas de tomate fresco",
-      "Tajadas de aguacate maduro",
-      "Queso guayanés fresco"
-    ],
-    "preparacion": [
-      "Sazone las tiras finas de carne de res con sal y pimienta y áselas en una plancha o parrilla bien caliente hasta dorar dejándolas jugosas.",
-      "Rellene la arepa caliente con la carne recién asada, rodajas de tomate fresco, tajadas de aguacate y queso guayanés."
-    ],
-    "etiquetas": [
-      "arepa",
-      "carne",
-      "res",
-      "queso",
-      "queso guayanes",
-      "aguacate",
-      "tomate",
-      "desayuno",
-      "cena"
-    ]
-  },
-  {
-    "id": "arepa_cazon",
-    "categoriaSlug": "arepas",
-    "categoriaNombre": "Arepas Venezolanas",
-    "titulo": "Arepa de Cazón Oriental",
-    "descripcion": "Orgullo del oriente venezolano: cazón fresco desmechado y sofrito en aceite onotado con cebolla, cebollín, ajo y ají dulce.",
-    "imagen": "grupo_arepas/img/arepa_cazon.webp",
-    "audios": {
-      "introduccion": "grupo_arepas/audio/arepa_cazon_introduccion.mp3",
-      "ingredientes": "grupo_arepas/audio/arepa_cazon_ingredientes.mp3",
-      "preparacion": "grupo_arepas/audio/arepa_cazon_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "Arepas recién hechas y calientes",
-      "Cazón fresco",
-      "Aceite onotado",
-      "Cebolla, cebollín, ajo y ají dulce picados",
-      "Sal y pimienta al gusto"
-    ],
-    "preparacion": [
-      "Sancoche el cazón fresco en agua con sal, déjelo enfriar y desméchelo eliminando piel y cartílagos.",
-      "Sofríalo en aceite onotado con cebolla, cebollín, ajo, ají dulce y un toque de sal y pimienta hasta obtener un guiso seco y aromático.",
-      "Rellene las arepas calientes con el guiso de cazón y sirva enseguida."
-    ],
-    "etiquetas": [
-      "arepa",
-      "pescado",
-      "cazon",
-      "onoto",
-      "guiso",
-      "oriental",
-      "desayuno",
-      "cena"
-    ]
-  },
-  {
-    "id": "arepa_rumbera",
-    "categoriaSlug": "arepas",
-    "categoriaNombre": "Arepas Venezolanas",
-    "titulo": "Arepa Rumbera",
-    "descripcion": "Clásico festivo venezolano: jugoso pernil de cerdo horneado en tiras o trozos con abundante queso amarillo rallado.",
-    "imagen": "grupo_arepas/img/arepa_rumbera.webp",
-    "audios": {
-      "introduccion": "grupo_arepas/audio/arepa_rumbera_introduccion.mp3",
-      "ingredientes": "grupo_arepas/audio/arepa_rumbera_ingredientes.mp3",
-      "preparacion": "grupo_arepas/audio/arepa_rumbera_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "Arepas recién hechas y calientes",
-      "Pernil de cerdo horneado con un poco de su jugo",
-      "Abundante queso amarillo rallado"
-    ],
-    "preparacion": [
-      "Corte el pernil de cerdo horneado en tiras o trozos pequeños y caliéntelo con un poco de su propio jugo para mantenerlo bien jugoso.",
-      "Sírvalo caliente dentro de la arepa y corone con abundante queso amarillo rallado."
-    ],
-    "etiquetas": [
-      "arepa",
-      "carne",
-      "cerdo",
-      "cochino",
-      "pernil",
-      "queso",
-      "queso amarillo",
-      "desayuno",
-      "cena"
-    ]
-  },
   {
     "id": "bollos_pelones",
     "categoriaSlug": "capital",
@@ -2959,6 +2445,1210 @@
       "vegetariana",
       "vegana",
       "complementaria"
+    ]
+  },
+  {
+    "id": "masa_base_arepa",
+    "categoriaSlug": "arepas",
+    "categoriaNombre": "Arepas Venezolanas",
+    "titulo": "Masa base de arepa",
+    "descripcion": "La receta esencial de toda cocina venezolana: arepas doradas por fuera, suaves por dentro y listas para cualquier relleno tradicional.",
+    "imagen": "grupo_arepas/img/masa_base_arepa.webp",
+    "audios": {
+      "introduccion": "grupo_arepas/audio/masa_base_arepa_introduccion.mp3",
+      "ingredientes": "grupo_arepas/audio/masa_base_arepa_ingredientes.mp3",
+      "preparacion": "grupo_arepas/audio/masa_base_arepa_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "2 tazas de harina de maíz precocida (blanca o amarilla)",
+      "2 ½ tazas de agua tibia",
+      "1 cdta. de sal"
+    ],
+    "preparacion": [
+      "Coloque el agua tibia y la sal en un bol; agregue la harina poco a poco en forma de lluvia mientras mezcla con los dedos para evitar grumos. Deje reposar 3 minutos y amase suavemente hasta obtener una masa lisa, húmeda y manejable que no se agriete en los bordes.",
+      "Divida en 6 a 8 porciones, forme bolas y aplánelas con las palmas dando forma redonda de unos 1,5 cm de grosor. Cocine en un budare o plancha caliente ligeramente engrasada durante 5 minutos por cada lado hasta formar costra.",
+      "Puede terminarlas al horno a 180 °C por 10 a 15 minutos hasta que suenen huecas al golpearlas, o freírlas en aceite caliente si desea arepas fritas. Ábralas por un borde aún calientes, retire un poco de masa interna si prefiere, unte mantequilla y rellene."
+    ],
+    "etiquetas": [
+      "arepa",
+      "maiz",
+      "harina de maiz",
+      "desayuno",
+      "cena",
+      "vegetariana",
+      "sin gluten",
+      "base"
+    ]
+  },
+  {
+    "id": "arepa_reina_pepiada",
+    "categoriaSlug": "arepas",
+    "categoriaNombre": "Arepas Venezolanas",
+    "titulo": "Arepa Reina Pepiada",
+    "descripcion": "Una de las arepas más célebres de Venezuela: relleno cremoso de pechuga de pollo desmechada con aguacate maduro, mayonesa, cilantro y un toque de limón.",
+    "imagen": "grupo_arepas/img/arepa_reina_pepiada.webp",
+    "audios": {
+      "introduccion": "grupo_arepas/audio/arepa_reina_pepiada_introduccion.mp3",
+      "ingredientes": "grupo_arepas/audio/arepa_reina_pepiada_ingredientes.mp3",
+      "preparacion": "grupo_arepas/audio/arepa_reina_pepiada_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "Arepas recién hechas y calientes (ver Masa base de arepa)",
+      "2 tazas de pechuga de pollo sancochada y desmechada",
+      "1 aguacate maduro triturado",
+      "3 cdas. de mayonesa",
+      "¼ taza de cebolla finamente picada",
+      "Cilantro fresco picado",
+      "Jugo de ½ limón",
+      "Sal y pimienta al gusto"
+    ],
+    "preparacion": [
+      "En un bol mezcle el pollo sancochado y desmechado con el aguacate maduro triturado, la mayonesa, la cebolla finamente picada, el cilantro fresco y el jugo de ½ limón.",
+      "Sazone con sal y pimienta al gusto e integre todo suavemente hasta formar una ensalada cremosa y uniforme.",
+      "Abra las arepas calientes, unte un toque de mantequilla si desea y rellene generosamente con la mezcla de Reina Pepiada."
+    ],
+    "etiquetas": [
+      "arepa",
+      "pollo",
+      "aguacate",
+      "mayonesa",
+      "cilantro",
+      "desayuno",
+      "cena"
+    ]
+  },
+  {
+    "id": "arepa_pelua",
+    "categoriaSlug": "arepas",
+    "categoriaNombre": "Arepas Venezolanas",
+    "titulo": "Arepa Pelúa",
+    "descripcion": "Combinación irresistible de abundante carne mechada guisada bien caliente coronada con queso amarillo rallado fino.",
+    "imagen": "grupo_arepas/img/arepa_pelua.webp",
+    "audios": {
+      "introduccion": "grupo_arepas/audio/arepa_pelua_introduccion.mp3",
+      "ingredientes": "grupo_arepas/audio/arepa_pelua_ingredientes.mp3",
+      "preparacion": "grupo_arepas/audio/arepa_pelua_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "Arepas recién hechas y calientes",
+      "Abundante carne mechada guisada (como la del pabellón criollo)",
+      "Queso amarillo rallado fino al gusto"
+    ],
+    "preparacion": [
+      "Caliente muy bien la carne mechada guisada para que esté jugosa y humeante.",
+      "Abra la arepa caliente, rellénela con abundante carne mechada y corone de inmediato con queso amarillo rallado fino para que se funda con el calor."
+    ],
+    "etiquetas": [
+      "arepa",
+      "carne",
+      "res",
+      "carne mechada",
+      "queso",
+      "queso amarillo",
+      "desayuno",
+      "cena"
+    ]
+  },
+  {
+    "id": "arepa_catira",
+    "categoriaSlug": "arepas",
+    "categoriaNombre": "Arepas Venezolanas",
+    "titulo": "Arepa Catira",
+    "descripcion": "Clásico relleno criollo de pollo desmechado guisado con sofrito venezolano y una generosa porción de queso amarillo rallado.",
+    "imagen": "grupo_arepas/img/arepa_catira.webp",
+    "audios": {
+      "introduccion": "grupo_arepas/audio/arepa_catira_introduccion.mp3",
+      "ingredientes": "grupo_arepas/audio/arepa_catira_ingredientes.mp3",
+      "preparacion": "grupo_arepas/audio/arepa_catira_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "Arepas recién hechas y calientes",
+      "Pollo sancochado y desmechado",
+      "Cebolla, ajo, ají dulce, pimentón y tomate para el sofrito",
+      "Aceite, sal y pimienta al gusto",
+      "Abundante queso amarillo rallado"
+    ],
+    "preparacion": [
+      "Prepare un sofrito en aceite con cebolla, ajo, ají dulce, pimentón y tomate picados hasta ablandar y perfumar.",
+      "Incorpore el pollo desmechado, sazone con sal y pimienta y guise unos minutos hasta que quede jugoso.",
+      "Rellene las arepas calientes con el pollo guisado y corone con abundante queso amarillo rallado."
+    ],
+    "etiquetas": [
+      "arepa",
+      "pollo",
+      "queso",
+      "queso amarillo",
+      "guiso",
+      "desayuno",
+      "cena"
+    ]
+  },
+  {
+    "id": "arepa_domino",
+    "categoriaSlug": "arepas",
+    "categoriaNombre": "Arepas Venezolanas",
+    "titulo": "Arepa Dominó",
+    "descripcion": "El clásico contraste blanco y negro de la mesa venezolana: caraotas negras espesas y queso blanco duro rallado en partes iguales.",
+    "imagen": "grupo_arepas/img/arepa_domino.webp",
+    "audios": {
+      "introduccion": "grupo_arepas/audio/arepa_domino_introduccion.mp3",
+      "ingredientes": "grupo_arepas/audio/arepa_domino_ingredientes.mp3",
+      "preparacion": "grupo_arepas/audio/arepa_domino_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "Arepas recién hechas y calientes",
+      "Caraotas negras guisadas y espesas",
+      "Queso blanco duro rallado en partes iguales"
+    ],
+    "preparacion": [
+      "Caliente las caraotas negras asegurándose de que estén bien espesas para que mantengan firme la arepa.",
+      "Abra las arepas calientes y rellénelas con caraotas negras y queso blanco duro rallado en partes iguales. Sirva de inmediato."
+    ],
+    "etiquetas": [
+      "arepa",
+      "caraotas",
+      "queso",
+      "queso blanco",
+      "vegetariana",
+      "desayuno",
+      "cena"
+    ]
+  },
+  {
+    "id": "arepa_pabellon",
+    "categoriaSlug": "arepas",
+    "categoriaNombre": "Arepas Venezolanas",
+    "titulo": "Arepa Pabellón",
+    "descripcion": "Todo el sabor del plato nacional dentro de una arepa: carne mechada, caraotas negras, tajadas de plátano maduro frito y queso blanco duro rallado.",
+    "imagen": "grupo_arepas/img/arepa_pabellon.webp",
+    "audios": {
+      "introduccion": "grupo_arepas/audio/arepa_pabellon_introduccion.mp3",
+      "ingredientes": "grupo_arepas/audio/arepa_pabellon_ingredientes.mp3",
+      "preparacion": "grupo_arepas/audio/arepa_pabellon_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "Arepas recién hechas y calientes",
+      "Carne mechada guisada",
+      "Caraotas negras espesas",
+      "Tajadas de plátano maduro frito",
+      "Queso blanco duro rallado"
+    ],
+    "preparacion": [
+      "Caliente la carne mechada, las caraotas negras espesas y tenga recién fritas las tajadas de plátano maduro.",
+      "Abra la arepa caliente y combine en su interior la carne mechada, las caraotas negras, las tajadas de plátano y una buena porción de queso blanco duro rallado."
+    ],
+    "etiquetas": [
+      "arepa",
+      "carne",
+      "res",
+      "caraotas",
+      "platano",
+      "tajadas",
+      "queso",
+      "queso blanco",
+      "desayuno",
+      "cena"
+    ]
+  },
+  {
+    "id": "arepa_perico",
+    "categoriaSlug": "arepas",
+    "categoriaNombre": "Arepas Venezolanas",
+    "titulo": "Arepa de Perico",
+    "descripcion": "El desayuno más hogareño de Venezuela: huevos revueltos suaves y jugosos con sofrito de cebolla, tomate y ají dulce.",
+    "imagen": "grupo_arepas/img/arepa_perico.webp",
+    "audios": {
+      "introduccion": "grupo_arepas/audio/arepa_perico_introduccion.mp3",
+      "ingredientes": "grupo_arepas/audio/arepa_perico_ingredientes.mp3",
+      "preparacion": "grupo_arepas/audio/arepa_perico_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "Arepas recién hechas y calientes",
+      "½ cebolla picada en cuadritos",
+      "2 ajíes dulces picados en cuadritos",
+      "2 tomates maduros picados en cuadritos",
+      "4 huevos ligeramente batidos",
+      "Aceite o mantequilla, sal y pimienta al gusto"
+    ],
+    "preparacion": [
+      "Sofría en aceite o mantequilla la cebolla, los ajíes dulces y los tomates picados en cuadritos hasta que ablanden.",
+      "Agregue los 4 huevos ligeramente batidos con sal y pimienta, y revuelva a fuego medio hasta que cuajen suaves y jugosos.",
+      "Rellene las arepas calientes de inmediato y sirva."
+    ],
+    "etiquetas": [
+      "arepa",
+      "huevo",
+      "huevos",
+      "tomate",
+      "vegetariana",
+      "desayuno",
+      "cena",
+      "rapida"
+    ]
+  },
+  {
+    "id": "arepa_sifrina",
+    "categoriaSlug": "arepas",
+    "categoriaNombre": "Arepas Venezolanas",
+    "titulo": "Arepa Sifrina",
+    "descripcion": "La famosa mezcla cremosa de Reina Pepiada coronada con una capa generosa de queso amarillo rallado.",
+    "imagen": "grupo_arepas/img/arepa_sifrina.webp",
+    "audios": {
+      "introduccion": "grupo_arepas/audio/arepa_sifrina_introduccion.mp3",
+      "ingredientes": "grupo_arepas/audio/arepa_sifrina_ingredientes.mp3",
+      "preparacion": "grupo_arepas/audio/arepa_sifrina_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "Arepas recién hechas y calientes",
+      "Mezcla de Reina Pepiada (pollo desmechado, aguacate, mayonesa, cebolla, cilantro y limón)",
+      "Abundante queso amarillo rallado"
+    ],
+    "preparacion": [
+      "Abra las arepas calientes y rellénelas generosamente con la mezcla cremosa de Reina Pepiada.",
+      "Agregue una capa abundante de queso amarillo rallado por encima y sirva de inmediato."
+    ],
+    "etiquetas": [
+      "arepa",
+      "pollo",
+      "aguacate",
+      "queso",
+      "queso amarillo",
+      "desayuno",
+      "cena"
+    ]
+  },
+  {
+    "id": "arepa_llanera",
+    "categoriaSlug": "arepas",
+    "categoriaNombre": "Arepas Venezolanas",
+    "titulo": "Arepa Llanera",
+    "descripcion": "Sabores del llano en cada bocado: tiras de carne de res asada a la plancha, tomate fresco, aguacate y suave queso guayanés.",
+    "imagen": "grupo_arepas/img/arepa_llanera.webp",
+    "audios": {
+      "introduccion": "grupo_arepas/audio/arepa_llanera_introduccion.mp3",
+      "ingredientes": "grupo_arepas/audio/arepa_llanera_ingredientes.mp3",
+      "preparacion": "grupo_arepas/audio/arepa_llanera_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "Arepas recién hechas y calientes",
+      "Tiras finas de carne de res",
+      "Sal y pimienta al gusto",
+      "Rodajas de tomate fresco",
+      "Tajadas de aguacate maduro",
+      "Queso guayanés fresco"
+    ],
+    "preparacion": [
+      "Sazone las tiras finas de carne de res con sal y pimienta y áselas en una plancha o parrilla bien caliente hasta dorar dejándolas jugosas.",
+      "Rellene la arepa caliente con la carne recién asada, rodajas de tomate fresco, tajadas de aguacate y queso guayanés."
+    ],
+    "etiquetas": [
+      "arepa",
+      "carne",
+      "res",
+      "queso",
+      "queso guayanes",
+      "aguacate",
+      "tomate",
+      "desayuno",
+      "cena"
+    ]
+  },
+  {
+    "id": "arepa_cazon",
+    "categoriaSlug": "arepas",
+    "categoriaNombre": "Arepas Venezolanas",
+    "titulo": "Arepa de Cazón Oriental",
+    "descripcion": "Orgullo del oriente venezolano: cazón fresco desmechado y sofrito en aceite onotado con cebolla, cebollín, ajo y ají dulce.",
+    "imagen": "grupo_arepas/img/arepa_cazon.webp",
+    "audios": {
+      "introduccion": "grupo_arepas/audio/arepa_cazon_introduccion.mp3",
+      "ingredientes": "grupo_arepas/audio/arepa_cazon_ingredientes.mp3",
+      "preparacion": "grupo_arepas/audio/arepa_cazon_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "Arepas recién hechas y calientes",
+      "Cazón fresco",
+      "Aceite onotado",
+      "Cebolla, cebollín, ajo y ají dulce picados",
+      "Sal y pimienta al gusto"
+    ],
+    "preparacion": [
+      "Sancoche el cazón fresco en agua con sal, déjelo enfriar y desméchelo eliminando piel y cartílagos.",
+      "Sofríalo en aceite onotado con cebolla, cebollín, ajo, ají dulce y un toque de sal y pimienta hasta obtener un guiso seco y aromático.",
+      "Rellene las arepas calientes con el guiso de cazón y sirva enseguida."
+    ],
+    "etiquetas": [
+      "arepa",
+      "pescado",
+      "cazon",
+      "onoto",
+      "guiso",
+      "oriental",
+      "desayuno",
+      "cena"
+    ]
+  },
+  {
+    "id": "arepa_rumbera",
+    "categoriaSlug": "arepas",
+    "categoriaNombre": "Arepas Venezolanas",
+    "titulo": "Arepa Rumbera",
+    "descripcion": "Clásico festivo venezolano: jugoso pernil de cerdo horneado en tiras o trozos con abundante queso amarillo rallado.",
+    "imagen": "grupo_arepas/img/arepa_rumbera.webp",
+    "audios": {
+      "introduccion": "grupo_arepas/audio/arepa_rumbera_introduccion.mp3",
+      "ingredientes": "grupo_arepas/audio/arepa_rumbera_ingredientes.mp3",
+      "preparacion": "grupo_arepas/audio/arepa_rumbera_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "Arepas recién hechas y calientes",
+      "Pernil de cerdo horneado con un poco de su jugo",
+      "Abundante queso amarillo rallado"
+    ],
+    "preparacion": [
+      "Corte el pernil de cerdo horneado en tiras o trozos pequeños y caliéntelo con un poco de su propio jugo para mantenerlo bien jugoso.",
+      "Sírvalo caliente dentro de la arepa y corone con abundante queso amarillo rallado."
+    ],
+    "etiquetas": [
+      "arepa",
+      "carne",
+      "cerdo",
+      "cochino",
+      "pernil",
+      "queso",
+      "queso amarillo",
+      "desayuno",
+      "cena"
+    ]
+  },
+  {
+    "id": "pabellon_criollo",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Pabellón criollo",
+    "descripcion": "El plato nacional por excelencia de Venezuela: carne mechada jugosa, caraotas negras aromáticas, arroz blanco suelto y tajadas dulces de plátano maduro.",
+    "imagen": "grupo_emblematicos/img/pabellon_criollo.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/pabellon_criollo_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/pabellon_criollo_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/pabellon_criollo_instrucciones.mp3"
+    },
+    "ingredientes": [
+      {
+        "subtitulo": "Carne mechada",
+        "items": [
+          "1 kg de falda de res",
+          "1 cebolla grande picada",
+          "1 pimentón rojo picado",
+          "4 ajíes dulces picados",
+          "4 dientes de ajo machacados",
+          "2 tomates maduros rallados",
+          "1 rama de cebollín picada",
+          "3 cdas. de aceite onotado",
+          "1 cdta. de comino",
+          "1 cda. de salsa inglesa",
+          "Sal y pimienta al gusto"
+        ]
+      },
+      {
+        "subtitulo": "Caraotas negras",
+        "items": [
+          "500 g de caraotas negras remojadas desde la noche anterior",
+          "1 cebolla mediana picada",
+          "4 ajíes dulces picados",
+          "3 dientes de ajo machacados",
+          "½ pimentón picado",
+          "1 cdta. de comino",
+          "2 cdas. de aceite",
+          "1 cda. de papelón rallado o azúcar (opcional)",
+          "Cilantro fresco y sal al gusto"
+        ]
+      },
+      {
+        "subtitulo": "Arroz blanco y tajadas",
+        "items": [
+          "2 tazas de arroz blanco y 4 tazas de agua",
+          "2 cdas. de aceite, 1 diente de ajo machacado y sal al gusto",
+          "2 plátanos maduros pelados y cortados en lonjas diagonales",
+          "Aceite vegetal para freír"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Carne mechada: Cocine la falda en abundante agua con sal hasta que esté muy blanda (1 hora en olla de presión o 2 horas en olla tradicional). Deje enfriar y desmeche en hebras finas. En un caldero con aceite onotado sofría cebolla, cebollín, ajo, pimentón y ajíes; agregue el tomate, comino, salsa inglesa, sal, pimienta y la carne desmechada junto con ½ taza del caldo de cocción. Cocine a fuego bajo 15 minutos hasta que quede jugosa.",
+      "Caraotas negras: Escurra las caraotas remojadas y cocínelas en agua fresca abundante hasta ablandar. Aparte, sofría en aceite la cebolla, ajo, pimentón y ajíes con comino; incorpore el sofrito a las caraotas, añada sal, papelón (si desea) y cilantro, y cocine a fuego bajo hasta que el caldo espese ligeramente.",
+      "Arroz y tajadas: Sofría el ajo en aceite, agregue el arroz y el agua con sal; tape al secar y cocine a fuego mínimo 15 minutos. Fría las lonjas de plátano en aceite caliente hasta dorar por ambos lados y escurra. Sirva los cuatro componentes juntos en el plato."
+    ],
+    "etiquetas": [
+      "carne",
+      "res",
+      "caraotas",
+      "arroz",
+      "platano",
+      "tajadas",
+      "onoto",
+      "almuerzo",
+      "tradicional",
+      "emblematico"
+    ],
+    "nota": "Puede coronarse con un huevo frito encima para servir el clásico «pabellón a caballo»."
+  },
+  {
+    "id": "hallacas_navidenas",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Hallacas navideñas",
+    "descripcion": "El alma de la Navidad venezolana: masa suave de maíz teñida con onoto, rellena de un guiso festivo de tres carnes y adornos, envuelta en hojas de plátano.",
+    "imagen": "grupo_emblematicos/img/hallacas_navidenas.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/hallacas_navidenas_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/hallacas_navidenas_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/hallacas_navidenas_instrucciones.mp3"
+    },
+    "ingredientes": [
+      {
+        "subtitulo": "Guiso",
+        "items": [
+          "1 kg de carne de res, 1 kg de pulpa de cerdo y 1 kg de pechuga de gallina o pollo (en cubos pequeños)",
+          "2 cebollas grandes picadas y 1 cabeza de ajo machacada",
+          "2 ramas de ajoporro picadas y 1 manojo de cebollín picado",
+          "2 pimentones rojos picados y 10 ajíes dulces picados",
+          "4 tomates maduros rallados",
+          "½ taza de alcaparras y ½ taza de encurtidos en vinagre picados",
+          "1 taza de vino dulce de cocina y 100 g de papelón rallado",
+          "½ taza de aceite onotado",
+          "2 cdas. de salsa inglesa y 1 cda. de comino",
+          "3 cdas. de harina de maíz (para espesar)",
+          "Sal y pimienta al gusto"
+        ]
+      },
+      {
+        "subtitulo": "Masa",
+        "items": [
+          "1 kg de harina de maíz precocida",
+          "5 tazas de caldo de gallina tibio",
+          "½ taza de aceite onotado",
+          "Sal al gusto"
+        ]
+      },
+      {
+        "subtitulo": "Adornos y armado",
+        "items": [
+          "2 cebollas en aros y 2 pimentones rojos en tiras",
+          "Aceitunas rellenas, pasas, tocino cocido en tiras y almendras (opcional)",
+          "50 hojas de plátano limpias y cortadas",
+          "Aceite onotado para engrasar las hojas y rollo de hilo pabilo"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Guiso: En un caldero grande con aceite onotado sofría la cebolla, ajoporro, cebollín, ajo, pimentón y ajíes. Agregue los tomates, las carnes, el vino, salsa inglesa, papelón, comino, alcaparras, encurtidos, sal y pimienta. Cocine a fuego medio-bajo por 1 hora y 30 minutos hasta ablandar las carnes. Disuelva las 3 cdas. de harina de maíz en ½ taza de caldo y agréguela para espesar. Deje enfriar por completo (idealmente de un día para otro).",
+      "Masa y armado: Amase la harina de maíz con el caldo tibio, la sal y el aceite onotado hasta obtener una masa suave y uniforme. Unte el centro de una hoja de plátano con aceite onotado, extienda una bola de masa en un círculo delgado, coloque 2 a 3 cucharadas de guiso en el centro y distribuya encima los adornos (aros de cebolla, tiras de pimentón, aceitunas, pasas y tocino). Doble la hoja formando un paquete rectangular, envuelva con una hoja faja y amarre firmemente con pabilo.",
+      "Cocción: Introduzca las hallacas en una olla grande con abundante agua hirviendo y sal, y cocine por 1 hora. Retire, escurra en posición vertical y deje reposar antes de servir."
+    ],
+    "etiquetas": [
+      "carne",
+      "res",
+      "cerdo",
+      "cochino",
+      "pollo",
+      "gallina",
+      "maiz",
+      "guiso",
+      "navidad",
+      "onoto",
+      "hoja de platano",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "asado_negro",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Asado negro",
+    "descripcion": "Corte cilíndrico de res (muchacho redondo) dorado en papelón quemado y cocido lentamente en una salsa oscura, espesa y ligeramente dulce.",
+    "imagen": "grupo_emblematicos/img/asado_negro.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/asado_negro_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/asado_negro_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/asado_negro_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 pieza de muchacho redondo (1,5 a 2 kg), limpio de grasa externa",
+      "250 g de papelón rallado (panela)",
+      "1 taza de aceite vegetal",
+      "2 cebollas grandes, 6 dientes de ajo, 1 pimentón rojo, 2 ramas de cebollín y 3 ajíes dulces (licuados o finamente picados)",
+      "1 taza de vino tinto seco y 2 tazas de caldo de res o agua",
+      "1 cda. de salsa inglesa, sal, pimienta negra y comino al gusto"
+    ],
+    "preparacion": [
+      "Adobo: Marina la carne el día anterior con los aliños licuados, salsa inglesa, sal, pimienta y comino. Reserva los jugos del adobo.",
+      "Sellado: En un caldero grueso a fuego medio-alto, calienta el aceite y agrega el papelón. Cuando burbujee y tome un color marrón muy oscuro (sin quemarse al punto de amargar), introduce la carne escurrida y dórala uniformemente por todos sus lados hasta formar una costra negra.",
+      "Cocción: Añade los aliños reservados, el vino tinto y el caldo. Tapa y cocina a fuego bajo durante 2 horas y media a 3 horas, volteando la carne ocasionalmente y agregando más líquido si se seca, hasta que esté muy tierna.",
+      "Salsa: Retira la carne, déjala reposar 15 minutos y rebánala. Licúa o cuela la salsa del caldero para dejarla tersa y baña las ruedas de carne antes de servir."
+    ],
+    "etiquetas": [
+      "carne",
+      "res",
+      "asado negro",
+      "muchacho redondo",
+      "papelon",
+      "guiso",
+      "almuerzo",
+      "emblematico",
+      "tradicional"
+    ]
+  },
+  {
+    "id": "sopa_mondongo",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Sopa de mondongo",
+    "descripcion": "Sopa espesa y sustanciosa a base de panza de res, pata de ganado, garbanzos, tubérculos, plátano maduro y jojotos.",
+    "imagen": "grupo_emblematicos/img/sopa_mondongo.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/sopa_mondongo_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/sopa_mondongo_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/sopa_mondongo_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1,5 kg de mondongo (panza de res) bien limpio y 1 pata de res picada en trozos",
+      "Jugo de 3 limones y bicarbonato para lavar",
+      "½ kg de papas, ½ kg de yuca, ½ kg de ocumo y ½ kg de auyama (calabaza)",
+      "2 plátanos maduros y 2 jojotos (mazorcas de maíz) en ruedas",
+      "1 taza de garbanzos remojados desde la víspera",
+      "Sofrito: 2 cebollas, 1 pimentón rojo, 5 dientes de ajo, 4 ajíes dulces, 1 rama de ajoporro (puerro), cebollín, cilantro y perejil",
+      "2 cdas. de aceite onotado (achiotado), 1 cda. de alcaparras, sal, pimienta y comino"
+    ],
+    "preparacion": [
+      "Limpieza: Frota el mondongo con limón y bicarbonato, enjuaga bien con agua tibia y córtalo en cuadros pequeños.",
+      "Cocción base: Hierve la pata de res y los garbanzos en una olla grande con abundante agua durante 1 hora. Agrega el mondongo y cocina 1 hora más (o 40 minutos en olla de presión) hasta que ablanden.",
+      "Verduras: Incorpora los jojotos, el ocumo, la yuca, las papas, la auyama y los plátanos en trozos medianos.",
+      "Sofrito: Aparte, sofríe en aceite onotado todos los aliños picados junto con las alcaparras. Viértelo en la sopa, ajusta sal, pimienta y comino, y cocina 25 minutos más hasta que la auyama espese el caldo. Termina con cilantro fresco picado."
+    ],
+    "etiquetas": [
+      "carne",
+      "res",
+      "mondongo",
+      "sopa",
+      "sancocho",
+      "garbanzos",
+      "yuca",
+      "auyama",
+      "papa",
+      "platano",
+      "jojoto",
+      "onoto",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "pernil_cochino",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Pernil de cochino",
+    "descripcion": "Pierna de cerdo horneada lentamente con un adobo cítrico y especiado hasta quedar jugosa por dentro y con la piel dorada y crujiente.",
+    "imagen": "grupo_emblematicos/img/pernil_cochino.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/pernil_cochino_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/pernil_cochino_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/pernil_cochino_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 pernil de cochino (4 a 5 kg) con su piel y capa de grasa",
+      "1 cabeza de ajo machacada, 2 cebollas grandes y 1 pimentón rojo licuados",
+      "1 taza de jugo de naranja agria (o mezcla de naranja dulce y limón) y ½ taza de vino tinto o cerveza negra",
+      "3 cdas. de salsa inglesa y 2 cdas. de mostaza",
+      "1 cda. de orégano seco, 1 cdta. de comino, sal gruesa y pimienta negra recién molida"
+    ],
+    "preparacion": [
+      "Preparación de la pieza: Haz cortes superficiales en forma de rombos sobre el cuero del pernil y pincha profundamente la carne con un cuchillo fino.",
+      "Marinado: Mezcla todos los condimentos y unta vigorosamente el pernil, introduciendo adobo en las incisiones. Cubre y refrigera por 24 a 48 horas, volteándolo un par de veces.",
+      "Horneado lento: Precalienta el horno a 160 °C. Coloca el pernil en una bandeja con la piel hacia arriba, vierte el líquido del marinado, cubre con papel aluminio y hornea a razón de 45 a 50 minutos por kilo (aprox. 3 horas y media a 4 horas), bañándolo cada hora con sus propios jugos.",
+      "Dorado: Retira el papel aluminio, sube la temperatura a 220 °C y hornea 30 a 40 minutos más hasta que la piel quede crujiente y dorada. Deja reposar 20 minutos antes de rebanar."
+    ],
+    "etiquetas": [
+      "carne",
+      "cerdo",
+      "cochino",
+      "pernil",
+      "horno",
+      "navidad",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "sanguche_pernil",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Sánguche de pernil",
+    "descripcion": "Bocadillo callejero clásico venezolano preparado con pan canilla tostado, jugoso pernil horneado, su jugo concentrado, tomate y salsa de ajo.",
+    "imagen": "grupo_emblematicos/img/sanguche_pernil.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/sanguche_pernil_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/sanguche_pernil_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/sanguche_pernil_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "4 panes tipo canilla (baguette suave) o pan francés grande",
+      "600 g de pernil de cochino horneado, rebanado fino o desmechado",
+      "1 taza del jugo concentrado de la cocción del pernil (desgrasado parcialmente)",
+      "2 tomates maduros en rodajas finas y hojas de lechuga fresca",
+      "Salsa de ajo o mayonesa con ajo, mostaza y salsa picante al gusto"
+    ],
+    "preparacion": [
+      "Calentado: Calienta las lonjas o hebras de pernil en una plancha o sartén junto con el jugo de cocción hasta que queden jugosas y ligeramente doradas en los bordes.",
+      "Armado: Abre el pan longitudinalmente sin separarlo del todo y tuéstalo ligeramente por dentro en la plancha.",
+      "Montaje: Unta ambas tapas con salsa de ajo y un toque de mostaza. Coloca una cama generosa de pernil caliente, baña con dos cucharadas de su jugo sobre la miga del pan, corona con tomate, lechuga y picante al gusto."
+    ],
+    "etiquetas": [
+      "carne",
+      "cerdo",
+      "cochino",
+      "pernil",
+      "sanguche",
+      "pan",
+      "tomate",
+      "cena",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "tequenos",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Tequeños",
+    "descripcion": "El pasapalo rey de las fiestas venezolanas: deditos de queso blanco semiduro envueltos en masa crujiente de harina de trigo y fritos hasta dorar.",
+    "imagen": "grupo_emblematicos/img/tequenos.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/tequenos_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/tequenos_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/tequenos_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "500 g de harina de trigo todo uso y 100 g de mantequilla o manteca vegetal fría",
+      "1 huevo, ½ cdta. de sal, 1 cdta. de azúcar y ½ taza de agua fría (aproximadamente)",
+      "500 g de queso blanco semiduro (tipo queso llanero, palmita o paisa) cortado en bastones de 7 × 1,5 cm",
+      "Abundante aceite vegetal para freír"
+    ],
+    "preparacion": [
+      "Masa: Haz un volcán con la harina, la sal y el azúcar. Agrega la mantequilla fría en cubos y frota con los dedos hasta obtener una textura arenosa. Añade el huevo y el agua poco a poco amasando hasta lograr una masa lisa, elástica y que no se pegue. Deja reposar tapada 30 minutos.",
+      "Formado: Estira la masa con rodillo hasta un grosor de 2 mm formando un rectángulo y corta tiras de 2 cm de ancho.",
+      "Enrollado: Toma un bastón de queso, cubre primero los extremos superiores e inferiores con masa y luego enrolla la tira en espiral de abajo hacia arriba, superponiendo ligeramente cada vuelta para sellar bien y evitar que el queso se escape al freír.",
+      "Fritura: Fríe en aceite caliente (175 °C) en tandas pequeñas durante 2 a 3 minutos hasta que estén dorados y crujientes. Escurre sobre papel absorbente."
+    ],
+    "etiquetas": [
+      "queso",
+      "queso blanco",
+      "tequenos",
+      "pasapalo",
+      "merienda",
+      "desayuno",
+      "vegetariana",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "pan_de_jamon",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Pan de jamón",
+    "descripcion": "Infaltable de la mesa navideña venezolana: pan suave enrollado y relleno con jamón ahumado, tocineta, aceitunas verdes y uvas pasas.",
+    "imagen": "grupo_emblematicos/img/pan_de_jamon.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/pan_de_jamon_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/pan_de_jamon_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/pan_de_jamon_instrucciones.mp3"
+    },
+    "ingredientes": [
+      {
+        "subtitulo": "Masa",
+        "items": [
+          "500 g de harina de trigo fuerza",
+          "10 g de levadura seca instantánea y 200 ml de leche tibia",
+          "60 g de azúcar y 60 g de mantequilla derretida",
+          "1 huevo y 1 cdta. de sal"
+        ]
+      },
+      {
+        "subtitulo": "Relleno y barniz",
+        "items": [
+          "400 g de jamón ahumado en lonjas y 150 g de tocineta (panceta) ahumada en tiras",
+          "100 g de aceitunas verdes rellenas de pimentón y 80 g de uvas pasas negras",
+          "2 cdas. de papelón rallado (opcional)",
+          "Barniz: 1 yema de huevo batida con 1 cda. de leche y 1 cdta. de papelón"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Leudado inicial: Disuelve la levadura y una pizca de azúcar en la leche tibia; deja espumar 10 minutos. Mezcla con harina, azúcar restante, sal, huevo y mantequilla. Amasa 10 minutos hasta que esté elástica. Forma una bola, tapa y deja levar 1 hora hasta duplicar volumen.",
+      "Armado: Desgasifica la masa y estírala en un rectángulo de 40 × 30 cm y 4 mm de grosor. Coloca una hilera de aceitunas en el borde superior. Cubre el resto con capas de jamón, la tocineta previamente dorada a medias, las pasas y un toque de papelón rallado.",
+      "Enrollado: Enrolla firmemente desde el borde de las aceitunas hacia abajo, doblando los extremos laterales hacia adentro para sellar. Coloca en una bandeja engrasada con el cierre hacia abajo, pincha la superficie con un tenedor y deja levar 40 minutos más.",
+      "Horneado: Barniza con la mezcla de yema y hornea a 180 °C durante 30 a 35 minutos hasta que tome un color dorado brillante."
+    ],
+    "etiquetas": [
+      "carne",
+      "cerdo",
+      "cochino",
+      "jamon",
+      "pan",
+      "pan de jamon",
+      "papelon",
+      "horno",
+      "navidad",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "chupe_gallina",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Chupe (Chupe de gallina o pollo)",
+    "descripcion": "Sopa cremosa y reconfortante de origen andino con pollo o gallina desmechada, papas tiernas, maíz dulce, queso blanco y crema de leche.",
+    "imagen": "grupo_emblematicos/img/chupe_gallina.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/chupe_gallina_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/chupe_gallina_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/chupe_gallina_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 pechuga grande de pollo o gallina cocida y desmechada (reservar 1,5 litros de su caldo)",
+      "500 g de papas blancas picadas en cubos pequeños y 2 jojotos desgranados (maíz dulce)",
+      "1 cebolla blanca, 2 ramas de cebollín, 3 dientes de ajo, 1 rama de cilantro y 1 ramita de guascas (opcional)",
+      "250 ml de leche líquida y 150 ml de crema de leche (nata)",
+      "200 g de queso blanco fresco en cubitos",
+      "2 cdas. de mantequilla, sal y pimienta blanca"
+    ],
+    "preparacion": [
+      "Sofrito: En una olla, derrite la mantequilla y sofríe la cebolla, el cebollín y el ajo finamente picados hasta transparentar.",
+      "Base: Añade el caldo de pollo caliente, los granos de jojoto y las papas. Cocina a fuego medio durante 20 minutos hasta que las papas estén muy blandas y ayuden a espesar el caldo (puedes pisar algunas contra la pared de la olla).",
+      "Cremosidad: Incorpora el pollo desmechado, la leche y el cilantro picado. Cocina 5 minutos a fuego bajo sin que hierva a borbotones.",
+      "Acabado: Retira del fuego, agrega la crema de leche y los cubos de queso blanco para que se fundan ligeramente con el calor residual. Rectifica sal y pimienta."
+    ],
+    "etiquetas": [
+      "pollo",
+      "gallina",
+      "sopa",
+      "crema",
+      "chupe",
+      "papa",
+      "jojoto",
+      "maiz",
+      "queso",
+      "leche",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "mute_andino",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Mute (Mute andino)",
+    "descripcion": "Sopa espesa y tradicional de los Andes venezolanos preparada con callos, pata de res, carne de cerdo, maíz pelado, garbanzos y abundantes verduras.",
+    "imagen": "grupo_emblematicos/img/mute_andino.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/mute_andino_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/mute_andino_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/mute_andino_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 kg de callos (mondongo) limpios y picados en cuadros, 1 pata de res troceada y 250 g de carne de cerdo magra en trozos",
+      "1 taza de maíz pelado cocido o mote y 1 taza de garbanzos previamente remojados",
+      "500 g de papas, 300 g de auyama, 250 g de apio (arracacha) o yuca, 1 taza de repollo picado y 1 zanahoria en cubos",
+      "Sofrito: 2 cebollas, 4 dientes de ajo, 3 ramas de cebollín, 1 pimentón, cilantro, perejil, comino, onoto, sal y pimienta"
+    ],
+    "preparacion": [
+      "Cocción de carnes: Cocina en abundante agua la pata de res y los garbanzos por 1 hora. Agrega los callos y el cerdo, y cocina hasta que todo esté blando.",
+      "Granos y verduras: Incorpora el maíz pelado, la zanahoria, el repollo, la yuca o apio, las papas y la auyama en cubos pequeños. Cocina hasta que las verduras se deshagan parcialmente y espesen el caldo.",
+      "Sazón: Prepara un sofrito con todos los aliños picados en aceite con onoto y comino; incorpóralo a la olla 15 minutos antes de apagar. Sirve bien caliente con cilantro fresco y picante criollo."
+    ],
+    "etiquetas": [
+      "carne",
+      "res",
+      "cerdo",
+      "cochino",
+      "mondongo",
+      "mute",
+      "sopa",
+      "sancocho",
+      "garbanzos",
+      "maiz",
+      "papa",
+      "auyama",
+      "yuca",
+      "onoto",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "cachapas",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Cachapas",
+    "descripcion": "Tortitas gruesas y ligeramente dulces de maíz tierno molido, asadas en budare o plancha y dobladas con abundante mantequilla y queso de mano.",
+    "imagen": "grupo_emblematicos/img/cachapas.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/cachapas_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/cachapas_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/cachapas_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "4 tazas de granos de maíz tierno (jojoto fresco desgranado)",
+      "½ taza de leche y 2 a 3 cdas. de azúcar (según la dulzura natural del maíz)",
+      "1 huevo (opcional, ayuda a dar estructura) y 2 cdas. de harina de maíz precocida (si la mezcla queda muy líquida)",
+      "1 cdta. de sal y 2 cdas. de mantequilla derretida",
+      "Queso de mano (o mozzarella fresco en discos) y mantequilla para rellenar"
+    ],
+    "preparacion": [
+      "Molienda: Licúa o procesa los granos de maíz junto con la leche, el huevo, el azúcar, la sal y la mantequilla derretida hasta obtener una mezcla homogénea pero con ligera textura granulada. Si está muy aguada, ajusta con harina de maíz.",
+      "Cocción: Calienta un budare o sartén antiadherente a fuego medio y engrásalo ligeramente. Vierte un cucharón de mezcla formando un disco de unos 15 a 18 cm de diámetro.",
+      "Volteo: Cocina de 3 a 4 minutos hasta que salgan burbujas en la superficie y los bordes doren; voltea con una espátula y cocina 2 a 3 minutos más.",
+      "Relleno: Unta la cachapa caliente con mantequilla, coloca una porción generosa de queso de mano en el centro y dóblala por la mitad."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz",
+      "queso",
+      "queso de mano",
+      "desayuno",
+      "cena",
+      "vegetariana",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "carne_en_vara",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Carne en vara",
+    "descripcion": "Tradición llanera de punta trasera o solomo ensartado en varas y asado lentamente alrededor de las brasas con sal gruesa y ajo.",
+    "imagen": "grupo_emblematicos/img/carne_en_vara.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/carne_en_vara_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/carne_en_vara_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/carne_en_vara_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "2 kg de punta trasera (picaña), solomo de cuerito o falda de res en tiras gruesas de 6 a 8 cm de ancho",
+      "Sal gruesa (parrillera) al gusto",
+      "4 dientes de ajo machacados",
+      "2 cdas. de aceite vegetal y pimienta negra recién molida (opcional)"
+    ],
+    "preparacion": [
+      "Ensartado: Inserta las tiras de carne longitudinalmente en las varas limpias (tradicionalmente madera de guayabo o hierro inoxidable), dejando la capa de grasa hacia un mismo lado.",
+      "Condimentado: Frota la carne con el ajo machacado y el aceite, y cubre generosamente con sal gruesa justo antes de llevar al fuego.",
+      "Asado: Clava o apoya las varas de forma inclinada alrededor de brasas de leña o carbón (calor indirecto o medio, nunca llama directa), dejando unos 30 a 40 cm de distancia.",
+      "Cocción: Asa durante 1 hora y media a 2 horas, girando las varas periódicamente para que la grasa se derrita y bañe la carne, quedando dorada por fuera y jugosa por dentro. Rebana directamente desde la vara."
+    ],
+    "etiquetas": [
+      "carne",
+      "res",
+      "parrilla",
+      "asado",
+      "llanos",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "lisa_rellena_camarones",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Lisa rellena de camarones",
+    "descripcion": "Pescado entero abierto en mariposa, horneado y relleno con un cremoso guiso costero de camarones, vino blanco, ají dulce y leche de coco o crema.",
+    "imagen": "grupo_emblematicos/img/lisa_rellena_camarones.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/lisa_rellena_camarones_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/lisa_rellena_camarones_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/lisa_rellena_camarones_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 lisa entera grande (1,5 kg aprox.), escamada, limpia y abierta por el lomo (tipo mariposa, sin espinazo central)",
+      "400 g de camarones limpios y pelados",
+      "1 cebolla morada, 1 pimentón rojo, 3 ajíes dulces, 3 dientes de ajo, cebollín y cilantro picados",
+      "100 ml de vino blanco seco y 100 ml de crema de leche o leche de coco",
+      "2 cdas. de mantequilla, jugo de 1 limón, sal, pimienta y 1 cdta. de aceite onotado"
+    ],
+    "preparacion": [
+      "Pescado: Salpimienta la lisa por dentro y por fuera, rocía con jugo de limón y colócala abierta sobre una bandeja engrasada.",
+      "Relleno: Sofríe en mantequilla y aceite onotado la cebolla, el ajo, el pimentón, el ají dulce y el cebollín. Agrega los camarones salpimentados, saltea 2 minutos, desglasa con vino blanco y añade la crema de leche o leche de coco y el cilantro. Cocina 2 minutos más hasta que espese ligeramente.",
+      "Horneado: Rellena el centro de la lisa con el guiso de camarones, cierra parcialmente los bordes o déjala abierta según el corte, pincela la piel con mantequilla y hornea a 190 °C durante 25 a 30 minutos."
+    ],
+    "etiquetas": [
+      "pescado",
+      "mariscos",
+      "camarones",
+      "lisa",
+      "coco",
+      "horno",
+      "onoto",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "lebranche_asado",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Lebranche asado",
+    "descripcion": "Pescado de mar asado entero a las brasas o plancha con adobo criollo de ajo, limón, orégano y aceite onotado.",
+    "imagen": "grupo_emblematicos/img/lebranche_asado.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/lebranche_asado_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/lebranche_asado_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/lebranche_asado_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 lebranche entero fresco (1,5 a 2 kg), escamado y eviscerado (con o sin cabeza)",
+      "5 dientes de ajo machacados y jugo de 2 limones",
+      "4 cdas. de aceite de oliva o aceite onotado",
+      "1 cda. de sal gruesa, pimienta negra y 1 cdta. de orégano molido"
+    ],
+    "preparacion": [
+      "Cortes: Realiza 3 o 4 cortes diagonales profundos en ambos costados del pescado para que penetre el calor y el adobo.",
+      "Adobo: Mezcla el ajo, el jugo de limón, el aceite, la sal, la pimienta y el orégano. Frota todo el pescado por dentro, por fuera y dentro de los cortes. Deja reposar 30 minutos.",
+      "Asado: Coloca el pescado sobre una parrilla bien caliente y engrasada a fuego medio-alto (brasas blancas). Cocina de 12 a 15 minutos por cada lado sin moverlo demasiado hasta que la piel esté tostada y la carne se desprenda fácilmente de la espina. Sirve con limón fresco y guasacaca."
+    ],
+    "etiquetas": [
+      "pescado",
+      "lebranche",
+      "parrilla",
+      "asado",
+      "onoto",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "lapa_guisada",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Lapa guisada",
+    "descripcion": "Estofado tradicional de carne de lapa marinada en cítricos y cocida lentamente en vino tinto, papelón, alcaparras y sofrito criollo.",
+    "imagen": "grupo_emblematicos/img/lapa_guisada.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/lapa_guisada_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/lapa_guisada_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/lapa_guisada_instrucciones.mp3"
+    },
+    "ingredientes": [
+      {
+        "subtitulo": "Carne y marinado",
+        "items": [
+          "1,5 kg de carne de lapa troceada en presas medianas",
+          "Jugo de 3 limones o naranjas agrias y 1 cabeza de ajo machacada",
+          "2 cdas. de salsa inglesa, comino, orégano, sal y pimienta"
+        ]
+      },
+      {
+        "subtitulo": "Guiso",
+        "items": [
+          "2 cebollas, 1 pimentón rojo, 5 ajíes dulces y 3 tomates maduros rallados",
+          "1 rama de ajoporro, cebollín, cilantro y 2 cdas. de alcaparras",
+          "1 taza de vino tinto, 2 cdas. de papelón rallado y 3 cdas. de aceite onotado"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Limpieza y adobo: Lava la carne con agua y limón. Marina con los ingredientes del marinado durante al menos 6 horas en refrigeración.",
+      "Sellado: Escurre las presas y séllalas en un caldero con el aceite onotado caliente hasta dorar. Retira y reserva.",
+      "Guiso: En el mismo caldero, sofríe los aliños picados durante 10 minutos. Agrega el tomate rallado, las alcaparras y el papelón.",
+      "Cocción lenta: Devuelve la carne al caldero, incorpora el vino tinto y agua suficiente para cubrir a ras. Tapa y cocina a fuego bajo durante 1 hora y media a 2 horas hasta que la carne esté tierna y la salsa espesa."
+    ],
+    "etiquetas": [
+      "carne",
+      "lapa",
+      "guiso",
+      "papelon",
+      "onoto",
+      "almuerzo",
+      "emblematico"
+    ],
+    "nota": "El aprovechamiento y consumo de lapa está sujeto a normativas ambientales y períodos de veda vigentes."
+  },
+  {
+    "id": "chivo_tarkari",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Chivo al tarkarí",
+    "descripcion": "Guiso aromático de herencia indio-caribeña típico de Paria y Sucre, preparado con carne de chivo, curry, cúrcuma, jengibre y leche de coco.",
+    "imagen": "grupo_emblematicos/img/chivo_tarkari.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/chivo_tarkari_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/chivo_tarkari_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/chivo_tarkari_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1,5 kg de carne de chivo (cabrito) cortada en trozos y jugo de 2 limones para lavar la carne",
+      "2 cdas. de polvo de curry (masala) de buena calidad, 1 cdta. de cúrcuma y ½ cdta. de comino",
+      "2 cebollas grandes, 6 dientes de ajo, 1 pimentón rojo, 4 ajíes dulces, 2 ramas de cebollín y 1 trozo de jengibre fresco rallado (2 cm)",
+      "1 taza de leche de coco espesa y 1 taza de caldo o agua",
+      "3 cdas. de aceite, cilantro fresco, sal y pimienta"
+    ],
+    "preparacion": [
+      "Preparación: Lava el chivo con limón y agua, escúrrelo bien y sazónalo con sal, pimienta, la mitad del curry y el comino. Deja reposar 1 hora.",
+      "Sofrito: En un caldero grande, calienta el aceite y sofríe la cebolla, el ajo, el jengibre, el pimentón, el ají dulce y el cebollín finamente picados. Añade el resto del curry y la cúrcuma, removiendo 1 minuto para activar las especias.",
+      "Cocción: Agrega la carne de chivo y dórala mezclando con el sofrito durante 10 minutos. Vierte el caldo, tapa y cocina a fuego lento por 1 hora y 15 minutos hasta que ablande.",
+      "Toque final: Incorpora la leche de coco y cocina destapado 15 minutos más hasta obtener una salsa cremosa y especiada. Termina con cilantro picado."
+    ],
+    "etiquetas": [
+      "carne",
+      "chivo",
+      "tarkari",
+      "curry",
+      "coco",
+      "guiso",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "chicharronada",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Chicharronada",
+    "descripcion": "Trozos dorados y sumamente crujientes de panceta de cerdo con piel y carne, fritos lentamente en su propia grasa con ajo y sal.",
+    "imagen": "grupo_emblematicos/img/chicharronada.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/chicharronada_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/chicharronada_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/chicharronada_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1,5 kg de panceta de cerdo (tocino con piel y carne) cortada en tiras o cubos de 3 cm",
+      "1 taza de agua y 1 cda. de sal",
+      "½ cdta. de bicarbonato de sodio (opcional, para mayor crocancia)",
+      "4 dientes de ajo machacados y pimienta negra al gusto"
+    ],
+    "preparacion": [
+      "Cocción inicial: Coloca los trozos de cerdo en un caldero profundo junto con el agua, la sal, el ajo y el bicarbonato. Cocina a fuego medio-alto destapado.",
+      "Extracción de grasa: El agua se evaporará por completo y el cerdo comenzará a soltar su propia manteca. Reduce a fuego medio y remueve constantemente para que no se pegue.",
+      "Fritura: Continúa cocinando en su propia grasa derretida durante 30 a 40 minutos hasta que la carne esté tierna por dentro y la piel haya reventado en burbujas doradas y muy crujientes. Escurre en colador metálico y sirve con yuca sancochada o arepas."
+    ],
+    "etiquetas": [
+      "carne",
+      "cerdo",
+      "cochino",
+      "chicharron",
+      "chicharronada",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "sopa_mariscos",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Sopa de mariscos",
+    "descripcion": "Caldo marino claro y aromático preparado con fumet casero, variedad de frutos del mar, pescado blanco, vino blanco y cilantro fresco.",
+    "imagen": "grupo_emblematicos/img/sopa_mariscos.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/sopa_mariscos_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/sopa_mariscos_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/sopa_mariscos_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 kg de mariscos surtidos (camarones, calamares en aros, mejillones, almejas, pulpo precocido) y 300 g de pescado blanco en cubos",
+      "1,5 litros de fumet (caldo hecho con cabezas de pescado y cáscaras de camarón)",
+      "2 papas en cubos y 1 zanahoria en rodajas finas",
+      "1 cebolla, 1 pimentón rojo, 3 dientes de ajo, 3 ajíes dulces, 2 ramas de cebollín y cilantro fresco",
+      "½ taza de vino blanco, 2 cdas. de aceite onotado, sal y pimienta"
+    ],
+    "preparacion": [
+      "Base: Sofríe en aceite onotado la cebolla, el ajo, el pimentón, el ají dulce y el cebollín picados. Desglasa con el vino blanco y deja evaporar el alcohol 2 minutos.",
+      "Caldo y verduras: Agrega el fumet caliente, las papas y la zanahoria. Cocina 15 minutos hasta que las papas estén tiernas.",
+      "Mariscos: Incorpora primero los calamares y el pulpo; 3 minutos después añade el pescado, los camarones, los mejillones y las almejas. Cocina solo 4 a 5 minutos más para evitar que los mariscos se endurezcan. Rectifica sal y añade abundante cilantro picado."
+    ],
+    "etiquetas": [
+      "pescado",
+      "mariscos",
+      "camarones",
+      "sopa",
+      "papa",
+      "zanahoria",
+      "onoto",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "fosforera",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Fosforera",
+    "descripcion": "Sopa costera emblemática de Margarita: caldo rojo intenso y concentrado de cabezas de pescado, tomate y abundante variedad de mariscos.",
+    "imagen": "grupo_emblematicos/img/fosforera.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/fosforera_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/fosforera_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/fosforera_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1,2 kg de mezcla de mariscos (camarones, pepitonas o mejillones, chipichipi, calamares, pulpo y carne de cangrejo o jaiba)",
+      "500 g de cabezas y espinazos de pescado para el caldo",
+      "4 tomates maduros pelados y licuados (sin semillas)",
+      "1 cebolla grande, 5 ajíes dulces, 1 pimentón rojo, 5 dientes de ajo, 1 rama de ajoporro, cebollín, cilantro y perejil",
+      "½ taza de vino blanco, 3 cdas. de aceite onotado, sal, pimienta negra y un toque de picante"
+    ],
+    "preparacion": [
+      "Fumet concentrado: Hierve las cabezas de pescado y las cáscaras de camarón con trozos de cebolla, ajoporro y cilantro en 1,5 litros de agua por 25 minutos. Cuela presionando bien.",
+      "Sofrito rojo: En una olla grande con aceite onotado, sofríe la cebolla, el ajo, el pimentón, los ajíes dulces y el cebollín finamente picados. Agrega el tomate licuado y cocina 10 minutos hasta concentrar.",
+      "Cocción: Vierte el fumet colado y el vino blanco; deja hervir 10 minutos. Añade los mariscos (los más firmes primero y los camarones y el cangrejo al final) y cocina por 5 a 7 minutos. Sirve bien caliente con cilantro fresco picado y casabe o pan tostado."
+    ],
+    "etiquetas": [
+      "pescado",
+      "mariscos",
+      "camarones",
+      "chipichipi",
+      "fosforera",
+      "sopa",
+      "tomate",
+      "onoto",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "asopado_mariscos",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Asopado de mariscos",
+    "descripcion": "Plato caldoso y marino a medio camino entre una sopa espesa y un arroz guisado, repleto de camarones, calamares, mejillones, pulpo y pescado.",
+    "imagen": "grupo_emblematicos/img/asopado_mariscos.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/asopado_mariscos_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/asopado_mariscos_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/asopado_mariscos_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 taza de arroz blanco (preferiblemente grano medio o largo)",
+      "800 g de mariscos variados (camarones, calamares, mejillones, pulpo, vieiras) y 250 g de pescado firme en trozos",
+      "1,5 litros de caldo de pescado y mariscos caliente y ½ taza de vino blanco seco",
+      "3 tomates maduros rallados o licuados, 1 cebolla, 1 pimentón rojo, 4 ajíes dulces, 4 dientes de ajo, cebollín, 1 cda. de alcaparras y cilantro fresco",
+      "3 cdas. de aceite onotado, sal, pimienta y 1 cdta. de salsa inglesa"
+    ],
+    "preparacion": [
+      "Sofrito: En un caldero amplio con aceite onotado, sofríe a fuego medio la cebolla, el ajo, el pimentón, el ají dulce y el cebollín picados hasta pochar. Añade el tomate rallado y las alcaparras, cocinando 8 minutos.",
+      "Nacarado del arroz: Agrega el arroz crudo al sofrito y remueve por 2 minutos. Vierte el vino blanco y deja reducir.",
+      "Cocción caldosa: Incorpora el caldo caliente y la salsa inglesa. Cocina a fuego medio-alto durante 12 minutos removiendo ocasionalmente para que el arroz suelte su almidón y espese el líquido (debe quedar siempre bien caldoso; agrega más caldo si hace falta).",
+      "Mariscos: Añade todos los mariscos y el pescado salpimentados, cocina durante 5 minutos más hasta que el arroz esté en su punto y los mariscos cocidos. Retira del fuego, incorpora cilantro picado y sirve de inmediato antes de que el arroz absorba todo el caldo."
+    ],
+    "etiquetas": [
+      "pescado",
+      "mariscos",
+      "camarones",
+      "arroz",
+      "asopado",
+      "sopa",
+      "guiso",
+      "onoto",
+      "almuerzo",
+      "emblematico"
     ]
   }
 ];

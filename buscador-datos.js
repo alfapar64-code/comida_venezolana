@@ -28,7 +28,7 @@
       clave: "sopas_guisos",
       etiqueta: "Sopas y guisos",
       frases: ["sopas y guisos", "sopa o guiso", "sopa y guiso"],
-      terminos: ["sopa", "sopas", "guiso", "guisos", "sancocho", "hervido", "crema", "consome", "caldo", "olleta", "pisca", "chungute", "cuchute", "asopado", "pelao", "pira", "picadillo", "guisado", "guisada"]
+      terminos: ["sopa", "sopas", "guiso", "guisos", "sancocho", "hervido", "crema", "consome", "caldo", "olleta", "pisca", "chungute", "cuchute", "asopado", "pelao", "pira", "picadillo", "guisado", "guisada", "mondongo", "chupe", "mute", "fosforera", "tarkari", "estofado"]
     },
     {
       clave: "dulces_postres",
@@ -39,26 +39,26 @@
     {
       clave: "carne",
       etiqueta: "Carne",
-      frases: ["con carne", "carne de res", "carne mechada", "carne molida", "pulpa de cochino", "pernil de cerdo"],
-      terminos: ["carne", "carnes", "res", "vacuno", "vaca", "falda", "mechada", "molida", "lengua", "rabo", "pata de res", "cochino", "cerdo", "puerco", "chancho", "pernil", "chicharron", "morcilla", "codillo", "codillos", "chivo", "cabra", "chiguire", "huesitos ahumados", "tocino"]
+      frases: ["con carne", "carne de res", "carne mechada", "carne molida", "pulpa de cochino", "pernil de cerdo", "carne en vara", "asado negro", "pan de jamon"],
+      terminos: ["carne", "carnes", "res", "vacuno", "vaca", "falda", "mechada", "molida", "lengua", "rabo", "pata de res", "muchacho redondo", "picana", "punta trasera", "solomo", "mondongo", "callos", "panza", "cochino", "cerdo", "puerco", "chancho", "pernil", "chicharron", "chicharronada", "panceta", "tocineta", "jamon", "morcilla", "codillo", "codillos", "chivo", "cabrito", "cabra", "chiguire", "lapa", "paca", "huesitos ahumados", "tocino"]
     },
     {
       clave: "cochino",
       etiqueta: "Cochino / Cerdo",
       frases: ["carne de cerdo", "carne de cochino"],
-      terminos: ["cochino", "cerdo", "puerco", "chancho", "pernil", "chicharron", "morcilla", "codillo", "codillos", "huesitos ahumados", "tocino"]
+      terminos: ["cochino", "cerdo", "puerco", "chancho", "pernil", "sanguche", "chicharron", "chicharronada", "panceta", "tocineta", "jamon", "morcilla", "codillo", "codillos", "huesitos ahumados", "tocino"]
     },
     {
       clave: "pollo",
       etiqueta: "Pollo / Gallina",
       frases: ["con pollo", "pechuga de pollo", "patas de pollo"],
-      terminos: ["pollo", "gallina", "gallo", "ave", "pechuga", "asadura", "higadillos", "corazones"]
+      terminos: ["pollo", "gallina", "gallo", "ave", "pechuga", "asadura", "higadillos", "corazones", "chupe"]
     },
     {
       clave: "pescado",
       etiqueta: "Pescado / Mariscos",
       frases: ["con pescado", "pescado blanco", "pescado de rio"],
-      terminos: ["pescado", "pescados", "cazon", "tiburon", "sapoara", "chipichipi", "almeja", "almejas", "marisco", "mariscos", "filete", "filetes"]
+      terminos: ["pescado", "pescados", "cazon", "tiburon", "sapoara", "lisa", "lebranche", "chipichipi", "almeja", "almejas", "marisco", "mariscos", "camaron", "camarones", "langostino", "langostinos", "calamar", "calamares", "mejillon", "mejillones", "pepitona", "pepitonas", "pulpo", "vieira", "vieiras", "cangrejo", "jaiba", "fosforera", "filete", "filetes"]
     },
     {
       clave: "platano",
@@ -106,7 +106,7 @@
       clave: "jojoto",
       etiqueta: "Jojoto / Maíz",
       frases: ["harina de maiz", "maiz tierno", "maiz amarillo", "maiz blanco"],
-      terminos: ["jojoto", "jojotos", "choclo", "elote", "mazorca", "maiz", "fororo", "polenta", "funche", "hallaca", "hallacas", "tungo", "tungos", "bollo", "bollos"]
+      terminos: ["jojoto", "jojotos", "choclo", "elote", "mazorca", "maiz", "cachapa", "cachapas", "mote", "fororo", "polenta", "funche", "hallaca", "hallacas", "tungo", "tungos", "bollo", "bollos"]
     },
     {
       clave: "apioespana",
@@ -142,7 +142,7 @@
       clave: "queso",
       etiqueta: "Queso",
       frases: ["queso blanco", "queso amarillo", "queso guayanes", "queso de mano", "queso de cabra", "queso ahumado", "queso de ano"],
-      terminos: ["queso", "quesos", "guayanes", "mozzarella", "suero"]
+      terminos: ["queso", "quesos", "guayanes", "llanero", "palmita", "paisa", "mozzarella", "suero", "tequeno", "tequenos", "cachapa", "cachapas"]
     },
     {
       clave: "arroz",
@@ -250,7 +250,7 @@
       clave: "horno",
       etiqueta: "Al horno",
       frases: ["al horno", "horneado", "horneada"],
-      terminos: ["horno", "hornear", "horneado", "horneada", "gratinar", "gratinado"]
+      terminos: ["horno", "hornear", "horneado", "horneada", "gratinar", "gratinado", "parrilla", "brasa", "brasas", "asado"]
     },
     {
       clave: "salsa",
