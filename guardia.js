@@ -134,37 +134,49 @@
       });
   }
 
-  // 4. Control centralizado de audios 100% manuales (sin autoplay, sin superposición y corte total al salir)
+  // 4. Control centralizado de audios y videos 100% manuales (sin autoplay, sin superposición y corte total al salir)
   const audiosActivos = new Set();
 
+  function pausarMedio(mediaEl) {
+    if (!mediaEl) return;
+    try {
+      mediaEl.pause();
+      if (mediaEl.tagName !== "VIDEO") {
+        mediaEl.currentTime = 0;
+      }
+    } catch (e) {}
+  }
+
   function detenerTodosLosAudios(exceptoEl) {
-    audiosActivos.forEach(function (audioEl) {
-      if (audioEl && audioEl !== exceptoEl) {
-        try {
-          audioEl.pause();
-          audioEl.currentTime = 0;
-        } catch (e) {}
+    audiosActivos.forEach(function (mediaEl) {
+      if (mediaEl && mediaEl !== exceptoEl) {
+        pausarMedio(mediaEl);
       }
     });
-    if (!exceptoEl) {
-      document.querySelectorAll("audio").forEach(function (audioEl) {
-        try {
-          audioEl.pause();
-          audioEl.currentTime = 0;
-        } catch (e) {}
-      });
-    }
+    document.querySelectorAll("audio, video").forEach(function (mediaEl) {
+      if (mediaEl !== exceptoEl) {
+        pausarMedio(mediaEl);
+      }
+    });
   }
 
   if (typeof HTMLMediaElement !== "undefined" && HTMLMediaElement.prototype.play) {
     const playOriginal = HTMLMediaElement.prototype.play;
     HTMLMediaElement.prototype.play = function () {
-      const audioEl = this;
-      audiosActivos.add(audioEl);
-      detenerTodosLosAudios(audioEl);
-      return playOriginal.apply(audioEl, arguments);
+      const mediaEl = this;
+      audiosActivos.add(mediaEl);
+      detenerTodosLosAudios(mediaEl);
+      return playOriginal.apply(mediaEl, arguments);
     };
   }
+
+  document.addEventListener("play", function (evento) {
+    const mediaEl = evento.target;
+    if (mediaEl && (mediaEl.tagName === "AUDIO" || mediaEl.tagName === "VIDEO")) {
+      audiosActivos.add(mediaEl);
+      detenerTodosLosAudios(mediaEl);
+    }
+  }, true);
 
   window.SaboresAudioControl = {
     detenerTodos: function () {

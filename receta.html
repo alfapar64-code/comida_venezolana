@@ -206,6 +206,33 @@
       color: #ffffff;
     }
 
+    .video-prep-wrap {
+      margin-bottom: 14px;
+    }
+
+    .video-prep {
+      width: 100%;
+      max-width: 100%;
+      aspect-ratio: 16 / 9;
+      display: block;
+      border-radius: 14px;
+      background: #1e120b;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 12px rgba(61, 35, 20, 0.1);
+      object-fit: cover;
+    }
+
+    .video-prep-actions {
+      margin-top: 9px;
+    }
+
+    .video-prep-hint {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+      text-align: center;
+    }
+
     .ing-subtitle {
       font-size: 0.9rem;
       font-weight: 800;
@@ -393,6 +420,25 @@
         .join("");
 
       const emojiFallback = categoria ? categoria.emoji : "🍽️";
+      const tieneVideoPrep = Boolean(receta.videoPreparacion);
+
+      const prepHeaderHtml = tieneVideoPrep
+        ? '<div class="section-header"><h2>Preparación</h2></div>' +
+          '<div class="video-prep-wrap">' +
+            '<video id="video-preparacion" class="video-prep" controls playsinline preload="none" controlsList="nodownload" poster="' + receta.imagen + '" src="' + receta.videoPreparacion + '"></video>' +
+            '<div class="video-prep-hint">🎬 Video guiado paso a paso</div>' +
+            '<div class="video-prep-actions">' +
+              '<button type="button" class="btn-audio-inline btn-audio-full" data-audio-key="preparacion" data-label-play="Escuchar solo audio" data-label-pause="Pausar audio">' +
+                '<span class="audio-ico">▶</span> <span class="audio-txt">Escuchar solo audio</span>' +
+              "</button>" +
+            "</div>" +
+          "</div>"
+        : '<div class="section-header">' +
+            "<h2>Preparación</h2>" +
+            '<button type="button" class="btn-audio-inline" data-audio-key="preparacion" data-label-play="Escuchar" data-label-pause="Pausar">' +
+              '<span class="audio-ico">▶</span> <span class="audio-txt">Escuchar</span>' +
+            "</button>" +
+          "</div>";
 
       root.innerHTML =
         '<div class="hero-image-wrap">' +
@@ -419,12 +465,7 @@
           "</section>" +
 
           '<section class="section-card">' +
-            '<div class="section-header">' +
-              "<h2>Preparación</h2>" +
-              '<button type="button" class="btn-audio-inline" data-audio-key="preparacion" data-label-play="Escuchar" data-label-pause="Pausar">' +
-                '<span class="audio-ico">▶</span> <span class="audio-txt">Escuchar</span>' +
-              "</button>" +
-            "</div>" +
+            prepHeaderHtml +
             '<ol class="steps-list">' + pasosHtml + "</ol>" +
           "</section>" +
 
@@ -441,8 +482,9 @@
         noteCard.classList.add("visible");
       }
 
-      // Control 100% manual de los 3 audios (sin autoplay y sin superposición)
+      // Control 100% manual de los audios y video opcional (sin autoplay y sin superposición)
       const botones = Array.from(document.querySelectorAll("button[data-audio-key]"));
+      const videoPrep = document.getElementById("video-preparacion");
       const reproductores = {};
 
       function resetearBotones(exceptoBtn) {
@@ -455,7 +497,15 @@
         });
       }
 
-      function detenerTodosLocal() {
+      function pausarVideoPrep() {
+        if (videoPrep && !videoPrep.paused) {
+          try {
+            videoPrep.pause();
+          } catch (e) {}
+        }
+      }
+
+      function detenerAudiosLocal() {
         Object.keys(reproductores).forEach((k) => {
           try {
             reproductores[k].pause();
@@ -463,6 +513,17 @@
           } catch (e) {}
         });
         resetearBotones(null);
+      }
+
+      function detenerTodosLocal() {
+        detenerAudiosLocal();
+        pausarVideoPrep();
+      }
+
+      if (videoPrep) {
+        videoPrep.addEventListener("play", () => {
+          detenerAudiosLocal();
+        });
       }
 
       botones.forEach((btn) => {
@@ -482,7 +543,8 @@
             return;
           }
 
-          // Detener cualquier otro audio en curso
+          // Detener video y cualquier otro audio en curso
+          pausarVideoPrep();
           Object.keys(reproductores).forEach((k) => {
             if (k !== clave) {
               try {
@@ -517,6 +579,7 @@
       });
 
       window.addEventListener("pagehide", detenerTodosLocal);
+      window.addEventListener("beforeunload", detenerTodosLocal);
       document.addEventListener("visibilitychange", () => {
         if (document.hidden) detenerTodosLocal();
       });

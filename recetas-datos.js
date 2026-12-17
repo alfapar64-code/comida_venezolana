@@ -459,6 +459,7 @@
     "titulo": "Papas rellenas con morcilla",
     "descripcion": "Canoas de papa horneadas y gratinadas con queso blanco, rellenas de puré con morcilla sofrita, vegetales y bañadas con salsa casera de ajo.",
     "imagen": "grupo_central/img/papas_rellenas_morcilla.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_central/papas_rellenas_morcilla_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_central/audio/papas_rellenas_morcilla_introduccion.mp3",
       "ingredientes": "grupo_central/audio/papas_rellenas_morcilla_ingredientes.mp3",

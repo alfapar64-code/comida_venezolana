@@ -56,8 +56,8 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // No interceptar peticiones Range (necesario para audios MP3 en Safari/iOS)
-  if (req.headers.has("range") || url.pathname.endsWith(".mp3")) {
+  // No interceptar peticiones Range ni archivos multimedia de audio/video (necesario para Safari/iOS y evitar cachear videos)
+  if (req.headers.has("range") || url.pathname.endsWith(".mp3") || url.pathname.endsWith(".mp4")) {
     return;
   }
 
