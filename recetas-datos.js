@@ -2,6 +2,24 @@
 (function () {
   const CATEGORIAS = [
   {
+    "slug": "arepas",
+    "carpeta": "grupo_arepas",
+    "titulo": "Arepas Venezolanas",
+    "subtitulo": "Masa base y 10 rellenos clásicos",
+    "emoji": "🫓",
+    "descripcion": "Alimento diario por excelencia en todo el territorio nacional. La preparación de la masa base es la misma en todas las regiones; su enorme variedad nace de los rellenos tradicionales.",
+    "audioIntro": "grupo_arepas/audio/arepas_introduccion.mp3"
+  },
+  {
+    "slug": "emblematicos",
+    "carpeta": "grupo_emblematicos",
+    "titulo": "Platos Nacionales Emblemáticos",
+    "subtitulo": "Selección personal con las mejores comidas probadas en Venezuela.",
+    "emoji": "🇻🇪",
+    "descripcion": "Las 23 preparaciones más representativas de toda Venezuela: platos criollos, andinos, llaneros, costeros y festivos que forman parte esencial de nuestra identidad gastronómica.",
+    "audioIntro": "grupo_emblematicos/audio/emblematicos_introduccion.mp3"
+  },
+  {
     "slug": "capital",
     "carpeta": "grupo_capital",
     "titulo": "Región Capital",
@@ -90,24 +108,6 @@
     "emoji": "🌶️",
     "descripcion": "Preparaciones base, salsas tradicionales, consomés reconfortantes, bebidas populares y acompañantes de uso general en toda Venezuela.",
     "audioIntro": "grupo_complementarias/audio/complementarias_introduccion.mp3"
-  },
-  {
-    "slug": "arepas",
-    "carpeta": "grupo_arepas",
-    "titulo": "Arepas Venezolanas",
-    "subtitulo": "Masa base y 10 rellenos clásicos",
-    "emoji": "🫓",
-    "descripcion": "Alimento diario por excelencia en todo el territorio nacional. La preparación de la masa base es la misma en todas las regiones; su enorme variedad nace de los rellenos tradicionales.",
-    "audioIntro": "grupo_arepas/audio/arepas_introduccion.mp3"
-  },
-  {
-    "slug": "emblematicos",
-    "carpeta": "grupo_emblematicos",
-    "titulo": "Platos Nacionales Emblemáticos",
-    "subtitulo": "Selección personal con las mejores comidas probadas en Venezuela.",
-    "emoji": "🇻🇪",
-    "descripcion": "Las 23 preparaciones más representativas de toda Venezuela: platos criollos, andinos, llaneros, costeros y festivos que forman parte esencial de nuestra identidad gastronómica.",
-    "audioIntro": "grupo_emblematicos/audio/emblematicos_introduccion.mp3"
   }
 ];
 
