@@ -1,4 +1,4 @@
-/* Sabores de Venezuela (Recetario Interactivo) - Catálogo oficial de 12 categorías y 93 recetas */
+/* Sabores de Venezuela (Recetario Interactivo) - Catálogo oficial de 12 categorías y 96 recetas */
 (function () {
   const CATEGORIAS = [
   {
@@ -104,9 +104,9 @@
     "slug": "emblematicos",
     "carpeta": "grupo_emblematicos",
     "titulo": "Platos Nacionales Emblemáticos",
-    "subtitulo": "Grandes clásicos culinarios de toda Venezuela",
+    "subtitulo": "Selección personal con las mejores comidas probadas en Venezuela.",
     "emoji": "🇻🇪",
-    "descripcion": "Las 20 preparaciones más representativas de toda Venezuela: platos criollos, andinos, llaneros, costeros y festivos que forman parte esencial de nuestra identidad gastronómica.",
+    "descripcion": "Las 23 preparaciones más representativas de toda Venezuela: platos criollos, andinos, llaneros, costeros y festivos que forman parte esencial de nuestra identidad gastronómica.",
     "audioIntro": "grupo_emblematicos/audio/emblematicos_introduccion.mp3"
   }
 ];
@@ -3649,6 +3649,200 @@
       "guiso",
       "onoto",
       "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "pasticho_venezolano",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Pasticho venezolano",
+    "descripcion": "El pasticho venezolano tradicional intercala láminas delgadas de pasta con salsa boloñesa, salsa bechamel, lonjas de jamón cocido y abundante queso fundido.",
+    "porciones": "6 a 8 porciones",
+    "imagen": "grupo_emblematicos/img/pasticho_venezolano.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/pasticho_venezolano_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/pasticho_venezolano_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/pasticho_venezolano_instrucciones.mp3"
+    },
+    "ingredientes": [
+      {
+        "subtitulo": "Para la salsa de carne (boloñesa)",
+        "items": [
+          "750 g a 1 kg de carne molida (de res o mitad res y mitad cerdo)",
+          "1 cebolla grande picada y 1 pimentón rojo picado",
+          "1 zanahoria rallada y 1 rama de apio (céleri) picada",
+          "3 dientes de ajo picados",
+          "500 g de tomate triturado (o perita en lata procesado) y 2 cdas. de pasta de tomate",
+          "2 cdas. de aceite y ½ taza de vino tinto o caldo de carne",
+          "1 hoja de laurel, 1 cdta. de orégano seco, sal y pimienta al gusto",
+          "1 cda. de salsa inglesa (opcional)"
+        ]
+      },
+      {
+        "subtitulo": "Para la salsa bechamel",
+        "items": [
+          "1 litro de leche entera",
+          "80 a 100 g de mantequilla y 80 a 100 g de harina de trigo todo uso",
+          "Sal, pimienta negra y ¼ cdta. de nuez moscada rallada"
+        ]
+      },
+      {
+        "subtitulo": "Para el armado",
+        "items": [
+          "1 paquete (aprox. 500 g) de láminas para pasticho/lasaña (preferiblemente precocidas)",
+          "250 a 300 g de jamón cocido en lonjas",
+          "300 g de queso mozzarella rallado y 100 a 150 g de queso parmesano rallado"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Calienta el aceite en una olla o sartén profunda a fuego medio y sofríe la cebolla, el ajo, el pimentón, el apio y la zanahoria durante unos 5 minutos hasta que estén tiernos.",
+      "Sube un poco el fuego, incorpora la carne molida y desmenúzala con cuchara de madera hasta que pierda el color rosado.",
+      "Añade el tomate triturado, la pasta de tomate, el vino o caldo, el laurel, el orégano, la salsa inglesa (si usas), sal y pimienta. Baja el fuego al mínimo, tapa parcialmente y cocina de 25 a 30 minutos hasta que espese sin quedar seca.",
+      "Para la bechamel, derrite la mantequilla en una cacerola a fuego medio-bajo, agrega toda la harina de golpe y revuelve con batidor de alambre durante 2 minutos hasta formar una pasta suave y dorada. Incorpora la leche (preferiblemente tibia) poco a poco sin dejar de batir y cocina de 5 a 8 minutos hasta obtener consistencia cremosa. Retira del fuego y sazona con sal, pimienta y nuez moscada.",
+      "Precalienta el horno a 180 °C. Si tus láminas de pasta no son directas al horno, hiérvelas 2 minutos menos de lo que indica el envase y enfríalas en agua fría para cortar la cocción.",
+      "Cubre el fondo de una fuente apta para horno (aprox. 23 x 33 cm) con una capa fina de bechamel y un poco de salsa de carne. Coloca láminas de pasta sin encimarlas demasiado, cubre con salsa de carne, jamón cocido, mozzarella y un chorrito de bechamel. Repite hasta completar 3 o 4 pisos.",
+      "Termina con una capa de pasta cubierta por completo con la bechamel restante y abundante mozzarella y parmesano por encima. Tapa con papel aluminio y hornea de 30 a 35 minutos; luego retira el papel aluminio y gratina 10 a 15 minutos más hasta dorar y burbujear. Deja reposar 10 a 15 minutos antes de cortar para que las capas tomen firmeza."
+    ],
+    "etiquetas": [
+      "pasticho",
+      "lasana",
+      "lasagna",
+      "pasta",
+      "carne",
+      "bolonesa",
+      "bechamel",
+      "jamon",
+      "queso",
+      "mozzarella",
+      "parmesano",
+      "horno",
+      "almuerzo",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "torta_tres_leches",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Torta de tres leches",
+    "descripcion": "Clásico bizcocho aireado tipo genovés embebido en una mezcla cremosa de leche condensada, crema de leche y leche evaporada o entera, coronado con merengue suizo o crema chantilly y canela.",
+    "porciones": "Molde de 24 a 26 cm o fuente rectangular",
+    "imagen": "grupo_emblematicos/img/torta_tres_leches.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/torta_tres_leches_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/torta_tres_leches_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/torta_tres_leches_instrucciones.mp3"
+    },
+    "ingredientes": [
+      {
+        "subtitulo": "Para el bizcocho",
+        "items": [
+          "6 huevos a temperatura ambiente",
+          "180 g (aprox. 1 taza) de azúcar blanca",
+          "180 g (aprox. 1 taza y media) de harina de trigo todo uso sin leudante",
+          "1 cdta. de polvo de hornear, 1 cdta. de esencia de vainilla y 1 pizca de sal"
+        ]
+      },
+      {
+        "subtitulo": "Para el baño de tres leches",
+        "items": [
+          "1 lata (395 g) de leche condensada",
+          "250 ml (1 taza) de crema de leche",
+          "300 ml (1 taza y cuarto) de leche evaporada o leche entera (si no consigues evaporada, usa leche entera directamente o reduce 600 ml de leche entera a fuego lento hasta la mitad)"
+        ]
+      },
+      {
+        "subtitulo": "Para la cobertura (opcionales clásicos)",
+        "items": [
+          "Crema chantilly: 300 ml de crema de leche fría batida con 2 o 3 cdas. de azúcar pulverizada",
+          "O merengue suizo: 3 claras batidas a baño María con 180 g de azúcar hasta lograr picos firmes",
+          "Canela en polvo o frutas frescas (fresas o cerezas) para terminar"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Precalienta el horno a 170–180 °C y enmantequilla y enharina un molde profundo (idealmente la misma fuente donde la servirás).",
+      "Coloca los huevos enteros, el azúcar, la vainilla y la pizca de sal en un bol grande y bate con batidora eléctrica a velocidad media-alta durante 8 a 10 minutos, hasta triplicar el volumen y alcanzar punto letra (mezcla pálida y espumosa).",
+      "Tamiza la harina con el polvo de hornear e incorpórala en tres partes con espátula y movimientos envolventes suaves para no perder el aire.",
+      "Vierte en el molde y hornea de 30 a 35 minutos, o hasta que al insertar un palillo en el centro salga limpio. Deja enfriar por completo antes de pinchar.",
+      "Mezcla bien en un bol o jarra la leche condensada, la crema de leche y la leche evaporada o entera (puedes añadir un chorrito de vainilla o ron).",
+      "Pincha toda la superficie del bizcocho frío hasta el fondo con un tenedor o palillo, vierte las tres leches poco a poco y de manera pareja mojando bien los bordes, tapa con papel film y refrigera al menos 4 horas (idealmente de un día para otro).",
+      "Justo antes de servir, cubre la torta fría con merengue suizo o crema chantilly, espolvorea con canela en polvo y corta en porciones cuadradas."
+    ],
+    "etiquetas": [
+      "dulce",
+      "postre",
+      "torta",
+      "tres leches",
+      "bizcocho",
+      "bizcochuelo",
+      "leche condensada",
+      "leche evaporada",
+      "merengue",
+      "chantilly",
+      "canela",
+      "horno",
+      "vegetariana",
+      "emblematico"
+    ]
+  },
+  {
+    "id": "torta_pina_volteada",
+    "categoriaSlug": "emblematicos",
+    "categoriaNombre": "Platos Nacionales Emblemáticos",
+    "titulo": "Torta de piña volteada",
+    "descripcion": "Torta tradicional muy húmeda que combina un bizcocho esponjoso preparado con almíbar de piña y una cubierta brillante de caramelo con rodajas de piña y cerezas al marrasquino.",
+    "porciones": "Molde de 24 a 26 cm",
+    "imagen": "grupo_emblematicos/img/torta_pina_volteada.webp",
+    "audios": {
+      "introduccion": "grupo_emblematicos/audio/torta_pina_volteada_introduccion.mp3",
+      "ingredientes": "grupo_emblematicos/audio/torta_pina_volteada_ingredientes.mp3",
+      "preparacion": "grupo_emblematicos/audio/torta_pina_volteada_instrucciones.mp3"
+    },
+    "ingredientes": [
+      {
+        "subtitulo": "Para el caramelo y la decoración",
+        "items": [
+          "200 g (1 taza) de azúcar blanca o rubia",
+          "3 cdas. de agua o jugo de piña (opcional)",
+          "1 lata de rodajas de piña en almíbar (reservar el jugo)",
+          "Cerezas al marrasquino (opcional)"
+        ]
+      },
+      {
+        "subtitulo": "Para el bizcocho",
+        "items": [
+          "150 g de mantequilla a temperatura ambiente y 200 g (1 taza) de azúcar",
+          "3 huevos grandes a temperatura ambiente y 1 cdta. de esencia de vainilla",
+          "250 g (2 tazas) de harina leudante (o harina todo uso + 2 cdtas. de polvo de hornear)",
+          "1 pizca de sal y 150 ml (aprox. ¾ de taza) del almíbar reservado de la piña"
+        ]
+      }
+    ],
+    "preparacion": [
+      "Coloca los 200 g de azúcar (y las 3 cdas. de agua o jugo si usas) en un molde metálico no desmontable a fuego medio-bajo. Mueve el molde suavemente sin revolver con cuchara hasta formar un caramelo dorado, espárcelo por toda la base y un poco por las paredes, y deja enfriar hasta endurecer.",
+      "Seca ligeramente las rodajas de piña con papel absorbente, distribúyelas sobre el caramelo frío formando una flor y coloca una cereza en el centro de cada rodaja.",
+      "Precalienta el horno a 180 °C. En un bol, bate la mantequilla blanda con el azúcar durante 3 a 4 minutos hasta obtener una crema pálida. Agrega los huevos uno a uno batiendo bien tras cada adición e incorpora la esencia de vainilla.",
+      "Tamiza la harina (con el polvo de hornear y la sal) e intégrala en tres partes alternando con el almíbar de piña, mezclando con movimientos envolventes o velocidad baja solo hasta que no queden grumos.",
+      "Vierte la masa con cuidado sobre las rodajas de piña, empareja la superficie y hornea de 40 a 50 minutos, o hasta que un palillo insertado en el centro salga limpio.",
+      "Retira del horno y deja reposar de 10 a 15 minutos. Pasa un cuchillo fino por todo el borde interior, apoya el plato encima y voltea con un movimiento firme y rápido mientras aún esté tibia para que el caramelo no se endurezca ni pegue la fruta al molde."
+    ],
+    "etiquetas": [
+      "dulce",
+      "postre",
+      "torta",
+      "torta de pina",
+      "pina",
+      "pina volteada",
+      "anana",
+      "caramelo",
+      "cerezas",
+      "marrasquino",
+      "bizcocho",
+      "horno",
+      "vegetariana",
       "emblematico"
     ]
   }

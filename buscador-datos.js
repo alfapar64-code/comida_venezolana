@@ -112,7 +112,7 @@
       clave: "apioespana",
       etiqueta: "Apioespaña / Apio",
       frases: ["apio espana"],
-      terminos: ["apioespana", "celery", "apio"]
+      terminos: ["apioespana", "celery", "celeri", "apio"]
     },
     {
       clave: "onoto",
@@ -141,8 +141,8 @@
     {
       clave: "queso",
       etiqueta: "Queso",
-      frases: ["queso blanco", "queso amarillo", "queso guayanes", "queso de mano", "queso de cabra", "queso ahumado", "queso de ano"],
-      terminos: ["queso", "quesos", "guayanes", "llanero", "palmita", "paisa", "mozzarella", "suero", "tequeno", "tequenos", "cachapa", "cachapas"]
+      frases: ["queso blanco", "queso amarillo", "queso guayanes", "queso de mano", "queso de cabra", "queso ahumado", "queso de ano", "queso mozzarella", "queso parmesano"],
+      terminos: ["queso", "quesos", "guayanes", "llanero", "palmita", "paisa", "mozzarella", "parmesano", "suero", "tequeno", "tequenos", "cachapa", "cachapas"]
     },
     {
       clave: "arroz",
@@ -231,8 +231,32 @@
     {
       clave: "pasta",
       etiqueta: "Pasta / Macarrones",
-      frases: [],
+      frases: ["laminas de pasta"],
       terminos: ["pasta", "macarron", "macarrones", "macarronada", "noqui", "noquis", "fideos"]
+    },
+    {
+      clave: "pasticho",
+      etiqueta: "Pasticho / Lasaña",
+      frases: ["pasticho venezolano", "salsa bechamel", "salsa bolonesa"],
+      terminos: ["pasticho", "lasana", "lasagna", "bechamel", "bolonesa"]
+    },
+    {
+      clave: "torta",
+      etiqueta: "Tortas / Bizcochos",
+      frases: [],
+      terminos: ["torta", "tortas", "bizcocho", "bizcochuelo", "ponque", "ponques"]
+    },
+    {
+      clave: "tres_leches",
+      etiqueta: "Tres leches / Merengue",
+      frases: ["torta de tres leches", "tres leches", "leche condensada", "leche evaporada", "crema chantilly", "merengue suizo"],
+      terminos: ["tres leches", "leche condensada", "leche evaporada", "merengue", "chantilly"]
+    },
+    {
+      clave: "pina",
+      etiqueta: "Piña / Ananá",
+      frases: ["torta de pina", "pina volteada", "cerezas al marrasquino"],
+      terminos: ["pina", "anana", "cereza", "cerezas", "marrasquino"]
     },
     {
       clave: "vegetariana",
