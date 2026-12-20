@@ -2838,6 +2838,7 @@
     "titulo": "Pabellón criollo",
     "descripcion": "El plato nacional por excelencia de Venezuela: carne mechada jugosa, caraotas negras aromáticas, arroz blanco suelto y tajadas dulces de plátano maduro.",
     "imagen": "grupo_emblematicos/img/pabellon_criollo.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/pabellon_criollo_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/pabellon_criollo_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/pabellon_criollo_ingredientes.mp3",
@@ -2910,6 +2911,7 @@
     "titulo": "Hallacas navideñas",
     "descripcion": "El alma de la Navidad venezolana: masa suave de maíz teñida con onoto, rellena de un guiso festivo de tres carnes y adornos, envuelta en hojas de plátano.",
     "imagen": "grupo_emblematicos/img/hallacas_navidenas.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/hallacas_navidenas_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/hallacas_navidenas_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/hallacas_navidenas_ingredientes.mp3",
