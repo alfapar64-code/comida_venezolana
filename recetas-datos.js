@@ -3175,6 +3175,7 @@
     "titulo": "Pan de jamón",
     "descripcion": "Infaltable de la mesa navideña venezolana: pan suave enrollado y relleno con jamón ahumado, tocineta, aceitunas verdes y uvas pasas.",
     "imagen": "grupo_emblematicos/img/pan_de_jamon.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/pan_de_jamon_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/pan_de_jamon_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/pan_de_jamon_ingredientes.mp3",
@@ -3226,6 +3227,7 @@
     "titulo": "Chupe (Chupe de gallina o pollo)",
     "descripcion": "Sopa cremosa y reconfortante de origen andino con pollo o gallina desmechada, papas tiernas, maíz dulce, queso blanco y crema de leche.",
     "imagen": "grupo_emblematicos/img/chupe_gallina.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/chupe_gallina_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/chupe_gallina_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/chupe_gallina_ingredientes.mp3",
@@ -3267,6 +3269,7 @@
     "titulo": "Mute (Mute andino)",
     "descripcion": "Sopa espesa y tradicional de los Andes venezolanos preparada con callos, pata de res, carne de cerdo, maíz pelado, garbanzos y abundantes verduras.",
     "imagen": "grupo_emblematicos/img/mute_andino.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/mute_andino_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/mute_andino_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/mute_andino_ingredientes.mp3",
@@ -3309,6 +3312,7 @@
     "titulo": "Carne en vara",
     "descripcion": "Tradición llanera de punta trasera o solomo ensartado en varas y asado lentamente alrededor de las brasas con sal gruesa y ajo.",
     "imagen": "grupo_emblematicos/img/carne_en_vara.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/carne_en_vara_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/carne_en_vara_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/carne_en_vara_ingredientes.mp3",
