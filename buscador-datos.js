@@ -39,14 +39,20 @@
     {
       clave: "carne",
       etiqueta: "Carne",
-      frases: ["con carne", "carne de res", "carne mechada", "carne molida", "pulpa de cochino", "pernil de cerdo", "carne en vara", "asado negro", "pan de jamon"],
+      frases: ["con carne", "carne de res", "carne mechada", "carne molida", "pulpa de cochino", "pernil de cerdo", "carne en vara", "asado negro", "pan de jamon", "cochino frito", "chicharron carnudo"],
       terminos: ["carne", "carnes", "res", "vacuno", "vaca", "falda", "mechada", "molida", "lengua", "rabo", "pata de res", "muchacho redondo", "picana", "punta trasera", "solomo", "mondongo", "callos", "panza", "cochino", "cerdo", "puerco", "chancho", "pernil", "chicharron", "chicharronada", "panceta", "tocineta", "jamon", "morcilla", "codillo", "codillos", "chivo", "cabrito", "cabra", "chiguire", "lapa", "paca", "huesitos ahumados", "tocino"]
     },
     {
       clave: "cochino",
       etiqueta: "Cochino / Cerdo",
-      frases: ["carne de cerdo", "carne de cochino"],
+      frases: ["carne de cerdo", "carne de cochino", "cochino frito", "chicharron carnudo"],
       terminos: ["cochino", "cerdo", "puerco", "chancho", "pernil", "sanguche", "chicharron", "chicharronada", "panceta", "tocineta", "jamon", "morcilla", "codillo", "codillos", "huesitos ahumados", "tocino"]
+    },
+    {
+      clave: "chorizo",
+      etiqueta: "Chorizo / Morcilla",
+      frases: ["chorizo criollo", "chorizo carupanero", "chorizo de ajo", "morcilla criolla"],
+      terminos: ["chorizo", "chorizos", "carupanero", "morcilla", "morcillas"]
     },
     {
       clave: "pollo",
@@ -70,7 +76,13 @@
       clave: "arepa",
       etiqueta: "Arepas",
       frases: ["masa de arepa"],
-      terminos: ["arepa", "arepas", "arepita", "arepitas", "budare", "reina pepiada", "pelua", "catira", "domino", "sifrina", "llanera", "rumbera", "perico"]
+      terminos: ["arepa", "arepas", "arepita", "arepitas", "budare", "pelua", "catira", "domino", "sifrina", "rumbera", "perico"]
+    },
+    {
+      clave: "cachapa",
+      etiqueta: "Cachapas",
+      frases: ["masa de cachapa", "cachapa de budare", "llanera mixta"],
+      terminos: ["cachapa", "cachapas"]
     },
     {
       clave: "auyama",
@@ -106,7 +118,7 @@
       clave: "jojoto",
       etiqueta: "Jojoto / Maíz",
       frases: ["harina de maiz", "maiz tierno", "maiz amarillo", "maiz blanco"],
-      terminos: ["jojoto", "jojotos", "choclo", "elote", "mazorca", "maiz", "cachapa", "cachapas", "mote", "fororo", "polenta", "funche", "hallaca", "hallacas", "tungo", "tungos", "bollo", "bollos"]
+      terminos: ["jojoto", "jojotos", "choclo", "elote", "mazorca", "maiz", "mote", "fororo", "polenta", "funche", "hallaca", "hallacas", "tungo", "tungos", "bollo", "bollos"]
     },
     {
       clave: "apioespana",
@@ -141,8 +153,8 @@
     {
       clave: "queso",
       etiqueta: "Queso",
-      frases: ["queso blanco", "queso amarillo", "queso guayanes", "queso de mano", "queso de cabra", "queso ahumado", "queso de ano", "queso mozzarella", "queso parmesano"],
-      terminos: ["queso", "quesos", "guayanes", "llanero", "palmita", "paisa", "mozzarella", "parmesano", "suero", "tequeno", "tequenos", "cachapa", "cachapas"]
+      frases: ["queso blanco", "queso amarillo", "queso guayanes", "queso de mano", "queso telita", "queso llanero", "doble queso", "queso de cabra", "queso ahumado", "queso de ano", "queso mozzarella", "queso parmesano", "nata criolla"],
+      terminos: ["queso", "quesos", "guayanes", "telita", "nata", "llanero", "palmita", "paisa", "mozzarella", "parmesano", "gouda", "edam", "suero", "tequeno", "tequenos"]
     },
     {
       clave: "arroz",
@@ -281,6 +293,12 @@
       etiqueta: "Salsas y acompañantes",
       frases: [],
       terminos: ["salsa", "salsas", "mojo", "ajicero", "picante", "condimento"]
+    },
+    {
+      clave: "guasacaca",
+      etiqueta: "Guasacaca",
+      frases: ["guasacaca criolla", "guasacaca de aguacate"],
+      terminos: ["guasacaca"]
     },
     {
       clave: "desayuno",

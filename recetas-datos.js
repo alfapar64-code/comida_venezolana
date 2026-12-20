@@ -1,4 +1,4 @@
-/* Sabores de Venezuela (Recetario Interactivo) - Catálogo oficial de 12 categorías y 96 recetas */
+/* Sabores de Venezuela (Recetario Interactivo) - Catálogo oficial de 13 categorías y 107 recetas */
 (function () {
   const CATEGORIAS = [
   {
@@ -11,12 +11,21 @@
     "audioIntro": "grupo_arepas/audio/arepas_introduccion.mp3"
   },
   {
+    "slug": "cachapas",
+    "carpeta": "grupo_cachapas",
+    "titulo": "Cachapas Venezolanas",
+    "subtitulo": "Base de jojoto tierno y 11 rellenos clásicos",
+    "emoji": "🥞",
+    "descripcion": "Clásico irresistible de maíz tierno molido y dorado en budare, servido bien caliente con mantequilla y once rellenos tradicionales venezolanos.",
+    "audioIntro": "grupo_cachapas/audio/cachapas_introduccion.mp3"
+  },
+  {
     "slug": "emblematicos",
     "carpeta": "grupo_emblematicos",
     "titulo": "Platos Nacionales Emblemáticos",
     "subtitulo": "Selección personal con las mejores comidas probadas en Venezuela.",
     "emoji": "🇻🇪",
-    "descripcion": "Las 23 preparaciones más representativas de toda Venezuela: platos criollos, andinos, llaneros, costeros y festivos que forman parte esencial de nuestra identidad gastronómica.",
+    "descripcion": "Las 22 preparaciones más representativas de toda Venezuela: platos criollos, andinos, llaneros, costeros y festivos que forman parte esencial de nuestra identidad gastronómica.",
     "audioIntro": "grupo_emblematicos/audio/emblematicos_introduccion.mp3"
   },
   {
@@ -3286,43 +3295,6 @@
     ]
   },
   {
-    "id": "cachapas",
-    "categoriaSlug": "emblematicos",
-    "categoriaNombre": "Platos Nacionales Emblemáticos",
-    "titulo": "Cachapas",
-    "descripcion": "Tortitas gruesas y ligeramente dulces de maíz tierno molido, asadas en budare o plancha y dobladas con abundante mantequilla y queso de mano.",
-    "imagen": "grupo_emblematicos/img/cachapas.webp",
-    "audios": {
-      "introduccion": "grupo_emblematicos/audio/cachapas_introduccion.mp3",
-      "ingredientes": "grupo_emblematicos/audio/cachapas_ingredientes.mp3",
-      "preparacion": "grupo_emblematicos/audio/cachapas_instrucciones.mp3"
-    },
-    "ingredientes": [
-      "4 tazas de granos de maíz tierno (jojoto fresco desgranado)",
-      "½ taza de leche y 2 a 3 cdas. de azúcar (según la dulzura natural del maíz)",
-      "1 huevo (opcional, ayuda a dar estructura) y 2 cdas. de harina de maíz precocida (si la mezcla queda muy líquida)",
-      "1 cdta. de sal y 2 cdas. de mantequilla derretida",
-      "Queso de mano (o mozzarella fresco en discos) y mantequilla para rellenar"
-    ],
-    "preparacion": [
-      "Molienda: Licúa o procesa los granos de maíz junto con la leche, el huevo, el azúcar, la sal y la mantequilla derretida hasta obtener una mezcla homogénea pero con ligera textura granulada. Si está muy aguada, ajusta con harina de maíz.",
-      "Cocción: Calienta un budare o sartén antiadherente a fuego medio y engrásalo ligeramente. Vierte un cucharón de mezcla formando un disco de unos 15 a 18 cm de diámetro.",
-      "Volteo: Cocina de 3 a 4 minutos hasta que salgan burbujas en la superficie y los bordes doren; voltea con una espátula y cocina 2 a 3 minutos más.",
-      "Relleno: Unta la cachapa caliente con mantequilla, coloca una porción generosa de queso de mano en el centro y dóblala por la mitad."
-    ],
-    "etiquetas": [
-      "cachapa",
-      "jojoto",
-      "maiz",
-      "queso",
-      "queso de mano",
-      "desayuno",
-      "cena",
-      "vegetariana",
-      "emblematico"
-    ]
-  },
-  {
     "id": "carne_en_vara",
     "categoriaSlug": "emblematicos",
     "categoriaNombre": "Platos Nacionales Emblemáticos",
@@ -3844,6 +3816,477 @@
       "horno",
       "vegetariana",
       "emblematico"
+    ]
+  },
+  {
+    "id": "masa_base_cachapa",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa de budare tradicional (Base de jojoto)",
+    "descripcion": "La base clásica de la cachapa venezolana: maíz tierno molido y tostado en el budare con mantequilla, lista para recibir cualquier relleno salado, cremoso o ahumado.",
+    "porciones": "4 cachapas grandes",
+    "imagen": "grupo_cachapas/img/masa_base_cachapa.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/masa_base_cachapa_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/masa_base_cachapa_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/masa_base_cachapa_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "4 tazas de granos de maíz tierno (jojoto desgranado)",
+      "2 cucharadas de azúcar (ajustar según el dulzor del maíz)",
+      "1 cucharadita de sal",
+      "¼ de taza de leche (opcional, si el maíz está muy seco)",
+      "2 cucharadas de mantequilla derretida (y un poco más para el budare)"
+    ],
+    "preparacion": [
+      "Licúa o muele el maíz tierno con el azúcar, la sal y la leche hasta obtener una mezcla espesa pero fluida.",
+      "Engrasa un budare o sartén amplio a fuego medio con mantequilla y vierte un cucharón grande de mezcla formando un disco de unos 18 a 20 cm.",
+      "Cocina de 3 a 4 minutos hasta que salgan burbujas en la superficie y los bordes se doren.",
+      "Voltea, cocina 3 minutos más, unta con mantequilla caliente, coloca el relleno de tu preferencia en una mitad y dobla en media luna."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz",
+      "maiz tierno",
+      "budare",
+      "desayuno",
+      "cena",
+      "vegetariana",
+      "base"
+    ]
+  },
+  {
+    "id": "cachapa_queso_mano",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa con queso de mano",
+    "descripcion": "La combinación más emblemática de Venezuela: el calor de la cachapa recién salida del budare funde ligeramente el queso de mano sin deshacerlo por completo.",
+    "porciones": "1 cachapa",
+    "imagen": "grupo_cachapas/img/cachapa_queso_mano.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/cachapa_queso_mano_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/cachapa_queso_mano_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/cachapa_queso_mano_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 cachapa caliente recién hecha",
+      "1 rueda gruesa (150 a 200 g) de queso de mano fresco",
+      "1 cucharada de mantequilla con sal",
+      "Opcional: 1 cucharada de nata criolla o suero de leche"
+    ],
+    "preparacion": [
+      "Apenas voltees la cachapa en el budare y falte 1 minuto para retirarla, úntala generosamente con mantequilla.",
+      "Coloca la rueda entera de queso de mano sobre una mitad de la cachapa, dobla la otra mitad encima y deja reposar 30 segundos en el budare apagado para que el queso se temple y suelte su suero lácteo. Añade nata criolla o suero si deseas."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz tierno",
+      "queso",
+      "queso de mano",
+      "nata",
+      "desayuno",
+      "cena",
+      "vegetariana"
+    ]
+  },
+  {
+    "id": "cachapa_queso_guayanes",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa con queso guayanés o telita y nata",
+    "descripcion": "Ideal para quienes prefieren un relleno ultra cremoso que se funde y se desborda al cortarla.",
+    "porciones": "1 cachapa",
+    "imagen": "grupo_cachapas/img/cachapa_queso_guayanes.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/cachapa_queso_guayanes_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/cachapa_queso_guayanes_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/cachapa_queso_guayanes_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 cachapa caliente recién hecha",
+      "180 g de queso guayanés (o queso telita bien fresco) en lonjas gruesas",
+      "2 cucharadas de nata criolla espesa",
+      "1 cucharadita de mantequilla"
+    ],
+    "preparacion": [
+      "Unta la cachapa caliente con mantequilla y extiende una capa generosa de nata criolla.",
+      "Acomoda las lonjas de queso guayanés o telita y dobla de inmediato para que el calor residual derrita el queso formando una crema suave junto con la nata."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz tierno",
+      "queso",
+      "queso guayanes",
+      "telita",
+      "nata",
+      "desayuno",
+      "cena",
+      "vegetariana"
+    ]
+  },
+  {
+    "id": "cachapa_queso_llanero",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa con queso llanero rallado",
+    "descripcion": "La versión más intensa y salada, tradicional de los llanos venezolanos, contrastando con el dulzor del jojoto.",
+    "porciones": "1 cachapa",
+    "imagen": "grupo_cachapas/img/cachapa_queso_llanero.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/cachapa_queso_llanero_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/cachapa_queso_llanero_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/cachapa_queso_llanero_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 cachapa caliente recién hecha",
+      "1 taza (120 g) de queso blanco duro llanero rallado grueso",
+      "1 ½ cucharadas de mantequilla"
+    ],
+    "preparacion": [
+      "Unta abundante mantequilla sobre toda la superficie interna de la cachapa bien caliente.",
+      "Espolvorea el queso llanero rallado por toda la cara interna antes de doblarla para que el queso se adhiera a la mantequilla fundida."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz tierno",
+      "queso",
+      "queso llanero",
+      "queso blanco",
+      "desayuno",
+      "cena",
+      "vegetariana"
+    ]
+  },
+  {
+    "id": "cachapa_jamon_doble_queso",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa con jamón y doble queso",
+    "descripcion": "Una opción muy popular en desayunos y cenas rápidas que combina jamón dorado en budare con queso blanco suave y queso amarillo fundido.",
+    "porciones": "1 cachapa",
+    "imagen": "grupo_cachapas/img/cachapa_jamon_doble_queso.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/cachapa_jamon_doble_queso_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/cachapa_jamon_doble_queso_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/cachapa_jamon_doble_queso_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 cachapa caliente recién hecha",
+      "2 lonjas gruesas de jamón cocido (o jamón ahumado)",
+      "100 g de queso amarillo (tipo Gouda o Edam) en lonjas",
+      "100 g de queso blanco suave (telita, mozzarella o de mano)",
+      "1 cucharada de mantequilla"
+    ],
+    "preparacion": [
+      "Pasa las lonjas de jamón 30 segundos por el budare caliente para dorarlas ligeramente.",
+      "Unta la cachapa con mantequilla, coloca primero el queso blanco, luego el jamón caliente y por último el queso amarillo.",
+      "Dobla y deja 40 segundos en el budare hasta que el queso amarillo se funda."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz tierno",
+      "jamon",
+      "doble queso",
+      "queso",
+      "queso amarillo",
+      "telita",
+      "desayuno",
+      "cena"
+    ]
+  },
+  {
+    "id": "cachapa_cochino_frito",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa con cochino frito y queso de mano",
+    "descripcion": "El plato estrella de las cachaperas de carretera de Miranda, Aragua y Guárico: chicharrón carnudo crujiente acompañado de queso de mano.",
+    "porciones": "4 cachapas",
+    "imagen": "grupo_cachapas/img/cachapa_cochino_frito.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/cachapa_cochino_frito_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/cachapa_cochino_frito_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/cachapa_cochino_frito_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "4 cachapas calientes recién hechas",
+      "600 g de panceta o costilla carnuda de cerdo cortada en trozos medianos",
+      "2 dientes de ajo machacados y jugo de ½ limón",
+      "Sal, pimienta al gusto y ½ taza de agua",
+      "4 ruedas de queso de mano y mantequilla para untar"
+    ],
+    "preparacion": [
+      "Sazona el cerdo con ajo, limón, sal y pimienta y deja reposar 20 minutos.",
+      "Colócalo en un caldero con el agua a fuego medio-alto. Cuando se evapore el agua, el cerdo soltará su propia grasa; fríelo en esa grasa removiendo hasta que quede dorado y crujiente por fuera pero jugoso por dentro, y escurre sobre papel absorbente.",
+      "Unta cada cachapa con mantequilla, coloca una rueda de queso de mano y una buena porción de cochino frito caliente."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz tierno",
+      "carne",
+      "cerdo",
+      "cochino",
+      "cochino frito",
+      "chicharron",
+      "chicharron carnudo",
+      "queso",
+      "queso de mano",
+      "almuerzo",
+      "cena"
+    ]
+  },
+  {
+    "id": "cachapa_carne_mechada",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa con carne mechada y queso",
+    "descripcion": "El guiso criollo jugoso de carne mechada se absorbe ligeramente en la miga tierna del maíz, acompañado de queso venezolano.",
+    "porciones": "4 cachapas",
+    "imagen": "grupo_cachapas/img/cachapa_carne_mechada.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/cachapa_carne_mechada_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/cachapa_carne_mechada_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/cachapa_carne_mechada_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "4 cachapas calientes recién hechas",
+      "500 g de falda de res sancochada y desmechada (reservando ½ taza de su caldo)",
+      "1 cebolla grande, ½ pimentón rojo, 4 ajíes dulces y 3 dientes de ajo, todo picado fino",
+      "2 tomates maduros rallados (o 2 cucharadas de pasta de tomate)",
+      "1 cucharadita de comino, 1 cucharadita de onoto (achiote) en polvo o aceite onotado y 1 cucharada de salsa inglesa",
+      "Sal y pimienta al gusto",
+      "Queso blanco rallado o queso de mano para acompañar y mantequilla para untar"
+    ],
+    "preparacion": [
+      "Sofríe la cebolla, el ajo, el pimentón y los ajíes dulces en aceite onotado hasta que transparenten.",
+      "Incorpora el tomate, el comino, la salsa inglesa, sal y pimienta, y cocina 5 minutos.",
+      "Agrega la carne desmechada y el caldo reservado, y cocina a fuego bajo de 12 a 15 minutos hasta que quede jugosa sin exceso de líquido.",
+      "Rellena las cachapas calientes con mantequilla, queso y la carne mechada."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz tierno",
+      "carne",
+      "res",
+      "carne mechada",
+      "queso",
+      "queso de mano",
+      "onoto",
+      "almuerzo",
+      "cena"
+    ]
+  },
+  {
+    "id": "cachapa_pernil_horneado",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa con pernil horneado y queso amarillo",
+    "descripcion": "Una combinación clásica de temporada decembrina y fuentes de soda con jugoso pernil de cerdo horneado y queso fundido.",
+    "porciones": "1 cachapa",
+    "imagen": "grupo_cachapas/img/cachapa_pernil_horneado.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/cachapa_pernil_horneado_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/cachapa_pernil_horneado_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/cachapa_pernil_horneado_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 cachapa caliente recién hecha",
+      "150 g de pernil de cerdo horneado, rebanado fino o desmenuzado, calentado en su propio jugo",
+      "2 lonjas de queso amarillo (o queso de mano)",
+      "1 cucharada de mantequilla"
+    ],
+    "preparacion": [
+      "Calienta el pernil en una plancha con un chorrito de su salsa de cocción para que tome brillo y bordes dorados.",
+      "Unta la cachapa caliente con mantequilla, coloca el queso y encima el pernil jugoso antes de doblar."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz tierno",
+      "carne",
+      "cerdo",
+      "cochino",
+      "pernil",
+      "queso",
+      "queso amarillo",
+      "almuerzo",
+      "cena"
+    ]
+  },
+  {
+    "id": "cachapa_reina_pepiada",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa Reina Pepiada",
+    "descripcion": "La famosa ensalada cremosa de pollo desmechado y aguacate adaptada sobre la base dulce y tibia del maíz tierno.",
+    "porciones": "4 cachapas",
+    "imagen": "grupo_cachapas/img/cachapa_reina_pepiada.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/cachapa_reina_pepiada_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/cachapa_reina_pepiada_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/cachapa_reina_pepiada_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "4 cachapas calientes recién hechas",
+      "400 g de pechuga de pollo sancochada y desmechada",
+      "1 aguacate grande maduro y 2 cucharadas de mayonesa",
+      "½ cebolla pequeña rallada y 1 diente de ajo pequeño triturado",
+      "Cilantro picado, sal y pimienta al gusto",
+      "Opcional: queso amarillo rallado o queso guayanés, y mantequilla para untar"
+    ],
+    "preparacion": [
+      "Tritura medio aguacate con la mayonesa, la cebolla, el ajo, la sal y la pimienta hasta hacer una crema; corta la otra mitad en cubos.",
+      "Mezcla el pollo desmechado con la crema, los cubos de aguacate y el cilantro fresco.",
+      "Unta cada cachapa con un toque de mantequilla y rellena con la ensalada de pollo y aguacate (sumando queso si lo deseas)."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz tierno",
+      "reina pepiada",
+      "pollo",
+      "aguacate",
+      "mayonesa",
+      "queso",
+      "desayuno",
+      "cena"
+    ]
+  },
+  {
+    "id": "cachapa_chorizo_morcilla",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa con chorizo criollo o morcilla y queso",
+    "descripcion": "Muy popular en parrilleras y ventas criollas: embutido asado a la plancha con queso fresco derretido y nata o guasacaca.",
+    "porciones": "1 cachapa",
+    "imagen": "grupo_cachapas/img/cachapa_chorizo_morcilla.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/cachapa_chorizo_morcilla_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/cachapa_chorizo_morcilla_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/cachapa_chorizo_morcilla_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 cachapa caliente recién hecha",
+      "1 chorizo criollo (o chorizo carupanero / de ajo) o 1 morcilla criolla",
+      "150 g de queso de mano o queso telita",
+      "1 cucharada de nata o guasacaca criolla para acompañar"
+    ],
+    "preparacion": [
+      "Asa el chorizo o la morcilla en plancha o parrilla hasta que esté bien cocido y dorado, y córtalo en ruedas diagonales.",
+      "Coloca el queso dentro de la cachapa caliente, agrega las ruedas de chorizo o morcilla y corona con un toque de nata o guasacaca."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz tierno",
+      "carne",
+      "cerdo",
+      "cochino",
+      "chorizo",
+      "chorizo criollo",
+      "carupanero",
+      "morcilla",
+      "queso",
+      "queso de mano",
+      "telita",
+      "nata",
+      "guasacaca",
+      "cena"
+    ]
+  },
+  {
+    "id": "cachapa_pabellon",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa Pabellón",
+    "descripcion": "Versión full equipo que reúne los cuatro elementos del plato nacional sobre una cachapa grande y dorada.",
+    "porciones": "1 cachapa",
+    "imagen": "grupo_cachapas/img/cachapa_pabellon.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/cachapa_pabellon_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/cachapa_pabellon_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/cachapa_pabellon_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 cachapa grande recién hecha",
+      "100 g de carne mechada jugosa",
+      "3 cucharadas de caraotas negras refritas (espesas, con un toque de papelón y comino)",
+      "4 tajadas de plátano maduro frito",
+      "80 g de queso blanco llanero rallado (o queso de mano)",
+      "1 cucharada de nata criolla y mantequilla para untar"
+    ],
+    "preparacion": [
+      "Extiende una base de queso sobre la cachapa caliente untada con mantequilla.",
+      "Coloca en franjas paralelas las caraotas negras bien espesas (para no humedecer de más la masa), la carne mechada caliente y las tajadas de plátano maduro.",
+      "Corona con queso blanco rallado y nata criolla antes de doblar."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz tierno",
+      "pabellon",
+      "carne",
+      "res",
+      "carne mechada",
+      "caraotas",
+      "platano",
+      "tajadas",
+      "queso",
+      "queso llanero",
+      "nata",
+      "almuerzo",
+      "cena"
+    ]
+  },
+  {
+    "id": "cachapa_llanera_mixta",
+    "categoriaSlug": "cachapas",
+    "categoriaNombre": "Cachapas Venezolanas",
+    "titulo": "Cachapa Llanera Mixta",
+    "descripcion": "La versión más contundente de los restaurantes campestres: carne asada estilo carne en vara, cochino frito, queso de mano, nata y guasacaca.",
+    "porciones": "1 cachapa",
+    "imagen": "grupo_cachapas/img/cachapa_llanera_mixta.webp",
+    "audios": {
+      "introduccion": "grupo_cachapas/audio/cachapa_llanera_mixta_introduccion.mp3",
+      "ingredientes": "grupo_cachapas/audio/cachapa_llanera_mixta_ingredientes.mp3",
+      "preparacion": "grupo_cachapas/audio/cachapa_llanera_mixta_instrucciones.mp3"
+    },
+    "ingredientes": [
+      "1 cachapa grande recién hecha",
+      "100 g de punta trasera o solomo asado (estilo carne en vara) cortado en tiras finas",
+      "80 g de cochino frito en trozos pequeños",
+      "1 rueda de queso de mano",
+      "1 cucharada de nata criolla, guasacaca al gusto y mantequilla para untar"
+    ],
+    "preparacion": [
+      "Coloca la rueda de queso de mano sobre la cachapa caliente untada con mantequilla.",
+      "Agrega las tiras de carne asada y los trozos de cochino frito.",
+      "Finaliza con nata criolla por encima y sirve acompañada de guasacaca de aguacate."
+    ],
+    "etiquetas": [
+      "cachapa",
+      "jojoto",
+      "maiz tierno",
+      "llanera mixta",
+      "carne",
+      "res",
+      "punta trasera",
+      "solomo",
+      "cerdo",
+      "cochino",
+      "cochino frito",
+      "queso",
+      "queso de mano",
+      "nata",
+      "guasacaca",
+      "almuerzo",
+      "cena"
     ]
   }
 ];

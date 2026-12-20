@@ -1,7 +1,7 @@
 {
   "name": "Sabores de Venezuela (Recetario Interactivo)",
   "short_name": "Sabores VZLA",
-  "description": "Recetario interactivo de comida venezolana por regiones con 96 recetas tradicionales, buscador inteligente por texto y voz, y audios paso a paso.",
+  "description": "Recetario interactivo de comida venezolana por regiones con 107 recetas tradicionales, buscador inteligente por texto y voz, y audios paso a paso.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
