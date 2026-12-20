@@ -3019,6 +3019,7 @@
     "titulo": "Sopa de mondongo",
     "descripcion": "Sopa espesa y sustanciosa a base de panza de res, pata de ganado, garbanzos, tubérculos, plátano maduro y jojotos.",
     "imagen": "grupo_emblematicos/img/sopa_mondongo.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/sopa_mondongo_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/sopa_mondongo_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/sopa_mondongo_ingredientes.mp3",
@@ -3063,6 +3064,7 @@
     "titulo": "Pernil de cochino",
     "descripcion": "Pierna de cerdo horneada lentamente con un adobo cítrico y especiado hasta quedar jugosa por dentro y con la piel dorada y crujiente.",
     "imagen": "grupo_emblematicos/img/pernil_cochino.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/pernil_cochino_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/pernil_cochino_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/pernil_cochino_ingredientes.mp3",

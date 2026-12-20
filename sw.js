@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "recetario-venezuela-";
-const CACHE_NAME = "recetario-venezuela-v1";
+const CACHE_NAME = "recetario-venezuela-v2";
 
 const ARCHIVOS_BASE = [
   "./",
@@ -11,7 +11,7 @@ const ARCHIVOS_BASE = [
   "./seguridad.js",
   "./guardia.js",
   "./manifest.json",
-  "./logo.jpg",
+  "./logo.jpg?v=2",
   "./icon-192.png",
   "./icon-512.png"
 ];
