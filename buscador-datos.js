@@ -46,7 +46,13 @@
       clave: "cochino",
       etiqueta: "Cochino / Cerdo",
       frases: ["carne de cerdo", "carne de cochino", "cochino frito", "chicharron carnudo"],
-      terminos: ["cochino", "cerdo", "puerco", "chancho", "pernil", "sanguche", "chicharron", "chicharronada", "panceta", "tocineta", "jamon", "morcilla", "codillo", "codillos", "huesitos ahumados", "tocino"]
+      terminos: ["cochino", "cerdo", "puerco", "chancho", "pernil", "chicharron", "chicharronada", "panceta", "tocineta", "jamon", "morcilla", "codillo", "codillos", "huesitos ahumados", "tocino"]
+    },
+    {
+      clave: "sandwich",
+      etiqueta: "Sándwich",
+      frases: ["sandwich de pernil", "sanguche de pernil"],
+      terminos: ["sandwich", "sandwiches", "sanguche", "sanguches", "emparedado", "bocadillo"]
     },
     {
       clave: "chorizo",

@@ -3093,7 +3093,7 @@
     "id": "sanguche_pernil",
     "categoriaSlug": "emblematicos",
     "categoriaNombre": "Platos Nacionales Emblemáticos",
-    "titulo": "Sánguche de pernil",
+    "titulo": "Sándwich de pernil",
     "descripcion": "Bocadillo callejero clásico venezolano preparado con pan canilla tostado, jugoso pernil horneado, su jugo concentrado, tomate y salsa de ajo.",
     "imagen": "grupo_emblematicos/img/sanguche_pernil.webp",
     "audios": {
@@ -3118,6 +3118,7 @@
       "cerdo",
       "cochino",
       "pernil",
+      "sandwich",
       "sanguche",
       "pan",
       "tomate",
