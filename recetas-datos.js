@@ -3101,6 +3101,7 @@
     "titulo": "Sándwich de pernil",
     "descripcion": "Bocadillo callejero clásico venezolano preparado con pan canilla tostado, jugoso pernil horneado, su jugo concentrado, tomate y salsa de ajo.",
     "imagen": "grupo_emblematicos/img/sanguche_pernil.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/sanguche_pernil_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/sanguche_pernil_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/sanguche_pernil_ingredientes.mp3",
@@ -3138,6 +3139,7 @@
     "titulo": "Tequeños",
     "descripcion": "El pasapalo rey de las fiestas venezolanas: deditos de queso blanco semiduro envueltos en masa crujiente de harina de trigo y fritos hasta dorar.",
     "imagen": "grupo_emblematicos/img/tequenos.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/tequenos_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/tequenos_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/tequenos_ingredientes.mp3",
