@@ -2980,6 +2980,7 @@
     "titulo": "Asado negro",
     "descripcion": "Corte cilíndrico de res (muchacho redondo) dorado en papelón quemado y cocido lentamente en una salsa oscura, espesa y ligeramente dulce.",
     "imagen": "grupo_emblematicos/img/asado_negro.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/asado_negro_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/asado_negro_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/asado_negro_ingredientes.mp3",
