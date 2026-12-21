@@ -3418,6 +3418,7 @@
     "titulo": "Lapa guisada",
     "descripcion": "Estofado tradicional de carne de lapa marinada en cítricos y cocida lentamente en vino tinto, papelón, alcaparras y sofrito criollo.",
     "imagen": "grupo_emblematicos/img/lapa_guisada.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/lapa_guisada_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/lapa_guisada_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/lapa_guisada_ingredientes.mp3",
@@ -3465,6 +3466,7 @@
     "titulo": "Chivo al tarkarí",
     "descripcion": "Guiso aromático de herencia indio-caribeña típico de Paria y Sucre, preparado con carne de chivo, curry, cúrcuma, jengibre y leche de coco.",
     "imagen": "grupo_emblematicos/img/chivo_tarkari.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/chivo_tarkari_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/chivo_tarkari_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/chivo_tarkari_ingredientes.mp3",
