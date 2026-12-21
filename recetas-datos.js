@@ -3574,6 +3574,7 @@
     "titulo": "Fosforera",
     "descripcion": "Sopa costera emblemática de Margarita: caldo rojo intenso y concentrado de cabezas de pescado, tomate y abundante variedad de mariscos.",
     "imagen": "grupo_emblematicos/img/fosforera.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/fosforera_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/fosforera_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/fosforera_ingredientes.mp3",
@@ -3611,6 +3612,7 @@
     "titulo": "Asopado de mariscos",
     "descripcion": "Plato caldoso y marino a medio camino entre una sopa espesa y un arroz guisado, repleto de camarones, calamares, mejillones, pulpo y pescado.",
     "imagen": "grupo_emblematicos/img/asopado_mariscos.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/asopado_mariscos_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/asopado_mariscos_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/asopado_mariscos_ingredientes.mp3",
