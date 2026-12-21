@@ -3503,6 +3503,7 @@
     "titulo": "Chicharronada",
     "descripcion": "Trozos dorados y sumamente crujientes de panceta de cerdo con piel y carne, fritos lentamente en su propia grasa con ajo y sal.",
     "imagen": "grupo_emblematicos/img/chicharronada.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/chicharronada_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/chicharronada_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/chicharronada_ingredientes.mp3",
@@ -3536,6 +3537,7 @@
     "titulo": "Sopa de mariscos",
     "descripcion": "Caldo marino claro y aromático preparado con fumet casero, variedad de frutos del mar, pescado blanco, vino blanco y cilantro fresco.",
     "imagen": "grupo_emblematicos/img/sopa_mariscos.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/sopa_mariscos_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/sopa_mariscos_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/sopa_mariscos_ingredientes.mp3",
