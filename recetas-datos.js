@@ -3347,6 +3347,7 @@
     "titulo": "Lisa rellena de camarones",
     "descripcion": "Pescado entero abierto en mariposa, horneado y relleno con un cremoso guiso costero de camarones, vino blanco, ají dulce y leche de coco o crema.",
     "imagen": "grupo_emblematicos/img/lisa_rellena_camarones.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/lisa_rellena_camarones_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/lisa_rellena_camarones_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/lisa_rellena_camarones_ingredientes.mp3",
@@ -3383,6 +3384,7 @@
     "titulo": "Lebranche asado",
     "descripcion": "Pescado de mar asado entero a las brasas o plancha con adobo criollo de ajo, limón, orégano y aceite onotado.",
     "imagen": "grupo_emblematicos/img/lebranche_asado.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/lebranche_asado_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/lebranche_asado_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/lebranche_asado_ingredientes.mp3",
