@@ -3652,6 +3652,7 @@
     "descripcion": "El pasticho venezolano tradicional intercala láminas delgadas de pasta con salsa boloñesa, salsa bechamel, lonjas de jamón cocido y abundante queso fundido.",
     "porciones": "6 a 8 porciones",
     "imagen": "grupo_emblematicos/img/pasticho_venezolano.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/pasticho_venezolano_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/pasticho_venezolano_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/pasticho_venezolano_ingredientes.mp3",
