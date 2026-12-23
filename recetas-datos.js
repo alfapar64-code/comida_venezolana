@@ -3723,6 +3723,7 @@
     "descripcion": "Clásico bizcocho aireado tipo genovés embebido en una mezcla cremosa de leche condensada, crema de leche y leche evaporada o entera, coronado con merengue suizo o crema chantilly y canela.",
     "porciones": "Molde de 24 a 26 cm o fuente rectangular",
     "imagen": "grupo_emblematicos/img/torta_tres_leches.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/torta_tres_leches_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/torta_tres_leches_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/torta_tres_leches_ingredientes.mp3",
@@ -3789,6 +3790,7 @@
     "descripcion": "Torta tradicional muy húmeda que combina un bizcocho esponjoso preparado con almíbar de piña y una cubierta brillante de caramelo con rodajas de piña y cerezas al marrasquino.",
     "porciones": "Molde de 24 a 26 cm",
     "imagen": "grupo_emblematicos/img/torta_pina_volteada.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/torta_pina_volteada_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/torta_pina_volteada_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/torta_pina_volteada_ingredientes.mp3",
