@@ -2498,6 +2498,7 @@
     "titulo": "Arepa Reina Pepiada",
     "descripcion": "Una de las arepas más célebres de Venezuela: relleno cremoso de pechuga de pollo desmechada con aguacate maduro, mayonesa, cilantro y un toque de limón.",
     "imagen": "grupo_arepas/img/arepa_reina_pepiada.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_arepas/arepa_reina_pepiada_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_arepas/audio/arepa_reina_pepiada_introduccion.mp3",
       "ingredientes": "grupo_arepas/audio/arepa_reina_pepiada_ingredientes.mp3",
