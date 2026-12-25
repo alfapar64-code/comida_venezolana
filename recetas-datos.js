@@ -3860,7 +3860,7 @@
     "descripcion": "La base clásica de la cachapa venezolana: maíz tierno molido y tostado en el budare con mantequilla, lista para recibir cualquier relleno salado, cremoso o ahumado.",
     "porciones": "4 cachapas grandes",
     "imagen": "grupo_cachapas/img/masa_base_cachapa.webp",
-    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_base_jojoto_preparacion.mp4?v=1",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_base_jojoto_preparacion.mp4?v=2",
     "audios": {
       "introduccion": "grupo_cachapas/audio/masa_base_cachapa_introduccion.mp3",
       "ingredientes": "grupo_cachapas/audio/masa_base_cachapa_ingredientes.mp3",
