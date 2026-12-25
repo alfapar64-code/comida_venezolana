@@ -2779,6 +2779,7 @@
     "titulo": "Arepa de Cazón Oriental",
     "descripcion": "Orgullo del oriente venezolano: cazón fresco desmechado y sofrito en aceite onotado con cebolla, cebollín, ajo y ají dulce.",
     "imagen": "grupo_arepas/img/arepa_cazon.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_arepas/arepa_cazon_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_arepas/audio/arepa_cazon_introduccion.mp3",
       "ingredientes": "grupo_arepas/audio/arepa_cazon_ingredientes.mp3",
