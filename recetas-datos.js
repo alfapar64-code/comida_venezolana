@@ -2536,6 +2536,7 @@
     "titulo": "Arepa Pelúa",
     "descripcion": "Combinación irresistible de abundante carne mechada guisada bien caliente coronada con queso amarillo rallado fino.",
     "imagen": "grupo_arepas/img/arepa_pelua.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_arepas/arepa_pelua_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_arepas/audio/arepa_pelua_introduccion.mp3",
       "ingredientes": "grupo_arepas/audio/arepa_pelua_ingredientes.mp3",
