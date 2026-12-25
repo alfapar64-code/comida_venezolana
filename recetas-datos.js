@@ -2838,7 +2838,7 @@
     "titulo": "Pabellón criollo",
     "descripcion": "El plato nacional por excelencia de Venezuela: carne mechada jugosa, caraotas negras aromáticas, arroz blanco suelto y tajadas dulces de plátano maduro.",
     "imagen": "grupo_emblematicos/img/pabellon_criollo.webp",
-    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/pabellon_criollo_preparacion.mp4",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/pabellon_criollo_preparacion.mp4?v=2",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/pabellon_criollo_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/pabellon_criollo_ingredientes.mp3",
@@ -3019,7 +3019,7 @@
     "titulo": "Sopa de mondongo",
     "descripcion": "Sopa espesa y sustanciosa a base de panza de res, pata de ganado, garbanzos, tubérculos, plátano maduro y jojotos.",
     "imagen": "grupo_emblematicos/img/sopa_mondongo.webp",
-    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/sopa_mondongo_preparacion.mp4",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/sopa_mondongo_preparacion.mp4?v=2",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/sopa_mondongo_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/sopa_mondongo_ingredientes.mp3",
@@ -3064,7 +3064,7 @@
     "titulo": "Pernil de cochino",
     "descripcion": "Pierna de cerdo horneada lentamente con un adobo cítrico y especiado hasta quedar jugosa por dentro y con la piel dorada y crujiente.",
     "imagen": "grupo_emblematicos/img/pernil_cochino.webp",
-    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/pernil_cochino_preparacion.mp4",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/pernil_cochino_preparacion.mp4?v=2",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/pernil_cochino_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/pernil_cochino_ingredientes.mp3",
@@ -3175,7 +3175,7 @@
     "titulo": "Pan de jamón",
     "descripcion": "Infaltable de la mesa navideña venezolana: pan suave enrollado y relleno con jamón ahumado, tocineta, aceitunas verdes y uvas pasas.",
     "imagen": "grupo_emblematicos/img/pan_de_jamon.webp",
-    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/pan_de_jamon_preparacion.mp4",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/pan_de_jamon_preparacion.mp4?v=2",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/pan_de_jamon_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/pan_de_jamon_ingredientes.mp3",
@@ -3347,7 +3347,7 @@
     "titulo": "Lisa rellena de camarones",
     "descripcion": "Pescado entero abierto en mariposa, horneado y relleno con un cremoso guiso costero de camarones, vino blanco, ají dulce y leche de coco o crema.",
     "imagen": "grupo_emblematicos/img/lisa_rellena_camarones.webp",
-    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/lisa_rellena_camarones_preparacion.mp4",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/lisa_rellena_camarones_preparacion.mp4?v=2",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/lisa_rellena_camarones_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/lisa_rellena_camarones_ingredientes.mp3",
@@ -3418,7 +3418,7 @@
     "titulo": "Lapa guisada",
     "descripcion": "Estofado tradicional de carne de lapa marinada en cítricos y cocida lentamente en vino tinto, papelón, alcaparras y sofrito criollo.",
     "imagen": "grupo_emblematicos/img/lapa_guisada.webp",
-    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/lapa_guisada_preparacion.mp4",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/lapa_guisada_preparacion.mp4?v=2",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/lapa_guisada_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/lapa_guisada_ingredientes.mp3",
@@ -3537,7 +3537,7 @@
     "titulo": "Sopa de mariscos",
     "descripcion": "Caldo marino claro y aromático preparado con fumet casero, variedad de frutos del mar, pescado blanco, vino blanco y cilantro fresco.",
     "imagen": "grupo_emblematicos/img/sopa_mariscos.webp",
-    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/sopa_mariscos_preparacion.mp4",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/sopa_mariscos_preparacion.mp4?v=2",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/sopa_mariscos_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/sopa_mariscos_ingredientes.mp3",
@@ -3574,7 +3574,7 @@
     "titulo": "Fosforera",
     "descripcion": "Sopa costera emblemática de Margarita: caldo rojo intenso y concentrado de cabezas de pescado, tomate y abundante variedad de mariscos.",
     "imagen": "grupo_emblematicos/img/fosforera.webp",
-    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/fosforera_preparacion.mp4",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/fosforera_preparacion.mp4?v=2",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/fosforera_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/fosforera_ingredientes.mp3",
@@ -3612,7 +3612,7 @@
     "titulo": "Asopado de mariscos",
     "descripcion": "Plato caldoso y marino a medio camino entre una sopa espesa y un arroz guisado, repleto de camarones, calamares, mejillones, pulpo y pescado.",
     "imagen": "grupo_emblematicos/img/asopado_mariscos.webp",
-    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/asopado_mariscos_preparacion.mp4",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_emblematicos/asopado_mariscos_preparacion.mp4?v=2",
     "audios": {
       "introduccion": "grupo_emblematicos/audio/asopado_mariscos_introduccion.mp3",
       "ingredientes": "grupo_emblematicos/audio/asopado_mariscos_ingredientes.mp3",
