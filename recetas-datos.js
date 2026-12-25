@@ -2569,6 +2569,7 @@
     "titulo": "Arepa Catira",
     "descripcion": "Clásico relleno criollo de pollo desmechado guisado con sofrito venezolano y una generosa porción de queso amarillo rallado.",
     "imagen": "grupo_arepas/img/arepa_catira.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_arepas/arepa_catira_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_arepas/audio/arepa_catira_introduccion.mp3",
       "ingredientes": "grupo_arepas/audio/arepa_catira_ingredientes.mp3",
