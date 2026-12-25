@@ -2710,6 +2710,7 @@
     "titulo": "Arepa Sifrina",
     "descripcion": "La famosa mezcla cremosa de Reina Pepiada coronada con una capa generosa de queso amarillo rallado.",
     "imagen": "grupo_arepas/img/arepa_sifrina.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_arepas/arepa_sifrina_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_arepas/audio/arepa_sifrina_introduccion.mp3",
       "ingredientes": "grupo_arepas/audio/arepa_sifrina_ingredientes.mp3",
