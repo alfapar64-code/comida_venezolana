@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "recetario-venezuela-";
-const CACHE_NAME = "recetario-venezuela-v2";
+const CACHE_NAME = "recetario-venezuela-v3";
 
 const ARCHIVOS_BASE = [
   "./",
@@ -70,7 +70,7 @@ self.addEventListener("fetch", (event) => {
 
   if (esDocumentoOScript) {
     event.respondWith(
-      fetch(req)
+      fetch(req.url, { cache: "no-cache" })
         .then((res) => {
           if (res && res.status === 200 && res.type === "basic") {
             const copia = res.clone();
