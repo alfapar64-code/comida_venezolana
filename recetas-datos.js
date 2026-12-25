@@ -3899,6 +3899,7 @@
     "descripcion": "La combinación más emblemática de Venezuela: el calor de la cachapa recién salida del budare funde ligeramente el queso de mano sin deshacerlo por completo.",
     "porciones": "1 cachapa",
     "imagen": "grupo_cachapas/img/cachapa_queso_mano.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_queso_mano_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_cachapas/audio/cachapa_queso_mano_introduccion.mp3",
       "ingredientes": "grupo_cachapas/audio/cachapa_queso_mano_ingredientes.mp3",
