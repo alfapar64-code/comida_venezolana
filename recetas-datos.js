@@ -2636,6 +2636,7 @@
     "titulo": "Arepa Pabellón",
     "descripcion": "Todo el sabor del plato nacional dentro de una arepa: carne mechada, caraotas negras, tajadas de plátano maduro frito y queso blanco duro rallado.",
     "imagen": "grupo_arepas/img/arepa_pabellon.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_arepas/arepa_pabellon_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_arepas/audio/arepa_pabellon_introduccion.mp3",
       "ingredientes": "grupo_arepas/audio/arepa_pabellon_ingredientes.mp3",
