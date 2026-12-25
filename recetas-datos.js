@@ -2815,6 +2815,7 @@
     "titulo": "Arepa Rumbera",
     "descripcion": "Clásico festivo venezolano: jugoso pernil de cerdo horneado en tiras o trozos con abundante queso amarillo rallado.",
     "imagen": "grupo_arepas/img/arepa_rumbera.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_arepas/arepa_rumbera_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_arepas/audio/arepa_rumbera_introduccion.mp3",
       "ingredientes": "grupo_arepas/audio/arepa_rumbera_ingredientes.mp3",
