@@ -2673,6 +2673,7 @@
     "titulo": "Arepa de Perico",
     "descripcion": "El desayuno más hogareño de Venezuela: huevos revueltos suaves y jugosos con sofrito de cebolla, tomate y ají dulce.",
     "imagen": "grupo_arepas/img/arepa_perico.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_arepas/arepa_perico_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_arepas/audio/arepa_perico_introduccion.mp3",
       "ingredientes": "grupo_arepas/audio/arepa_perico_ingredientes.mp3",
