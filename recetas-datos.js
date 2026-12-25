@@ -2464,6 +2464,7 @@
     "titulo": "Masa base de arepa",
     "descripcion": "La receta esencial de toda cocina venezolana: arepas doradas por fuera, suaves por dentro y listas para cualquier relleno tradicional.",
     "imagen": "grupo_arepas/img/masa_base_arepa.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_arepas/masa_base_arepa_preparacion.mp4?v=2",
     "audios": {
       "introduccion": "grupo_arepas/audio/masa_base_arepa_introduccion.mp3",
       "ingredientes": "grupo_arepas/audio/masa_base_arepa_ingredientes.mp3",
