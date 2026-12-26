@@ -3972,6 +3972,7 @@
     "descripcion": "La versión más intensa y salada, tradicional de los llanos venezolanos, contrastando con el dulzor del jojoto.",
     "porciones": "1 cachapa",
     "imagen": "grupo_cachapas/img/cachapa_queso_llanero.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_queso_llanero_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_cachapas/audio/cachapa_queso_llanero_introduccion.mp3",
       "ingredientes": "grupo_cachapas/audio/cachapa_queso_llanero_ingredientes.mp3",
