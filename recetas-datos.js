@@ -4088,6 +4088,7 @@
     "descripcion": "El guiso criollo jugoso de carne mechada se absorbe ligeramente en la miga tierna del maíz, acompañado de queso venezolano.",
     "porciones": "4 cachapas",
     "imagen": "grupo_cachapas/img/cachapa_carne_mechada.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_carne_mechada_queso_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_cachapas/audio/cachapa_carne_mechada_introduccion.mp3",
       "ingredientes": "grupo_cachapas/audio/cachapa_carne_mechada_ingredientes.mp3",
