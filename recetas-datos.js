@@ -4046,6 +4046,7 @@
     "descripcion": "El plato estrella de las cachaperas de carretera de Miranda, Aragua y Guárico: chicharrón carnudo crujiente acompañado de queso de mano.",
     "porciones": "4 cachapas",
     "imagen": "grupo_cachapas/img/cachapa_cochino_frito.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_cochino_frito_queso_mano_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_cachapas/audio/cachapa_cochino_frito_introduccion.mp3",
       "ingredientes": "grupo_cachapas/audio/cachapa_cochino_frito_ingredientes.mp3",
