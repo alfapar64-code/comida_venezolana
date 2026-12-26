@@ -4131,6 +4131,7 @@
     "descripcion": "Una combinación clásica de temporada decembrina y fuentes de soda con jugoso pernil de cerdo horneado y queso fundido.",
     "porciones": "1 cachapa",
     "imagen": "grupo_cachapas/img/cachapa_pernil_horneado.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_pernil_queso_amarillo_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_cachapas/audio/cachapa_pernil_horneado_introduccion.mp3",
       "ingredientes": "grupo_cachapas/audio/cachapa_pernil_horneado_ingredientes.mp3",
