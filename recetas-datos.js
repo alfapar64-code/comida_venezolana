@@ -4169,6 +4169,7 @@
     "descripcion": "La famosa ensalada cremosa de pollo desmechado y aguacate adaptada sobre la base dulce y tibia del maíz tierno.",
     "porciones": "4 cachapas",
     "imagen": "grupo_cachapas/img/cachapa_reina_pepiada.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_reina_pepiada_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_cachapas/audio/cachapa_reina_pepiada_introduccion.mp3",
       "ingredientes": "grupo_cachapas/audio/cachapa_reina_pepiada_ingredientes.mp3",
