@@ -4209,6 +4209,7 @@
     "descripcion": "Muy popular en parrilleras y ventas criollas: embutido asado a la plancha con queso fresco derretido y nata o guasacaca.",
     "porciones": "1 cachapa",
     "imagen": "grupo_cachapas/img/cachapa_chorizo_morcilla.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_chorizo_morcilla_queso_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_cachapas/audio/cachapa_chorizo_morcilla_introduccion.mp3",
       "ingredientes": "grupo_cachapas/audio/cachapa_chorizo_morcilla_ingredientes.mp3",
