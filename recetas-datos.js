@@ -4007,6 +4007,7 @@
     "descripcion": "Una opción muy popular en desayunos y cenas rápidas que combina jamón dorado en budare con queso blanco suave y queso amarillo fundido.",
     "porciones": "1 cachapa",
     "imagen": "grupo_cachapas/img/cachapa_jamon_doble_queso.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_jamon_doble_queso_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_cachapas/audio/cachapa_jamon_doble_queso_introduccion.mp3",
       "ingredientes": "grupo_cachapas/audio/cachapa_jamon_doble_queso_ingredientes.mp3",
