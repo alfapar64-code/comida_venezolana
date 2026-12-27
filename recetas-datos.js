@@ -4252,6 +4252,7 @@
     "descripcion": "Versión full equipo que reúne los cuatro elementos del plato nacional sobre una cachapa grande y dorada.",
     "porciones": "1 cachapa",
     "imagen": "grupo_cachapas/img/cachapa_pabellon.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_pabellon_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_cachapas/audio/cachapa_pabellon_introduccion.mp3",
       "ingredientes": "grupo_cachapas/audio/cachapa_pabellon_ingredientes.mp3",
