@@ -4297,6 +4297,7 @@
     "descripcion": "La versión más contundente de los restaurantes campestres: carne asada estilo carne en vara, cochino frito, queso de mano, nata y guasacaca.",
     "porciones": "1 cachapa",
     "imagen": "grupo_cachapas/img/cachapa_llanera_mixta.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_cachapas/cachapa_llanera_mixta_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_cachapas/audio/cachapa_llanera_mixta_introduccion.mp3",
       "ingredientes": "grupo_cachapas/audio/cachapa_llanera_mixta_ingredientes.mp3",
