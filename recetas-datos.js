@@ -236,6 +236,7 @@
     "titulo": "Jalea de mango",
     "descripcion": "Dulce criollo tradicional de pulpa de mango verde cocida lentamente con azúcar hasta lograr una textura firme y aterciopelada.",
     "imagen": "grupo_capital/img/jalea_mango.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_capital/jalea_mango_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_capital/audio/jalea_mango_introduccion.mp3",
       "ingredientes": "grupo_capital/audio/jalea_mango_ingredientes.mp3",
