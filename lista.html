@@ -87,12 +87,80 @@
     }
 
     .cat-header {
+      position: relative;
       margin: 15px 15px 14px;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 18px;
       padding: 16px;
       box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    /* Prueba reversible de fondos fotográficos en encabezado de categoría
+       (se activa solo con la clase .con-fondo y data-fondo-activo="true") */
+    .cat-header.con-fondo[data-fondo-activo="true"] {
+      background-color: var(--card);
+      background-image: var(--cat-bg-image, none);
+      background-size: cover;
+      background-position: var(--cat-bg-pos, 72% center);
+      background-repeat: no-repeat;
+    }
+
+    .cat-header.con-fondo[data-fondo-activo="true"]::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(
+          105deg,
+          rgba(255, 251, 245, 0.94) 0%,
+          rgba(252, 246, 238, 0.87) 44%,
+          rgba(250, 244, 234, 0.60) 74%,
+          rgba(250, 244, 234, 0.32) 100%
+        ),
+        linear-gradient(
+          180deg,
+          rgba(255, 251, 245, 0.42) 0%,
+          rgba(255, 251, 245, 0.08) 54%,
+          rgba(250, 244, 234, 0.36) 100%
+        );
+    }
+
+    .cat-header.con-fondo[data-fondo-activo="true"] > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cat-header.con-fondo[data-fondo-activo="true"] .cat-emoji {
+      box-shadow: 0 2px 8px rgba(61, 35, 20, 0.12);
+    }
+
+    .cat-header.con-fondo[data-fondo-activo="true"] h1 {
+      text-shadow: 0 1px 0 rgba(255, 251, 245, 0.78);
+    }
+
+    .cat-header.con-fondo[data-fondo-activo="true"] .cat-count-line {
+      color: #a65514;
+      text-shadow: 0 1px 0 rgba(255, 251, 245, 0.72);
+    }
+
+    .cat-header.con-fondo[data-fondo-activo="true"] .cat-desc {
+      color: #4a3123;
+      text-shadow: 0 1px 0 rgba(255, 251, 245, 0.72);
+    }
+
+    .cat-header.con-fondo[data-fondo-activo="true"] .audio-btn {
+      background: rgba(253, 244, 232, 0.92);
+      -webkit-backdrop-filter: blur(4px);
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 8px rgba(61, 35, 20, 0.08);
+    }
+
+    .cat-header.con-fondo[data-fondo-activo="true"] .audio-btn.playing {
+      background: var(--primary);
     }
 
     .cat-header-top {
@@ -306,10 +374,30 @@
       document.title = categoria.titulo + " · Sabores de Venezuela";
       navTitle.textContent = categoria.titulo;
 
+      // Interruptor reversible: cambia a false (o usa ?fondos=0 en la URL) para volver al encabezado crema sólido
+      const ACTIVAR_FONDOS_CATEGORIA = true;
+      const FONDOS_CATEGORIA_MAP = {
+        arepas: { src: "img/fondos_categorias/arepas.webp", pos: "72% center" },
+        cachapas: { src: "img/fondos_categorias/cachapas.webp", pos: "70% center" },
+        complementarias: { src: "img/fondos_categorias/recetas_complementarias.webp", pos: "72% center" },
+        emblematicos: { src: "img/fondos_categorias/platos_nacionales_emblematicos.webp", pos: "70% center" },
+        capital: { src: "img/fondos_categorias/region_capital.webp", pos: "72% center" },
+        central: { src: "img/fondos_categorias/region_central.webp", pos: "72% center" },
+        andes: { src: "img/fondos_categorias/region_andes.webp", pos: "75% center" },
+        zuliana: { src: "img/fondos_categorias/region_zuliana.webp", pos: "72% center" },
+        oriental: { src: "img/fondos_categorias/region_oriental_insular.webp", pos: "72% center" },
+        guayana: { src: "img/fondos_categorias/region_guayana_sur.webp", pos: "72% center" },
+        llanos: { src: "img/fondos_categorias/region_llanos.webp", pos: "72% center" },
+        occidental: { src: "img/fondos_categorias/region_occidental.webp", pos: "72% center" },
+        afrovenezolana: { src: "img/fondos_categorias/region_afrovenezolana.webp", pos: "72% center" }
+      };
+      const FONDO_CATEGORIA_DEFAULT = { src: "img/fondos_categorias/default.webp", pos: "72% center" };
+      const fondosActivos = ACTIVAR_FONDOS_CATEGORIA && params.get("fondos") !== "0";
+
       let audioIntro = null;
 
       main.innerHTML =
-        '<section class="cat-header">' +
+        '<section id="cat-header" class="cat-header' + (fondosActivos ? ' con-fondo' : '') + '" data-fondo-activo="' + (fondosActivos ? 'true' : 'false') + '">' +
           '<div class="cat-header-top">' +
             '<div class="cat-emoji" aria-hidden="true">' + categoria.emoji + "</div>" +
             "<div>" +
@@ -324,6 +412,28 @@
           "</button>" +
         "</section>" +
         '<section id="recipe-list" class="recipe-list"></section>';
+
+      if (fondosActivos) {
+        const catHeaderEl = document.getElementById("cat-header");
+        const fondoCfg = FONDOS_CATEGORIA_MAP[slug] || FONDO_CATEGORIA_DEFAULT;
+
+        function aplicarFondo(cfg) {
+          catHeaderEl.style.setProperty("--cat-bg-image", 'url("' + cfg.src + '")');
+          catHeaderEl.style.setProperty("--cat-bg-pos", cfg.pos || "72% center");
+        }
+
+        aplicarFondo(fondoCfg);
+
+        const imgCheck = new Image();
+        imgCheck.onerror = () => {
+          if (fondoCfg.src !== FONDO_CATEGORIA_DEFAULT.src) {
+            aplicarFondo(FONDO_CATEGORIA_DEFAULT);
+          } else {
+            catHeaderEl.setAttribute("data-fondo-activo", "false");
+          }
+        };
+        imgCheck.src = fondoCfg.src;
+      }
 
       const btnAudio = document.getElementById("btn-audio-cat");
       const iconoAudio = document.getElementById("icono-audio-cat");
