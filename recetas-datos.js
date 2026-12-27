@@ -128,7 +128,7 @@
     "titulo": "Bollos pelones",
     "descripcion": "Clásico caraqueño de esferas de masa de maíz rellenas de guiso criollo de carne molida y bañadas en salsa casera de tomate.",
     "imagen": "grupo_capital/img/bollos_pelones.webp",
-    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_capital/bollos_pelones_preparacion.mp4?v=3",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_capital/bollos_pelones_preparacion.mp4?v=4",
     "audios": {
       "introduccion": "grupo_capital/audio/bollos_pelones_introduccion.mp3",
       "ingredientes": "grupo_capital/audio/bollos_pelones_ingredientes.mp3",
