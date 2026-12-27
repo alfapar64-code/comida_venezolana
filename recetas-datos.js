@@ -268,6 +268,7 @@
     "titulo": "Ensalada de gallina",
     "descripcion": "Acompañante festivo infaltable de la mesa venezolana: gallina desmechada con papa, zanahoria, vainitas y manzana verde en aderezo cremoso.",
     "imagen": "grupo_capital/img/ensalada_gallina.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_capital/ensalada_gallina_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_capital/audio/ensalada_gallina_introduccion.mp3",
       "ingredientes": "grupo_capital/audio/ensalada_gallina_ingredientes.mp3",
