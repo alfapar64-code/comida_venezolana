@@ -320,6 +320,7 @@
     "titulo": "Olleta de gallo",
     "descripcion": "Plato colonial mantuano de caldo espeso y agridulce con gallo o gallina, vino tinto dulce, papelón, aceitunas, alcaparras y hierbas frescas.",
     "imagen": "grupo_capital/img/olleta_gallo.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_capital/olleta_gallo_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_capital/audio/olleta_gallo_introduccion.mp3",
       "ingredientes": "grupo_capital/audio/olleta_gallo_ingredientes.mp3",
