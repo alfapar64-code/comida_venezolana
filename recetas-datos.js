@@ -187,6 +187,7 @@
     "titulo": "Buñuelos de yuca",
     "descripcion": "Crujientes bolitas doradas de yuca y queso blanco duro bañadas en un perfumado melao de papelón con clavos de olor.",
     "imagen": "grupo_capital/img/bunuelos_yuca.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_capital/bunuelos_yuca_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_capital/audio/bunuelos_yuca_introduccion.mp3",
       "ingredientes": "grupo_capital/audio/bunuelos_yuca_ingredientes.mp3",
