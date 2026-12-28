@@ -362,6 +362,7 @@
     "titulo": "Lengua de res en salsa",
     "descripcion": "Rodajas sumamente tiernas de lengua de res estofadas en una rica salsa criolla de tomate maduro, vino tinto dulce, papelón, clavos y albahaca.",
     "imagen": "grupo_capital/img/lengua_res_salsa.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_capital/lengua_res_salsa_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_capital/audio/lengua_res_salsa_introduccion.mp3",
       "ingredientes": "grupo_capital/audio/lengua_res_salsa_ingredientes.mp3",
