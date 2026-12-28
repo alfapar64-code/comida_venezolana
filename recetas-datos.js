@@ -441,6 +441,7 @@
     "titulo": "Crema de lentejas y batatas asadas",
     "descripcion": "Crema reconfortante y especiada que combina lentejas cocidas, batatas horneadas, nata, jengibre y cúrcuma.",
     "imagen": "grupo_central/img/crema_lentejas_batata.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_central/crema_lentejas_batata_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_central/audio/crema_lentejas_batata_introduccion.mp3",
       "ingredientes": "grupo_central/audio/crema_lentejas_batata_ingredientes.mp3",
