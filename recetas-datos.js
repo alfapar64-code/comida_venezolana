@@ -404,6 +404,7 @@
     "titulo": "Marquesa de chocolate",
     "descripcion": "El postre frío más querido de Venezuela: capas alternadas de galletas María humedecidas en leche, crema suave y chocolate de taza con un toque de ron.",
     "imagen": "grupo_capital/img/marquesa_chocolate.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_capital/marquesa_chocolate_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_capital/audio/marquesa_chocolate_introduccion.mp3",
       "ingredientes": "grupo_capital/audio/marquesa_chocolate_ingredientes.mp3",
