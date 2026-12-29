@@ -688,6 +688,7 @@
     "titulo": "Panelas de San Joaquín",
     "descripcion": "Emblemáticos bizcochos tostados carabobeños hechos con almidón de yuca, papelón y anís dulce, perfectos para acompañar con café.",
     "imagen": "grupo_central/img/panelas_san_joaquin.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_central/panelas_san_joaquin_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_central/audio/panelas_san_joaquin_introduccion.mp3",
       "ingredientes": "grupo_central/audio/panelas_san_joaquin_ingredientes.mp3",
