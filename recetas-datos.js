@@ -724,6 +724,7 @@
     "titulo": "Pisillo oriental",
     "descripcion": "Tradicional guiso desmechado de cazón fresco con sofrito de ajíes dulces, cebolla, cebollín y ajo, acompañado de arroz blanco.",
     "imagen": "grupo_oriental/img/pisillo_oriental.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_oriental/pisillo_oriental_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_oriental/audio/pisillo_oriental_introduccion.mp3",
       "ingredientes": "grupo_oriental/audio/pisillo_oriental_ingredientes.mp3",
