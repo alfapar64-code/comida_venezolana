@@ -563,6 +563,7 @@
     "titulo": "Tequeños de jojoto",
     "descripcion": "Crujientes bastones de queso blanco duro envueltos en una suave y ligeramente dulce masa de maíz tierno y harina de maíz amarilla.",
     "imagen": "grupo_central/img/tequenos_jojoto.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_central/tequenos_jojoto_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_central/audio/tequenos_jojoto_introduccion.mp3",
       "ingredientes": "grupo_central/audio/tequenos_jojoto_ingredientes.mp3",
