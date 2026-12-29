@@ -636,6 +636,7 @@
     "titulo": "Albóndigas en salsa",
     "descripcion": "Albóndigas jugosas de carne molida aromatizadas con sofrito licuado y cocidas lentamente en salsa casera de tomate, onoto y albahaca.",
     "imagen": "grupo_central/img/albondigas_salsa.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_central/albondigas_salsa_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_central/audio/albondigas_salsa_introduccion.mp3",
       "ingredientes": "grupo_central/audio/albondigas_salsa_ingredientes.mp3",
