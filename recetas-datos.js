@@ -600,6 +600,7 @@
     "titulo": "Tostón playero",
     "descripcion": "El sabor inconfundible de las playas venezolanas: discos crujientes de plátano verde frito coronados con ensalada rallada, salsa rosada y abundante queso blanco.",
     "imagen": "grupo_central/img/toston_playero.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_central/toston_playero_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_central/audio/toston_playero_introduccion.mp3",
       "ingredientes": "grupo_central/audio/toston_playero_ingredientes.mp3",
