@@ -792,6 +792,7 @@
     "titulo": "Frijolitos con auyama y batata",
     "descripcion": "Sustancioso plato oriental de frijoles blancos cocidos con huesitos ahumados, auyama, batata, plátano y un toque de papelón.",
     "imagen": "grupo_oriental/img/frijolitos_auyama_batata.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_oriental/frijolitos_auyama_batata_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_oriental/audio/frijolitos_auyama_batata_introduccion.mp3",
       "ingredientes": "grupo_oriental/audio/frijolitos_auyama_batata_ingredientes.mp3",
