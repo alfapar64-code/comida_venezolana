@@ -757,6 +757,7 @@
     "titulo": "Funche con pollo",
     "descripcion": "Suave masa cocida de harina de maíz aromatizada con onoto y rellena de pollo desmechado guisado con aliños criollos.",
     "imagen": "grupo_oriental/img/funche_pollo.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_oriental/funche_pollo_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_oriental/audio/funche_pollo_introduccion.mp3",
       "ingredientes": "grupo_oriental/audio/funche_pollo_ingredientes.mp3",
