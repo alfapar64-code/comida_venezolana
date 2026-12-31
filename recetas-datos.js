@@ -871,6 +871,7 @@
     "titulo": "Guiso de pescado con bolitas de masa",
     "descripcion": "Filetes de pescado blanco estofados en salsa criolla de vino tinto, aceitunas y alcaparras, servidos con suaves bolitas de masa de maíz.",
     "imagen": "grupo_oriental/img/guiso_pescado_bolitas.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_oriental/guiso_pescado_bolitas_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_oriental/audio/guiso_pescado_bolitas_introduccion.mp3",
       "ingredientes": "grupo_oriental/audio/guiso_pescado_bolitas_ingredientes.mp3",
