@@ -910,6 +910,7 @@
     "titulo": "Cuajado de pescado",
     "descripcion": "Pastel horneado tradicional de Semana Santa en oriente: capas de tajadas de plátano maduro, pisillo de cazón, huevo batido y queso blanco.",
     "imagen": "grupo_oriental/img/cuajado_pescado.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_oriental/cuajado_pescado_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_oriental/audio/cuajado_pescado_introduccion.mp3",
       "ingredientes": "grupo_oriental/audio/cuajado_pescado_ingredientes.mp3",
