@@ -1075,6 +1075,7 @@
     "titulo": "Fresco de auyama",
     "descripcion": "Refrescante y cremosa bebida tradicional preparada con auyama cocida, leche fría, azúcar y un toque perfumado de canela.",
     "imagen": "grupo_guayana/img/fresco_auyama.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_guayana_sur/fresco_auyama_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_guayana/audio/fresco_auyama_introduccion.mp3",
       "ingredientes": "grupo_guayana/audio/fresco_auyama_ingredientes.mp3",
