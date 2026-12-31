@@ -950,6 +950,7 @@
     "titulo": "Piñonate",
     "descripcion": "Famoso dulce artesanal margariteño de lechosa verde rallada cocida largamente en melado especiado de papelón y naranja.",
     "imagen": "grupo_oriental/img/pinonate.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_oriental/pinonate_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_oriental/audio/pinonate_introduccion.mp3",
       "ingredientes": "grupo_oriental/audio/pinonate_ingredientes.mp3",
