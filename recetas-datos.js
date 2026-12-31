@@ -1182,6 +1182,7 @@
     "titulo": "Turrón de merey",
     "descripcion": "Crujiente golosina típica de Bolívar hecha con semillas tostadas de merey envueltas en caramelo aromático de papelón y clavo.",
     "imagen": "grupo_guayana/img/turron_merey.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_guayana_sur/turron_merey_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_guayana/audio/turron_merey_introduccion.mp3",
       "ingredientes": "grupo_guayana/audio/turron_merey_ingredientes.mp3",
