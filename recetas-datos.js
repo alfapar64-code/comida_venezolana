@@ -1256,6 +1256,7 @@
     "titulo": "Berenjenas rellenas",
     "descripcion": "Mitades de berenjena asada rellenas de guiso jugoso de carne molida, tomate y pimiento verde, terminadas al horno con queso gratinado.",
     "imagen": "grupo_andes/img/berenjenas_rellenas.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_los_andes/berenjenas_rellenas_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_andes/audio/berenjenas_rellenas_introduccion.mp3",
       "ingredientes": "grupo_andes/audio/berenjenas_rellenas_ingredientes.mp3",
