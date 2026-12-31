@@ -1143,6 +1143,7 @@
     "titulo": "Sancocho de sapoara",
     "descripcion": "Icónico hervido de río de Ciudad Bolívar con sapoara fresca, verduras criollas, cambur verde, auyama, yerbabuena y cilantro.",
     "imagen": "grupo_guayana/img/sancocho_sapoara.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_guayana_sur/sancocho_sapoara_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_guayana/audio/sancocho_sapoara_introduccion.mp3",
       "ingredientes": "grupo_guayana/audio/sancocho_sapoara_ingredientes.mp3",
