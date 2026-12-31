@@ -1218,6 +1218,7 @@
     "titulo": "Pisca andina",
     "descripcion": "El desayuno reconfortante de las montañas andinas: caldo aromático con papas, leche, huevos escalfados, cilantro y queso ahumado.",
     "imagen": "grupo_andes/img/pisca_andina.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_los_andes/pizca_andina_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_andes/audio/pisca_andina_introduccion.mp3",
       "ingredientes": "grupo_andes/audio/pisca_andina_ingredientes.mp3",
