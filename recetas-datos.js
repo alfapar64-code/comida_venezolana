@@ -834,6 +834,7 @@
     "titulo": "Arroz con chipichipi",
     "descripcion": "Joyita marina del oriente venezolano: arroz sabroso cocido en caldo colado de almejitas chipichipi con sofrito de ají dulce y onoto.",
     "imagen": "grupo_oriental/img/arroz_chipichipi.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_oriental/arroz_chipichipi_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_oriental/audio/arroz_chipichipi_introduccion.mp3",
       "ingredientes": "grupo_oriental/audio/arroz_chipichipi_ingredientes.mp3",
