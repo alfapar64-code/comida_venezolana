@@ -1110,6 +1110,7 @@
     "titulo": "Yucuta de seje",
     "descripcion": "Bebida ancestral amazónica elaborada con el nutritivo zumo de semillas de palma de seje y mañoco de yuca.",
     "imagen": "grupo_guayana/img/yucuta_seje.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_guayana_sur/yucuta_seje_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_guayana/audio/yucuta_seje_introduccion.mp3",
       "ingredientes": "grupo_guayana/audio/yucuta_seje_ingredientes.mp3",
