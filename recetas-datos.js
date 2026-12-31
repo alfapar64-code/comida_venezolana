@@ -1028,6 +1028,7 @@
     "titulo": "Ñoquis de batata",
     "descripcion": "Suaves ñoquis caseros elaborados con puré de batata horneada y servidos con una salsa rústica de tomates maduros y orégano fresco.",
     "imagen": "grupo_guayana/img/noquis_batata.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_guayana_sur/noquis_batata_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_guayana/audio/noquis_batata_introduccion.mp3",
       "ingredientes": "grupo_guayana/audio/noquis_batata_ingredientes.mp3",
