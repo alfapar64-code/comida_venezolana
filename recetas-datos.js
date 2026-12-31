@@ -987,6 +987,7 @@
     "titulo": "Pelao de gallina",
     "descripcion": "Emblemático arroz asopado guayanés de intenso color acaramelado, cocinado con gallina dorada en papelón, aceite onotado, alcaparras y encurtidos.",
     "imagen": "grupo_guayana/img/pelao_gallina.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_guayana_sur/pelao_gallina_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_guayana/audio/pelao_gallina_introduccion.mp3",
       "ingredientes": "grupo_guayana/audio/pelao_gallina_ingredientes.mp3",
