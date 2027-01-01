@@ -1896,6 +1896,7 @@
     "titulo": "Pavitos",
     "descripcion": "Deliciosos rollitos horneados de masa especiada de papelón rellenos con una mermelada casera de plátano maduro y canela.",
     "imagen": "grupo_occidental/img/pavitos.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_occidental/pavitos_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_occidental/audio/pavitos_introduccion.mp3",
       "ingredientes": "grupo_occidental/audio/pavitos_ingredientes.mp3",
