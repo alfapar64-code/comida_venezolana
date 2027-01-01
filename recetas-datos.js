@@ -1945,6 +1945,7 @@
     "titulo": "Plátanos rellenos de carne molida",
     "descripcion": "Plátanos maduros horneados con mantequilla hasta caramelizar, rellenos con carne molida guisada en salsa de tomate y queso fundido.",
     "imagen": "grupo_zuliana/img/platanos_rellenos_carne.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_zuliana/platanos_rellenos_carne_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_zuliana/audio/platanos_rellenos_carne_introduccion.mp3",
       "ingredientes": "grupo_zuliana/audio/platanos_rellenos_carne_ingredientes.mp3",
