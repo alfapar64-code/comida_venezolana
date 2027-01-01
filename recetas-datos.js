@@ -1341,6 +1341,7 @@
     "titulo": "Chungute o Cuchute",
     "descripcion": "Sopa espesa de montaña preparada con codillos de cochino ahumados, arvejas verdes tostadas y una gran variedad de verduras andinas.",
     "imagen": "grupo_andes/img/chungute.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_andes/chungute_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_andes/audio/chungute_introduccion.mp3",
       "ingredientes": "grupo_andes/audio/chungute_ingredientes.mp3",
@@ -1379,6 +1380,7 @@
     "titulo": "Polenta criolla",
     "descripcion": "Pastel horneado de masa suave de maíz amarillo, leche, mantequilla y huevo, relleno de un sabroso guiso criollo.",
     "imagen": "grupo_andes/img/polenta_criolla.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_andes/polenta_criolla_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_andes/audio/polenta_criolla_introduccion.mp3",
       "ingredientes": "grupo_andes/audio/polenta_criolla_ingredientes.mp3",
