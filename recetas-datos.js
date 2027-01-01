@@ -1861,6 +1861,7 @@
     "titulo": "Chivo mechado",
     "descripcion": "Especialidad falconiana y larense: carne tierna de chivo desmechada y guisada en salsa intensa de tomate, aceite onotado y orégano orejón.",
     "imagen": "grupo_occidental/img/chivo_mechado.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_occidental/chivo_mechado_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_occidental/audio/chivo_mechado_introduccion.mp3",
       "ingredientes": "grupo_occidental/audio/chivo_mechado_ingredientes.mp3",
