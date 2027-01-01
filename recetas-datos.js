@@ -1414,6 +1414,7 @@
     "titulo": "Currunchete cítrico",
     "descripcion": "Postre andino tibio y reconfortante que combina cubos de queso blanco fresco con un melado espeso de papelón, jugo de naranja y clavos.",
     "imagen": "grupo_andes/img/currunchete_citrico.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_andes/currunchete_citrico_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_andes/audio/currunchete_citrico_introduccion.mp3",
       "ingredientes": "grupo_andes/audio/currunchete_citrico_ingredientes.mp3",
