@@ -1821,6 +1821,7 @@
     "titulo": "Pira verde",
     "descripcion": "Tradicional guiso campesino de vegetales tiernos, vainitas, cambur verde, auyama, hojas criollas y flores de auyama espesado con masa de maíz.",
     "imagen": "grupo_occidental/img/pira_verde.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_occidental/pira_verde_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_occidental/audio/pira_verde_introduccion.mp3",
       "ingredientes": "grupo_occidental/audio/pira_verde_ingredientes.mp3",
