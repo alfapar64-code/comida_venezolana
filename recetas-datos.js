@@ -1564,6 +1564,7 @@
     "titulo": "Sopa de picadillo",
     "descripcion": "Tradicional hervido llanero de carne y pata de res cortada en trocitos con plátano verde, topochos, yuca y cilantro fresco.",
     "imagen": "grupo_llanos/img/sopa_picadillo.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_llanos/sopa_picadillo_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_llanos/audio/sopa_picadillo_introduccion.mp3",
       "ingredientes": "grupo_llanos/audio/sopa_picadillo_ingredientes.mp3",
