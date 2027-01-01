@@ -1494,6 +1494,7 @@
     "titulo": "Sopa de auyama con zanahoria",
     "descripcion": "Crema suave y ligeramente dulce de auyama y zanahorias horneadas, perfumada con canela, salvia y nuez moscada.",
     "imagen": "grupo_llanos/img/sopa_auyama_zanahoria.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_llanos/sopa_auyama_zanahoria_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_llanos/audio/sopa_auyama_zanahoria_introduccion.mp3",
       "ingredientes": "grupo_llanos/audio/sopa_auyama_zanahoria_ingredientes.mp3",
