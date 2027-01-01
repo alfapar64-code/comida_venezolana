@@ -1712,6 +1712,7 @@
     "titulo": "Croquetas de auyama",
     "descripcion": "Crujientes bolitas empanizadas con centro suave y cremoso de puré de auyama sofrita, queso rallado y nuez moscada.",
     "imagen": "grupo_occidental/img/croquetas_auyama.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_occidental/croquetas_auyama_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_occidental/audio/croquetas_auyama_introduccion.mp3",
       "ingredientes": "grupo_occidental/audio/croquetas_auyama_ingredientes.mp3",
