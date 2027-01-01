@@ -1747,6 +1747,7 @@
     "titulo": "Sopa con garbanzos y espinacas",
     "descripcion": "Sopa nutritiva y ligera a base de tomates y ajos dorados licuados, terminada con garbanzos tiernos y espinacas frescas.",
     "imagen": "grupo_occidental/img/sopa_garbanzos_espinacas.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_occidental/sopa_garbanzos_espinacas_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_occidental/audio/sopa_garbanzos_espinacas_introduccion.mp3",
       "ingredientes": "grupo_occidental/audio/sopa_garbanzos_espinacas_ingredientes.mp3",
