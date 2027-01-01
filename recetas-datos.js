@@ -1529,6 +1529,7 @@
     "titulo": "Natilla de la abuela",
     "descripcion": "Postre cremoso y casero de leche entera infusionada con cáscara de limón, yemas de huevo, fécula de maíz y canela en polvo.",
     "imagen": "grupo_llanos/img/natilla_abuela.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_llanos/natilla_abuela_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_llanos/audio/natilla_abuela_introduccion.mp3",
       "ingredientes": "grupo_llanos/audio/natilla_abuela_ingredientes.mp3",
