@@ -1602,6 +1602,7 @@
     "titulo": "Pisillo de chigüire",
     "descripcion": "Clásico llanero de Semana Santa: carne de chigüire desalada, sancochada, finamente desmechada y tostada con sofrito onotado.",
     "imagen": "grupo_llanos/img/pisillo_chiguire.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_llanos/pisillo_chiguire_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_llanos/audio/pisillo_chiguire_introduccion.mp3",
       "ingredientes": "grupo_llanos/audio/pisillo_chiguire_ingredientes.mp3",
