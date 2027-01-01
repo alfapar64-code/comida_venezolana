@@ -1293,6 +1293,7 @@
     "titulo": "Albóndigas de lentejas",
     "descripcion": "Alternativa casera y nutritiva de albóndigas vegetales de lentejas y arroz doradas y cocidas en salsa fresca de tomate y verduras.",
     "imagen": "grupo_andes/img/albondigas_lentejas.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_los_andes/albondigas_lentejas_preparacion.mp4?v=1",
     "audios": {
       "introduccion": "grupo_andes/audio/albondigas_lentejas_introduccion.mp3",
       "ingredientes": "grupo_andes/audio/albondigas_lentejas_ingredientes.mp3",
