@@ -1451,6 +1451,7 @@
     "titulo": "Palo a pique",
     "descripcion": "Plato típico llanero abundante y aromático que reúne frijoles, arroz, cochino adobado, auyama y cambures verdes en aceite onotado.",
     "imagen": "grupo_llanos/img/palo_a_pique.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_llanos/palo_a_pique_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_llanos/audio/palo_a_pique_introduccion.mp3",
       "ingredientes": "grupo_llanos/audio/palo_a_pique_ingredientes.mp3",
