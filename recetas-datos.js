@@ -1784,6 +1784,7 @@
     "titulo": "Tungos",
     "descripcion": "Bollos aromáticos cocidos en hoja de plátano con masa de maíz blanco, suero de vaca o cabra, quesos, aceitunas y alcaparras.",
     "imagen": "grupo_occidental/img/tungos.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_occidental/tungos_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_occidental/audio/tungos_introduccion.mp3",
       "ingredientes": "grupo_occidental/audio/tungos_ingredientes.mp3",
