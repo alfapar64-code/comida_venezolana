@@ -1638,6 +1638,7 @@
     "titulo": "Dulce de topocho con queso",
     "descripcion": "Rodajas de topocho maduro caramelizadas en melado especiado de papelón, coronadas con cubos frescos de queso de mano.",
     "imagen": "grupo_llanos/img/dulce_topocho_queso.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_llanos/dulce_topocho_queso_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_llanos/audio/dulce_topocho_queso_introduccion.mp3",
       "ingredientes": "grupo_llanos/audio/dulce_topocho_queso_ingredientes.mp3",
