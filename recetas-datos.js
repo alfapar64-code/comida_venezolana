@@ -1673,6 +1673,7 @@
     "titulo": "Arepitas dulces",
     "descripcion": "Delgadas, doradas y abombadas arepitas fritas perfumadas con anís dulce, papelón y un toque de queso blanco rallado.",
     "imagen": "grupo_occidental/img/arepitas_dulces.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_occidental/arepitas_dulces_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_occidental/audio/arepitas_dulces_introduccion.mp3",
       "ingredientes": "grupo_occidental/audio/arepitas_dulces_ingredientes.mp3",
