@@ -1995,6 +1995,7 @@
     "titulo": "Sopa de rabo",
     "descripcion": "Sustanciosa sopa zuliana de rabo de res dorado y cocido a fuego lento con tomate perita, papas, zanahorias, ocumo y apio.",
     "imagen": "grupo_zuliana/img/sopa_rabo.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_zuliana/sopa_rabo_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_zuliana/audio/sopa_rabo_introduccion.mp3",
       "ingredientes": "grupo_zuliana/audio/sopa_rabo_ingredientes.mp3",
