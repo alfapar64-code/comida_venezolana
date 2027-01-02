@@ -2034,6 +2034,7 @@
     "titulo": "Ensalada de plátano verde",
     "descripcion": "Fresca y original ensalada zuliana de plátano verde sancochado y rallado, mezclado con vegetales picados en vinagreta.",
     "imagen": "grupo_zuliana/img/ensalada_platano_verde.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_zuliana/ensalada_platano_verde_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_zuliana/audio/ensalada_platano_verde_introduccion.mp3",
       "ingredientes": "grupo_zuliana/audio/ensalada_platano_verde_ingredientes.mp3",
