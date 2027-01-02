@@ -2451,6 +2451,7 @@
     "titulo": "Chicha de pasta",
     "descripcion": "Bebida dulce, espesa y helada muy popular en Venezuela, hecha con pasta cocida licuada con leche, azúcar, clavos y canela.",
     "imagen": "grupo_complementarias/img/chicha_pasta.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_complementarias/chicha_pasta_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_complementarias/audio/chicha_pasta_introduccion.mp3",
       "ingredientes": "grupo_complementarias/audio/chicha_pasta_ingredientes.mp3",
