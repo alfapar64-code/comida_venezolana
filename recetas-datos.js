@@ -2489,6 +2489,7 @@
     "titulo": "Ajicero",
     "descripcion": "Clásico picante criollo venezolano en conserva de aceite onotado, ajíes chireles, ajíes dulces, vinagre y hierbas frescas.",
     "imagen": "grupo_complementarias/img/ajicero.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_complementarias/ajicero_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_complementarias/audio/ajicero_introduccion.mp3",
       "ingredientes": "grupo_complementarias/audio/ajicero_ingredientes.mp3",
