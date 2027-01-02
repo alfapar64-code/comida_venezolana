@@ -2246,6 +2246,7 @@
     "titulo": "Sacuso",
     "descripcion": "Pescados de río sazonados y horneados lentamente dentro de hojas de plátano con vegetales en ruedas, culantro y grasa onotada.",
     "imagen": "grupo_afrovenezolana/img/sacuso.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_afrovenezolana/sacuso_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_afrovenezolana/audio/sacuso_introduccion.mp3",
       "ingredientes": "grupo_afrovenezolana/audio/sacuso_ingredientes.mp3",
