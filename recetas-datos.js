@@ -2179,6 +2179,7 @@
     "titulo": "Bola de plátano con chicharrón",
     "descripcion": "Tradicional preparación de puré rústico de plátano verde pilado y mezclado a mano con chicharrón crujiente triturado.",
     "imagen": "grupo_afrovenezolana/img/bola_platano_chicharron.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_afrovenezolana/bola_platano_chicharron_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_afrovenezolana/audio/bola_platano_chicharron_introduccion.mp3",
       "ingredientes": "grupo_afrovenezolana/audio/bola_platano_chicharron_ingredientes.mp3",
