@@ -2144,6 +2144,7 @@
     "titulo": "Mojito de pescado en coco",
     "descripcion": "Tradicional guiso cremoso zuliano de pescado blanco desmenuzado en leche de coco, aceite onotado, ají dulce y cilantro.",
     "imagen": "grupo_zuliana/img/mojito_pescado_coco.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_zuliana/mojito_pescado_coco_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_zuliana/audio/mojito_pescado_coco_introduccion.mp3",
       "ingredientes": "grupo_zuliana/audio/mojito_pescado_coco_ingredientes.mp3",
