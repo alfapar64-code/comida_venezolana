@@ -2282,6 +2282,7 @@
     "titulo": "Mojo de semilla de auyama",
     "descripcion": "Condimento artesanal tostado y pulverizado a base de semillas de auyama y orégano, ideal para dar sabor a sopas, arroces y ensaladas.",
     "imagen": "grupo_complementarias/img/mojo_semilla_auyama.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_complementarias/mojo_semilla_auyama_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_complementarias/audio/mojo_semilla_auyama_introduccion.mp3",
       "ingredientes": "grupo_complementarias/audio/mojo_semilla_auyama_ingredientes.mp3",
