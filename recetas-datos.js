@@ -2067,6 +2067,7 @@
     "titulo": "Mandocas",
     "descripcion": "Irresistibles rosquillas marabinas crujientes hechas con plátano maduro, harina de maíz, papelón, canela y queso blanco rallado.",
     "imagen": "grupo_zuliana/img/mandocas.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_zuliana/mandocas_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_zuliana/audio/mandocas_introduccion.mp3",
       "ingredientes": "grupo_zuliana/audio/mandocas_ingredientes.mp3",
