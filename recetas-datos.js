@@ -2212,6 +2212,7 @@
     "titulo": "Funche de fororo",
     "descripcion": "Reconfortante polenta criolla de harina de maíz tostado (fororo) cocida con sofrito onotado y caldo, ideal con queso blanco y ajicero.",
     "imagen": "grupo_afrovenezolana/img/funche_fororo.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_afrovenezolana/funche_fororo_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_afrovenezolana/audio/funche_fororo_introduccion.mp3",
       "ingredientes": "grupo_afrovenezolana/audio/funche_fororo_ingredientes.mp3",
