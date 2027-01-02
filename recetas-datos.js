@@ -2312,6 +2312,7 @@
     "titulo": "Salsa de tomate natural",
     "descripcion": "Salsa base casera de tomates perita maduros, cebolla, ajo, laurel, albahaca y orégano cocida lentamente hasta espesar.",
     "imagen": "grupo_complementarias/img/salsa_tomate_natural.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_complementarias/salsa_tomate_natural_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_complementarias/audio/salsa_tomate_natural_introduccion.mp3",
       "ingredientes": "grupo_complementarias/audio/salsa_tomate_natural_ingredientes.mp3",
