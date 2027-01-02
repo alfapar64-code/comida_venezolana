@@ -2348,6 +2348,7 @@
     "titulo": "Consomé de patas de pollo",
     "descripcion": "Caldo nutritivo y reconfortante lleno de colágeno natural, cocido lentamente con patas de pollo, aliños criollos y cilantro fresco.",
     "imagen": "grupo_complementarias/img/consome_patas_pollo.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_complementarias/consome_patas_pollo_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_complementarias/audio/consome_patas_pollo_introduccion.mp3",
       "ingredientes": "grupo_complementarias/audio/consome_patas_pollo_ingredientes.mp3",
