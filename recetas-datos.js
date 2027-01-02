@@ -2106,6 +2106,7 @@
     "titulo": "Macarronada",
     "descripcion": "Famoso pastel horneado de pasta en capas con pollo en salsa de tomate natural, jamón, huevo duro, papas y queso de año gratinado.",
     "imagen": "grupo_zuliana/img/macarronada.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_zuliana/macarronada_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_zuliana/audio/macarronada_introduccion.mp3",
       "ingredientes": "grupo_zuliana/audio/macarronada_ingredientes.mp3",
