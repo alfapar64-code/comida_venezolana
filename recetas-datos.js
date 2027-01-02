@@ -2381,6 +2381,7 @@
     "titulo": "Mojito de proteína de soya",
     "descripcion": "Guiso económico, sabroso y 100 % vegetal de soya texturizada hidratada en sofrito criollo de tomate, onoto y ajíes dulces.",
     "imagen": "grupo_complementarias/img/mojito_proteina_soya.webp",
+    "videoPreparacion": "https://pub-6d653a78141b4292995f82676a4d98b1.r2.dev/comida_venezolana/grupo_complementarias/mojito_proteina_soya_preparacion.mp4",
     "audios": {
       "introduccion": "grupo_complementarias/audio/mojito_proteina_soya_introduccion.mp3",
       "ingredientes": "grupo_complementarias/audio/mojito_proteina_soya_ingredientes.mp3",
